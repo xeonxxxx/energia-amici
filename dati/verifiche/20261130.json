@@ -1,0 +1,1378 @@
+{
+ "data": "20261130",
+ "generato": "2026-11-30T18:25:33.144Z",
+ "candidate": [
+  {
+   "codice": "000368ESFML01XX3835448X260511XVE",
+   "nome": "Alperia Direct Alto Adige",
+   "venditore": "ALPERIA SMART SERVICES SRL",
+   "piva": "01745520211",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "000753ESFML11XXP0114PB3860261119",
+   "nome": "ALL DAY WEB LUCE",
+   "venditore": "SINERGAS S.P.A. ",
+   "piva": "01877220366",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "035372ESFFL04XXLMEGAFIXASMARTWEB",
+   "nome": "Mega Fixa Smart Web Luce",
+   "venditore": "MEGAWATT LUCE &GAS srl",
+   "piva": "09471721218",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "038424ESFFL07XXDOFASFISGJRES29R1",
+   "nome": "TARIFFA TRI ORARIA PREZZO FISSO DOM RES 001 RP19-1",
+   "venditore": "G&J ENERGIA FUTURA SRL",
+   "piva": "03210630590",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL58XXLFIXA24VCLI221126",
+   "nome": "Fixa Time 24 Click Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFML58XXLFIXA24VCLI221126",
+   "nome": "Fixa Time 24 Click Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000362ESFML01XXZL16X2D240000A000",
+   "nome": "E.ON LuceClick Per 24",
+   "venditore": "E.ON Energia S.p.A.",
+   "piva": "03429130234",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "004313ESFML01XXE26QF2FIXDSP15361",
+   "nome": "EE FISSO DOMESTICO NOVEMBRE",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000368ESFML04XX4965662X261111XVE",
+   "nome": "Alperia Smile Easy",
+   "venditore": "ALPERIA SMART SERVICES SRL",
+   "piva": "01745520211",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000592ESFML03XXDXX1126XMIAFIXWEB",
+   "nome": "MIA LUCE FIX WEB",
+   "venditore": "Magis Energia S.p.A.",
+   "piva": "02968430237",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NC0000",
+   "nome": "PUN CONSUMER 6",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NCGREE",
+   "nome": "PUN CONSUMER 6 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NC0000",
+   "nome": "PUN CONSUMER 8",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NCGREE",
+   "nome": "PUN CONSUMER 8 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "000453ESFML01XX51726SegnoXVxLSEV",
+   "nome": "Segno-V-Luce Fix CipCip",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE103X20112603GNFL",
+   "nome": "FACILE FIX LUCE 24",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "001715ESVFL01XXLUCECASAWEBVARIAB",
+   "nome": "LUCE CASA WEB VARIABILE",
+   "venditore": "LUPATOTINA GAS E LUCE SRL",
+   "piva": "03272140231",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "017247ESVFL09XX00000KINETICA0726",
+   "nome": "KINETICA",
+   "venditore": "POLISENERGIA S.R.L.",
+   "piva": "05050950657",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "001227ESFML06XX00000002026T66011",
+   "nome": "Energia Sicura 36(MAS) trioraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "001227ESFML06XX00000002026T66012",
+   "nome": "Energia Sicura 36(MAS) monoraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "022119ESFML01XXFXALTRIUSI175SWIN",
+   "nome": "FXALTRIUSI175SWIN",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "038221ESFML01XX261116FWAUBSXPXXX",
+   "nome": "Fastweb Luce Business Fix 2.0",
+   "venditore": "Fastweb S.p.A.",
+   "piva": "12878470157",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "038221ESFML01XX261116FWAUBSXXXXX",
+   "nome": "Fastweb Luce Business Fix",
+   "venditore": "Fastweb S.p.A.",
+   "piva": "12878470157",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "017257ESFML01XX000000ENBFNMC2609",
+   "nome": "Enerviva SenzaPensieri Impresa Luce fino al 31.12.2028",
+   "venditore": "ENERVIVA S.R.L.",
+   "piva": "03318060542",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "000606ESFFL01XXEFIX24LUCEI002611",
+   "nome": "FIX24 LUCE IMPRESA",
+   "venditore": "ASM ENERGIA S.p.A.",
+   "piva": "01985180189",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "035471ESFML01XXLUCETRASPAREAUFIX",
+   "nome": "LUCE TRASPARENTE FIX ALTRI USI",
+   "venditore": "ENERGETICA SRL",
+   "piva": "11319110968",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "030205ESVFL11XX0AJOFIX36XAZX1126",
+   "nome": "AJO FISSO 36 AZIENDA",
+   "venditore": "Ajò Energia Srl",
+   "piva": "03839870924",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "021889ESFML12XXYYYFIXOVBUSF02026",
+   "nome": "FIX OV Business",
+   "venditore": "OV GROUP ENERGY SPA",
+   "piva": "12952081003",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFS16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA E MOBILE",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFT16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "020151ESVFL08XX000EXBUSXPUNXCONF",
+   "nome": "Luce Reti Imprese",
+   "venditore": "ETRURIALUCEGAS SPA",
+   "piva": "01772620496",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "042641ESVOL05XXAU000009ANE202610",
+   "nome": "ABY NETWORK ENERGIA 202610",
+   "venditore": "ABY POWER SRL",
+   "piva": "01482080452",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "002521ESFFL05XX00BTA4BTA500EUPAU",
+   "nome": "Supersicura_+_EE_AU_Multioraria",
+   "venditore": "ENEGAN SOCIETA' PER AZIONI",
+   "piva": "06017420487",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN12MB00000000",
+   "nome": "DELTA BUSINESS BASIC Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN08MBGREEN000",
+   "nome": "DELTA BUSINESS TOP GREEN Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  }
+ ],
+ "venditori": [
+  "01745520211",
+  "01877220366",
+  "09471721218",
+  "03210630590",
+  "12300020158",
+  "03429130234",
+  "00821860947",
+  "02968430237",
+  "10988541008",
+  "01884540467",
+  "01219980529",
+  "03272140231",
+  "05050950657",
+  "02125710208",
+  "07610960721",
+  "12878470157",
+  "03318060542",
+  "01985180189",
+  "11319110968",
+  "03839870924",
+  "12952081003",
+  "01772620496",
+  "01482080452",
+  "06017420487"
+ ],
+ "risultati": [
+  {
+   "codice": "000368ESFML01XX3835448X260511XVE",
+   "nome": "Alperia Direct Alto Adige",
+   "piva": "01745520211",
+   "url": "https://www.alperia.eu/offerta/alperia-direct-alto-adige",
+   "pdf": [
+    {
+     "url": "https://www.alperia.eu/wp-content/uploads/2026/11/scheda-sintetica-it-OFF00000101608-2.pdf",
+     "titolo": "Scheda sintetica Alperia Direct Alto Adige",
+     "caratteri": 14381
+    },
+    {
+     "url": "https://www.alperia.eu/wp-content/uploads/2026/11/condizioni-tecnico-economiche-it-OFF00000101608-1.pdf",
+     "titolo": "Condizioni Tecnico Economiche Alperia Direct Alto Adige",
+     "caratteri": 7262
+    },
+    {
+     "url": "https://www.alperia.eu/cdn-cgi/l/email-protection",
+     "nota": "errore HTTP 404"
+    },
+    {
+     "url": "https://www.alperia.eu/wp-content/uploads/2026/11/condizioni-generali-fornitura-it-OFF00000101608-1.pdf",
+     "titolo": "Condizioni Generali Fornitura",
+     "caratteri": 67441
+    },
+    {
+     "url": "https://www.alperia.eu/casa/internet/condizioni-generali-contratto/",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "nessuna",
+   "estratto": "oneridirecessoanticipatonessuno.operatorecommercialecodiceidentificativoonominativofirmaedatadocumentiallegatiallascheda",
+   "estratti": [
+    "della tua energia per 5 anni con Alperia Direct Alto Adige! I vantaggi di questa offerta Energia rinnovabile certificata con Garanzie d&#8217;origine Il prezzo monorario è 0,10494 €/kWh Quota fissa 86,2 €/POD/anno Prezzo invariato per 5 anni Nessuna penale per uscita anticipata Dettagli offerta Luce Prezzo monorario 0,10494 €/kWh Quota fissa 86,2 €/POD/anno Codice offerta: 000368ESFML01XX3835448X260511XVE Calcola il preventivo Attiva l&#039;offerta Per supporto chiama il numero verde 800-110-055 Blocca il prezzo della tua energia per 5 anni con Alperia Direct Alto Adige! Perché Alperia Energia verde Energia 100% da fonti rinnovabili, certificata tramite Garanzie di Origine (GO) Servizio clie",
+    "e termoidraulico) Bill Protection a cura del gruppo MAWDY Prezzo energia 0,19998 €/kWh Quota fissa 180 €/POD/anno Vedi dettagli Acquista ora Solo Online Luce Fisso Alperia Smile Easy Codice offerta: 000368ESFML04XX4965662X261111XVE L&#8217;offerta a prezzo fisso per tutelarti dalle oscillazioni del mercato. Sottoscrivibile solo online Energia rinnovabile certificata con Garanzie d&#8217;origine Il prezzo monorario è 0,1584 €/kWh (Composto da un prezzo pari a 0,14400 €/kWh e perdite di rete pari a 0,01440 €/kWh), invariato per 36 mesi Quota fissa 109 €/POD/anno Prezzo energia 0,1584 €/kWh Quota fissa 109 €/POD/anno Vedi dettagli Acquista ora Luce Variabile Alperia Home Digital Codice offerta:",
+    "a dal 11-05-2026 al 10-12-2026 Venditore Alperia Smart Services Srl, www.alperia.eu Numero telefonico: 800 110 055 Fax: +39 0471 987 131 Indirizzo di posta: via Dodiciville 8, 39100 Bolzano Canali di contatto consultabili sul sito alperia.eu/contact Durata del contratto Indeterminata Condizione dell'offerta L’offerta è riservata ai Clienti privati con punti di fornitura ad uso domestico di energia elettrica in abitazioni di residenza anagrafica nelle Province Autonome di Bolzano e Trento ed è sottoscrivibile esclusivamente in caso di richiesta per cambio fornitore o cambio offerta. Metodi e canali di pagamento Il Cliente è tenuto ad autorizzare l’addebito diretto in via continuativa nel prop",
+    "offerte disponibili nel mercato può consultare il Portale Offerte Luce e Gas www. ilportaleofferte.it. Alperia Smart Services Srl, Via Dodiciville 8, 39100 Bolzano www.alperia.eu Alperia Smart Services Srl Mercato Libero Condizioni Economiche Prezzo Prezzo Fisso per 60 mesi La scelta di un’offerta di questo tipo, rispetto a un’offerta a prezzo variabile, può dipendere anche dalla Sua propensione al rischio. Optando per un prezzo fisso, paga un corrispettivo definito in anticipo e non soggetto alle variazioni dei prezzi sui mercati all’ingrosso dell’energia elettrica; tuttavia, a fronte di tale mitigazione del rischio di volatilità dei prezzi, il corrispettivo applicato potrebbe risultare più",
+    "mese secondo le modalità indicate nelle Condizioni generali di fornitura. Per i Clienti di grandi dimensioni (Clienti diversi da quelli di piccole dimensioni) l'esercizio e le modalità di recesso sono regolate dalle Condizioni generali di fornitura. Oneri di recesso anticipato Nessuno. Operatore commerciale Codice identificativo o nominativo Firma e data Documenti allegati alla scheda sintetica - Modulo per l'esercizio del ripensamento - Livelli di qualità commerciale - Ogni ulteriore documento o informazione obbligatori ai sensi della normativa vigente Nota: In caso di proposta contrattuale del cliente domestico o cliente non domestico, se il venditore non invia l'accettazione della propost",
+    "oste e dell’IVA, a partire dalla data di attivazione della fornitura: Vendita di energia elettrica: Corrispettivi definiti dal Venditore Importo in valore unitario Corrispettivo annuo (componente CVS fissa) 86,20 €/anno Corrispettivo per il consumo (prezzo fisso) fino al 60° mese 0,10494 €/kWh Corrispettivo per il consumo (corrispettivo P) dal 61° mese PVar + 0,01760 €/kWh La scelta di un’offerta di questo tipo, rispetto a un’offerta a prezzo variabile, può dipendere anche dalla Sua propensione al rischio. Optando per un prezzo fisso, paga un corrispettivo definito in anticipo e non soggetto alle variazioni dei prezzi sui mercati all’ingrosso dell’energia elettrica; tuttavia, a fronte di tal"
+   ],
+   "errori": [],
+   "venditore": "ALPERIA SMART SERVICES SRL",
+   "profili": [
+    "casa Dario"
+   ],
+   "spesaIndicativa": 1730
+  },
+  {
+   "codice": "000753ESFML11XXP0114PB3860261119",
+   "nome": "ALL DAY WEB LUCE",
+   "piva": "01877220366",
+   "url": "https://www.sinergas.it/offerta/all-day-web-luce/",
+   "pdf": [
+    {
+     "url": "https://www.sinergas.it/wp-content/uploads/2023/01/GE_CGF-Bifuel_Contratto_03_26_def.pdf",
+     "titolo": "Scarica",
+     "caratteri": 91137
+    },
+    {
+     "url": "https://www.sinergas.it/wp-content/uploads/2026/10/SINERGASSpA_P_EE_PlicoEE_ALL-DAY-WEB-LUCE_000753ESFML11XXP0114PB3860261119_202611240907.pdf",
+     "titolo": "Scarica",
+     "caratteri": 25097
+    }
+   ],
+   "esito": "nessuna",
+   "estratto": "oneredirecessoanticipatolapresenteoffertanonprevedeoneriopenaliincasodirecessoanticipato.operatorecommercialecodiceident",
+   "estratti": [
+    "AY WEB LUCE | Sinergas Più chiara, più vicina Chi siamo Contatti e sportelli Iniziativa energia solidale Lavora con noi Magazine Infopoint Autolettura Offerte Luce e Gas Imprese Efficienza energetica Area personale ALL DAY WEB LUCE L&#8217;offerta a prezzo fisso che ti assicura uno sconto di 60€. Prezzo fisso bloccato fino a giugno 2028 -60 € di sconto nel primo anno Attiva online La nostra migliore offerta, attivabile fino al 2 dicembre 2026, solo online! Blocca il prezzo per l'energia di tutti i giorni. Se aderisci entro il 2 dicembre, hai uno sconto di 60€ nel primo anno! Scegli con un click l’energia di casa. Sottoscrivere All Day web è semplice e veloce! Scegli l’energia certificata con",
+    "ergia di tutti i giorni. Se aderisci entro il 2 dicembre, hai uno sconto di 60€ nel primo anno! Scegli con un click l’energia di casa. Sottoscrivere All Day web è semplice e veloce! Scegli l’energia certificata con garanzie di origine! Attiva online Prezzo fisso bloccato fino a giugno 2028 -60 € di sconto nel primo anno Attiva online CORRISPETTIVI Codice offerta: 000753ESFML11XXP0114PB3860261119 Validità offerta: 02/12/2026 Corrispettivo fisso monorario fisso (perdite incluse) e bloccato fino a giugno 2028 0,1397 €/kWh Quota fissa di commercializzazione (QF) pari a 8 €/pod/mese 96 €/POD/anno Sconto attivazione Riconosciuto nelle fatture emesse nei primi 12 mesi -60 € €/POD Le componenti Corr",
+    "/anno Sconto attivazione Riconosciuto nelle fatture emesse nei primi 12 mesi -60 € €/POD Le componenti Corrispettivo Fisso Monorario e QF sopra indicate hanno validità fino al 30 giugno 2028. Si veda sezione &#039;Caratteristiche dell’offerta&#039;. Prezzo fisso bloccato fino a giugno 2028 -60 € di sconto nel primo anno ALL DAY WEB LUCE Attiva online Caratteristiche dell'offerta Caratteristiche dell'offerta --> CORRISPETTIVI PER LA VENDITA I corrispettivi sono indicati al lordo delle perdite di rete, pari al 10% dell’energia prelevata in Bassa Tensione, e al netto di IVA e imposte. Si applica, inoltre, il corrispettivo di dispacciamento pari al valore del corrispettivo CDISPD definito dall’A",
+    "o il diritto direcesso di cui all'art. 3 delle Condizioni Generali di Fornitura.I corrispettivi sono inoltre indicati al lordo delle perdite di rete, pari al 10% dell'energia prelevata in Bassa Tensione, e al netto di IVA e imposte.Sar\u0002 applicato il prezzo FISSO ªCORRISPETTIVO FISSO MONORARIOº, ovvero: ªcorrispettivo materia prima energiaº, valorizzato in 0,1397 \u0003/kWh;inoltre, sar\u0002 prevista la componente ªQUOTA COMMERCIALIZZAZIONE FISSA ANNUA (QF)º, ovvero: ªquota fissaº, valorizzata in 96,00 \u0003/POD/anno. Dal 13esimo mese, l'offerta evolver\u0002 automaticamente con la scomparsa dello sconto di attivazione.Si applica, inoltre, il corrispettivo di dispacciamento pari al valore del corrispettivo CDI",
+    "dell'energia elettrica di ultima istanza (TIV) e pari per ilmese di novembre 2026 a 0,014642 \u0003/kWh. La scelta di un'offerta di questo tipo, rispetto a un'offerta a prezzo variabile, pu\u0004 dipendere anche dalla Sua propensione al rischio. Optando per unprezzo fisso, paga un corrispettivo definito in anticipo e non soggetto alle variazioni dei prezzi sui mercati all'ingrosso dell'energia elettrica; tuttavia, afronte di tale mitigazione del rischio di volatilit\u0002 dei prezzi, il corrispettivo applicato potrebbe risultare pi\u0005 basso o pi\u0005 elevato rispetto ai corrispettivivariabili indicizzati ai prezzi sui mercati all'ingrosso dell'energia elettrica.Sconti e/o BonusSconto attivazione: sconto suddivis",
+    "dal 19/11/2026 al 02/12/2026Codice Offerta: 000753ESFML11XXP0114PB3860261119 VenditoreSINERGAS S.p.A., www.sinergas.itNumero telefonico: 800 038 083Indirizzo di posta: Via Alghisi, 19 ± 41012 Carpi (MO)Indirizzo di posta elettronica: info@sinergas.itDurata del contrattoIndeterminatoCondizioni dell©offertaL©offerta \u0001 riservata ai tutti i Clienti domestici, forniti da altre societ\u0002 di vendita, con fornitura di energiaelettrica in bassa tensione che inoltrano richiesta attraverso la pagina dedicata all'iniziativa, presenteall'interno del sito www.sinergas.it.Metodi e canali di pagamentoDomiciliazione bancaria, Domiciliazione postaleFrequenza di fatturazioneLa fatturazione avr\u0002 la periodicit\u0002 pr",
+    "ISSO per il numero di mesi intercorrenti tra la data di attivazione della fornitura e il 30/06/2028 La scelta di un'offerta di questo tipo, rispetto a un'offerta a prezzo variabile, pu\u0004 dipendere anche dalla Suapropensione al rischio. Optando per un prezzo fisso, paga un corrispettivo definito in anticipo e non soggettoalle variazioni dei prezzi sui mercati all'ingrosso dell'energia elettrica; tuttavia, a fronte di tale mitigazione delrischio di volatilit\u0002 dei prezzi, il corrispettivo applicato potrebbe risultare pi\u0005 basso o pi\u0005 elevato rispetto aicorrispettivi variabili indicizzati ai prezzi sui mercati all'ingrosso dell'energia elettrica.CORRISPETTIVI DEFINITI DAL VENDITORE*QUOTACOMMERCIAL",
+    " cui il Cliente intenda recedere al fine di cessare la fornitura, pu\u0004farlo in qualunque momento, con preavviso di 30 giorni solari, inviando con qualunque mezzocomunicazione scritta al Fornitore o presentando richiesta presso gli sportelli aziendali.Onere di recesso anticipatoLa presente offerta non prevede oneri o penali in caso di recesso anticipato.OPERATORE COMMERCIALECodice identificativo o nominativoFirma e dataDOCUMENTI ALLEGATI ALLA SCHEDA SINTETICAlModulo proposta di contrattolCondizioni Tecnico Economiche di fornituralCondizioni generali di fornituralOgni ulteriore documento o informazione obbligatori ai sensi della normativa vigenteNota: In caso di proposta contrattuale del client"
+   ],
+   "errori": [],
+   "venditore": "SINERGAS S.P.A. ",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 1970
+  },
+  {
+   "codice": "035372ESFFL04XXLMEGAFIXASMARTWEB",
+   "nome": "Mega Fixa Smart Web Luce",
+   "piva": "09471721218",
+   "url": "https://www.megawattlucegas.it/",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "",
+   "estratti": [
+    " Megawatt Luce &amp; Gas · energia italiana Vai al contenuto Offerta a prezzo fisso Mega Fixa Smart Web: sottoscrivibile entro il 31 dicembre · Scopri l’offerta → Offerta a prezzo fisso Mega Fixa Smart Web: sottoscrivibile entro il 31 dicembre · Scopri l’offerta → Offerta a prezzo fisso Mega Fixa Smart Web: sottoscrivibile entro il 31 dicembre · Scopri l’offerta → Offerta a prezzo fisso Mega Fixa Smart Web: sottoscrivibile entro il 31 dicembre · Scopri l’offerta → Offerta a prezzo fisso Mega Fixa Smart Web: sottoscr",
+    "il 31 dicembre · Scopri l’offerta → Offerta a prezzo fisso Mega Fixa Smart Web: sottoscrivibile entro il 31 dicembre · Scopri l’offerta → Offerta a prezzo fisso Mega Fixa Smart Web: sottoscrivibile entro il 31 dicembre · Scopri l’offerta → Offerta a prezzo fisso Mega Fixa Smart Web: sottoscrivibile entro il 31 dicembre · Scopri l’offerta → Offerta a prezzo fisso Mega Fixa Smart Web: sottoscrivibile entro il 31 dicembre · Scopri → Offerte Fotovoltaico Attiva online Richiedi preventivo Prodotti a rate Asso Cral Lavora con noi Chi siamo Sedi Area clienti Contatti Chiamaci Paga bolletta Luce Gas Fotovoltaico Energia italiana L’energia che ti fa stare bene. Luce e gas al prezzo di mercato, senza ",
+    "ttiva la musica Offerte luce e gas Paghi l’energia quanto costa davvero. Più un margine piccolo e dichiarato. Offerte a prezzo indicizzato per clienti domestici, sottoscrivibili online entro il 31/08/2027. Prezzi al netto di IVA e imposte. Offerta a prezzo fisso Mega Fixa Smart Web: sottoscrivibile entro il 31 dicembre. Attivala online → LUCE Sconti fino a 1,50 €/mese Mega Dinamico WEB Per chi vuole pagare l’energia al prezzo di mercato, con un margine minimo e dichiarato. Luce PUN + 0,007 €/kWh uguale in F0, F1, F2 e F3 · perdite di rete incluse Quota fissa 7,00 €/mese (84 €/anno) 5,50 €/mese con domiciliazione + bolletta email Condizioni valide 12 mesi dall’attivazione Fatturazione mensile",
+    "onvenzioni Asso Cral incluse ATTIVA ONLINE Dettagli CTE luce CTE gas Sottoscrivibile entro il 31/08/2027 LUCE Sconto email 0,50 €/mese Offerta sottoscrivibile entro il 31/12/2026 Mega Fixa Smart Web Luce Per chi vuole sapere subito quanto spende: un prezzo fisso per la luce, uguale in ogni fascia oraria. Luce 0,1738 €/kWh prezzo fisso e invariabile per 24 mesi · perdite di rete incluse Quota fissa 144 €/anno 138 €/anno con bolletta via email Prezzo fisso, non cambia con il mercato per 24 mesi Condizioni valide 24 mesi dall’attivazione Fatturazione mensile Pagamento con addebito in conto corrente Nessuna garanzia richiesta ATTIVA ONLINE Dettagli Condizioni tecnico economiche Sottoscrivibile e",
+    "aranzia richiesta ATTIVA ONLINE Dettagli Condizioni tecnico economiche Sottoscrivibile entro il 31/12/2026 GAS Sconto email 0,50 €/mese Offerta sottoscrivibile entro il 31/12/2026 Mega Fixa Smart Web Gas Per chi vuole sapere subito quanto spende: un prezzo fisso per il gas, per due inverni. Gas 0,79 €/Smc prezzo fisso e invariabile per 24 mesi Quota fissa 144 €/anno 138 €/anno con bolletta via email Prezzo fisso, non cambia con il mercato per 24 mesi Condizioni valide 24 mesi dall’attivazione Fatturazione mensile Pagamento con addebito in conto corrente Nessuna garanzia richiesta ATTIVA ONLINE Dettagli Condizioni tecnico economiche Sottoscrivibile entro il 31/12/2026 LUCE + GAS Sconto email ",
+    "a richiesta ATTIVA ONLINE Dettagli Condizioni tecnico economiche Sottoscrivibile entro il 31/12/2026 LUCE + GAS Sconto email 1 €/mese in totale Offerta sottoscrivibile entro il 31/12/2026 Mega Fixa Smart Web Luce + Gas Luce e gas insieme, entrambe a prezzo fisso: un solo fornitore, spesa prevedibile per 24 mesi. Luce 0,1738 €/kWh fisso e invariabile per 24 mesi Gas 0,79 €/Smc fisso e invariabile per 24 mesi Quota fissa 144 €/anno per fornitura 138 €/anno per fornitura con bolletta via email Possibile un’unica bolletta Sconto email su entrambe le forniture Prezzo fisso per 24 mesi su luce e gas Pagamento con addebito in conto corrente Convenzioni Asso Cral incluse ATTIVA ONLINE Dettagli CTE l",
+    ". Luce 0,1738 €/kWh fisso e invariabile per 24 mesi Gas 0,79 €/Smc fisso e invariabile per 24 mesi Quota fissa 144 €/anno per fornitura 138 €/anno per fornitura con bolletta via email Possibile un’unica bolletta Sconto email su entrambe le forniture Prezzo fisso per 24 mesi su luce e gas Pagamento con addebito in conto corrente Convenzioni Asso Cral incluse ATTIVA ONLINE Dettagli CTE luce CTE gas Sottoscrivibile entro il 31/12/2026 Passare a Megawatt è semplice Ti bastano pochi passaggi Passare a Megawatt Pagare la bolletta Capire la bolletta Prodotti a rate 1 . Scegli la tariffa più adatta alle tue esigenze 2 . Tieni a portata di mano una bolletta e il tuo cellulare 3 . Inserisci i tuoi dat"
+   ],
+   "errori": [],
+   "venditore": "MEGAWATT LUCE &GAS srl",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2015
+  },
+  {
+   "codice": "038424ESFFL07XXDOFASFISGJRES29R1",
+   "nome": "TARIFFA TRI ORARIA PREZZO FISSO DOM RES 001 RP19-1",
+   "piva": "03210630590",
+   "url": "HTTPS://WWW.GJDENERGIAFUTURA.IT",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "testo non estraibile",
+   "estratti": [],
+   "errori": [],
+   "venditore": "G&J ENERGIA FUTURA SRL",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2068
+  },
+  {
+   "codice": "026160ESFFL58XXLFIXA24VCLI221126",
+   "nome": "Fixa Time 24 Click Luce",
+   "piva": "12300020158",
+   "url": "https://eniplenitude.com/offerta/casa/gas-e-luce/fixa-time-click",
+   "pdf": [
+    {
+     "url": "https://eniplenitude.com/content/dam/plenitude-it/documenti/pdf/campagna/allegati-offerte/S_SINT_CLICK_LFIXA24V.pdf",
+     "titolo": "Scheda Sintetica luce",
+     "caratteri": 15293
+    },
+    {
+     "url": "https://eniplenitude.com/content/dam/plenitude-it/documenti/pdf/campagna/allegati-offerte/S_SINT_CLICK_GFIXA24.pdf",
+     "titolo": "Scheda Sintetica gas",
+     "caratteri": 14843
+    },
+    {
+     "url": "https://eniplenitude.com/content/dam/plenitude-it/documenti/pdf/campagna/allegati-offerte/CE_DUAL_CLICK_LFIXA24V-GFIXA24.pdf",
+     "titolo": "Condizioni economiche",
+     "caratteri": 17225
+    },
+    {
+     "url": "https://eniplenitude.com/content/dam/plenitude-it/documenti/pdf/campagna/allegati-offerte/DUAL_CLICK_LFIXA24V-GFIXA24.pdf",
+     "titolo": "consulta il&nbsp;contratto",
+     "caratteri": 196512
+    },
+    {
+     "url": "https://eniplenitude.com/content/dam/enigaseluce/documenti/campagna/allegati-offerte/DUAL_CLICK_LFIXA24V-GFIXA24.pdf",
+     "nota": "errore HTTP 404"
+    }
+   ],
+   "esito": "nessuna",
+   "estratto": "oneredirecessoanticipatonessunooperatorecommercialecodiceidentificativodataefirmanota:incasodipropostacontrattualedelcli",
+   "estratti": [
+    " Fixa Time 24 Click Offerta Luce e Gas a Prezzo Fisso e uno sconto solo online | Eni Plenitude Vai al contenuto principale Accedi MENU CASA Offerte energia Offerte energia Offerte energia IN PRIMO PIANO Fixa Black Friday L’offerta con i corrispettivi fissi a consumo per 24 mesi. SCOPRI DI PIÙ Energia &#43; Fibra un’abbinata imperdibile. SCOPRI DI PIÙ Adotta un pannello Non puoi installare un pannello solare? Adottalo! SCOPRI DI PIÙ PER LA TUA CASA Offerte luce e gas Offerte luce Offerte",
+    "8:00 alle 19:00 dal lunedì al venerdì escluse festività nazionali) e F23 (tutte le ore dell’anno non comprese in fascia F1).&nbsp;Verranno applicati i valori biorari del Corrispettivo Luce pari a F1&nbsp;0,1532 €/kWh e F23 0,1458 €/kWh. Per l’intera durata del contratto l’energia elettrica fornita da Eni Plenitude sarà certificata, tramite garanzie d’origine di provenienza europea, come immessa in rete e prodotta da impianti alimentati al 100% da fonti rinnovabili come previsto dalla regolazione vigente in materia. Per maggiori dettagli, consulta il&nbsp;contratto . Quali sono le condizioni economiche dell’offerta Fixa Time 24 Click per il gas e come si compone il prezzo Per la fornitura del",
+    "della fornitura e farti un'idea della spesa complessiva Informazioni sulla fornitura Tante indicazioni utili per gestire al meglio la tua fornitura o richiedere assistenza a Plenitude FIXA TIME 24 CLICK LUCE VALIDA DAL 22/11/26 AL 03/12/26 Offerta a prezzo fisso per la fornitura di energia elettrica Codice offerta: 026160ESFML58XXLFIXA24VCLI221126, 026160ESFFL58XXLFIXA24VCLI221126 - Clienti domestici Venditore Eni Plenitude S.p.A. Società Benefit www.eniplenitude.com Numero telefonico: 800 900 700 oppure 02 444141 se da telefono cellulare Indirizzo di posta: Casella postale 71 -20068, Peschiera Borromeo (MI) Indirizzo di posta elettronica: servizioclienti@eniplenitude.com Durata del contratt",
+    ".A. Società Benefit www.eniplenitude.com Numero telefonico: 800 900 700 oppure 02 444141 se da telefono cellulare Indirizzo di posta: Casella postale 71 -20068, Peschiera Borromeo (MI) Indirizzo di posta elettronica: servizioclienti@eniplenitude.com Durata del contratto Indeterminata Condizioni dell'offerta Tale offerta è disponibile nel caso in cui il PdP oggetto del Contratto rifornisce un \u0019abitazione e eventuali locali annessi collegati allo stesso PdP con potenza impegnata non superiore a 15 kW. Metodi e canali di pagamento Le modalità e i termini per il pagamento delle fatture sono definiti nel rispetto della normativa vigente. Puoi avvalerti delle seguenti modalità di pagamento: presso",
+    "ercato, consultare il sito www.ilportaleofferte.it FAC-SIMILE FIXA TIME 24 CLICK Scheda Sintetica dell'offerta (valida dal 22/11/26 al 03/12/26) SCHEDA_SINT_LFIXA24VCLI221126_CLICK_20261122_20261203 3/5 *Escluse imposte e tasse Condizioni economiche Prezzo Fisso per 24 mesi La scelta di un \u0019offerta di questo tipo, rispetto a un \u0019offerta a prezzo variabile, può dipendere anche dalla propensione al rischio del Cliente. Optando per un prezzo fisso, il Cliente paga un corrispettivo definito in anticipo e non soggetto alle variazioni dei prezzi sui mercati all \u0019ingrosso dell \u0019energia elettrica; tuttavia, a fronte di tale mitigazione del rischio di volatilità dei prezzi, il corrispettivo applicato",
+    "a tua proposta di contratto sia stata formulata: i) attraverso tecniche di comunicazione a distanza (Portale, Double Opt-in, come indicato al primo paragrafo del presente articolo), il Cliente potrà esercitare il Diritto di Ripensamento senza alcuna penalità e senza specificarne il motivo entro i quattordici giorni successivi alla data di perfezionamento del Contratto. ii) attraverso tutti gli altri canali commerciali, il Cliente potrà esercitare il Diritto di Ripensamento senza alcuna penalità e senza specificarne il motivo entro i trenta giorni successivi alla data di perfezionamento del Contratto. Per maggiori dettagli si fa riferimento in dettaglio all'art. 3 delle CGC ed al modulo di ri",
+    "aggiori dettagli fare riferimento all'art. 10 delle CGC allegate. FAC-SIMILE FIXA TIME 24 CLICK Scheda Sintetica dell'offerta (valida dal 22/11/26 al 03/12/26) SCHEDA_SINT_LFIXA24VCLI221126_CLICK_20261122_20261203 5/5 Modalità e oneri per il recesso Onere di recesso anticipato Nessuno Operatore commerciale Codice identificativo Data e firma Nota: In caso di proposta contrattuale del cliente domestico ocliente non domestico, se il venditore non invia l \u0019accettazione della proposta entro 45 giorni solari dalla sottoscrizione da parte del cliente, la proposta si considera decaduta. Nota: Il cliente, prima di sottoscrivere la nuova offerta, èinvitato averificare la presenza di oneri di recesso a",
+    "l venditore non invia l \u0019accettazione della proposta entro 45 giorni solari dalla sottoscrizione da parte del cliente, la proposta si considera decaduta. Nota: Il cliente, prima di sottoscrivere la nuova offerta, èinvitato averificare la presenza di oneri di recesso anticipato dal contratto di fornitura attualmente in essere. Documenti allegati alla scheda sintetica Modulo per l \u0019esercizio del ripensamento Per quanto riguarda l'esercizio del diritto di ripensamento del cliente, si fa riferimento al modulo \"Modulo per l \u0019esercizio del ripensamento\" presente all'interno delle Condizioni Generali Contrattuali (\"CGC\") allegate al presente plico contrattuale. Livelli di qualità commerciale Per qu"
+   ],
+   "errori": [],
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2094
+  },
+  {
+   "codice": "026160ESFML58XXLFIXA24VCLI221126",
+   "nome": "Fixa Time 24 Click Luce",
+   "piva": "12300020158",
+   "url": "https://eniplenitude.com/offerta/casa/gas-e-luce/fixa-time-click",
+   "pdf": [
+    {
+     "url": "https://eniplenitude.com/content/dam/plenitude-it/documenti/pdf/campagna/allegati-offerte/S_SINT_CLICK_LFIXA24V.pdf",
+     "titolo": "Scheda Sintetica luce",
+     "caratteri": 15293
+    },
+    {
+     "url": "https://eniplenitude.com/content/dam/plenitude-it/documenti/pdf/campagna/allegati-offerte/S_SINT_CLICK_GFIXA24.pdf",
+     "titolo": "Scheda Sintetica gas",
+     "caratteri": 14843
+    },
+    {
+     "url": "https://eniplenitude.com/content/dam/plenitude-it/documenti/pdf/campagna/allegati-offerte/CE_DUAL_CLICK_LFIXA24V-GFIXA24.pdf",
+     "titolo": "Condizioni economiche",
+     "caratteri": 17225
+    },
+    {
+     "url": "https://eniplenitude.com/content/dam/plenitude-it/documenti/pdf/campagna/allegati-offerte/DUAL_CLICK_LFIXA24V-GFIXA24.pdf",
+     "titolo": "consulta il&nbsp;contratto",
+     "caratteri": 196512
+    },
+    {
+     "url": "https://eniplenitude.com/content/dam/enigaseluce/documenti/campagna/allegati-offerte/DUAL_CLICK_LFIXA24V-GFIXA24.pdf",
+     "nota": "errore HTTP 404"
+    }
+   ],
+   "esito": "nessuna",
+   "estratto": "oneredirecessoanticipatonessunooperatorecommercialecodiceidentificativodataefirmanota:incasodipropostacontrattualedelcli",
+   "estratti": [
+    " Fixa Time 24 Click Offerta Luce e Gas a Prezzo Fisso e uno sconto solo online | Eni Plenitude Vai al contenuto principale Accedi MENU CASA Offerte energia Offerte energia Offerte energia IN PRIMO PIANO Fixa Black Friday L’offerta con i corrispettivi fissi a consumo per 24 mesi. SCOPRI DI PIÙ Energia &#43; Fibra un’abbinata imperdibile. SCOPRI DI PIÙ Adotta un pannello Non puoi installare un pannello solare? Adottalo! SCOPRI DI PIÙ PER LA TUA CASA Offerte luce e gas Offerte luce Offerte",
+    "8:00 alle 19:00 dal lunedì al venerdì escluse festività nazionali) e F23 (tutte le ore dell’anno non comprese in fascia F1).&nbsp;Verranno applicati i valori biorari del Corrispettivo Luce pari a F1&nbsp;0,1532 €/kWh e F23 0,1458 €/kWh. Per l’intera durata del contratto l’energia elettrica fornita da Eni Plenitude sarà certificata, tramite garanzie d’origine di provenienza europea, come immessa in rete e prodotta da impianti alimentati al 100% da fonti rinnovabili come previsto dalla regolazione vigente in materia. Per maggiori dettagli, consulta il&nbsp;contratto . Quali sono le condizioni economiche dell’offerta Fixa Time 24 Click per il gas e come si compone il prezzo Per la fornitura del",
+    "della fornitura e farti un'idea della spesa complessiva Informazioni sulla fornitura Tante indicazioni utili per gestire al meglio la tua fornitura o richiedere assistenza a Plenitude FIXA TIME 24 CLICK LUCE VALIDA DAL 22/11/26 AL 03/12/26 Offerta a prezzo fisso per la fornitura di energia elettrica Codice offerta: 026160ESFML58XXLFIXA24VCLI221126, 026160ESFFL58XXLFIXA24VCLI221126 - Clienti domestici Venditore Eni Plenitude S.p.A. Società Benefit www.eniplenitude.com Numero telefonico: 800 900 700 oppure 02 444141 se da telefono cellulare Indirizzo di posta: Casella postale 71 -20068, Peschiera Borromeo (MI) Indirizzo di posta elettronica: servizioclienti@eniplenitude.com Durata del contratt",
+    ".A. Società Benefit www.eniplenitude.com Numero telefonico: 800 900 700 oppure 02 444141 se da telefono cellulare Indirizzo di posta: Casella postale 71 -20068, Peschiera Borromeo (MI) Indirizzo di posta elettronica: servizioclienti@eniplenitude.com Durata del contratto Indeterminata Condizioni dell'offerta Tale offerta è disponibile nel caso in cui il PdP oggetto del Contratto rifornisce un \u0019abitazione e eventuali locali annessi collegati allo stesso PdP con potenza impegnata non superiore a 15 kW. Metodi e canali di pagamento Le modalità e i termini per il pagamento delle fatture sono definiti nel rispetto della normativa vigente. Puoi avvalerti delle seguenti modalità di pagamento: presso",
+    "ercato, consultare il sito www.ilportaleofferte.it FAC-SIMILE FIXA TIME 24 CLICK Scheda Sintetica dell'offerta (valida dal 22/11/26 al 03/12/26) SCHEDA_SINT_LFIXA24VCLI221126_CLICK_20261122_20261203 3/5 *Escluse imposte e tasse Condizioni economiche Prezzo Fisso per 24 mesi La scelta di un \u0019offerta di questo tipo, rispetto a un \u0019offerta a prezzo variabile, può dipendere anche dalla propensione al rischio del Cliente. Optando per un prezzo fisso, il Cliente paga un corrispettivo definito in anticipo e non soggetto alle variazioni dei prezzi sui mercati all \u0019ingrosso dell \u0019energia elettrica; tuttavia, a fronte di tale mitigazione del rischio di volatilità dei prezzi, il corrispettivo applicato",
+    "a tua proposta di contratto sia stata formulata: i) attraverso tecniche di comunicazione a distanza (Portale, Double Opt-in, come indicato al primo paragrafo del presente articolo), il Cliente potrà esercitare il Diritto di Ripensamento senza alcuna penalità e senza specificarne il motivo entro i quattordici giorni successivi alla data di perfezionamento del Contratto. ii) attraverso tutti gli altri canali commerciali, il Cliente potrà esercitare il Diritto di Ripensamento senza alcuna penalità e senza specificarne il motivo entro i trenta giorni successivi alla data di perfezionamento del Contratto. Per maggiori dettagli si fa riferimento in dettaglio all'art. 3 delle CGC ed al modulo di ri",
+    "aggiori dettagli fare riferimento all'art. 10 delle CGC allegate. FAC-SIMILE FIXA TIME 24 CLICK Scheda Sintetica dell'offerta (valida dal 22/11/26 al 03/12/26) SCHEDA_SINT_LFIXA24VCLI221126_CLICK_20261122_20261203 5/5 Modalità e oneri per il recesso Onere di recesso anticipato Nessuno Operatore commerciale Codice identificativo Data e firma Nota: In caso di proposta contrattuale del cliente domestico ocliente non domestico, se il venditore non invia l \u0019accettazione della proposta entro 45 giorni solari dalla sottoscrizione da parte del cliente, la proposta si considera decaduta. Nota: Il cliente, prima di sottoscrivere la nuova offerta, èinvitato averificare la presenza di oneri di recesso a",
+    "l venditore non invia l \u0019accettazione della proposta entro 45 giorni solari dalla sottoscrizione da parte del cliente, la proposta si considera decaduta. Nota: Il cliente, prima di sottoscrivere la nuova offerta, èinvitato averificare la presenza di oneri di recesso anticipato dal contratto di fornitura attualmente in essere. Documenti allegati alla scheda sintetica Modulo per l \u0019esercizio del ripensamento Per quanto riguarda l'esercizio del diritto di ripensamento del cliente, si fa riferimento al modulo \"Modulo per l \u0019esercizio del ripensamento\" presente all'interno delle Condizioni Generali Contrattuali (\"CGC\") allegate al presente plico contrattuale. Livelli di qualità commerciale Per qu"
+   ],
+   "errori": [],
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2095
+  },
+  {
+   "codice": "000362ESFML01XXZL16X2D240000A000",
+   "nome": "E.ON LuceClick Per 24",
+   "piva": "03429130234",
+   "url": "https://www.eon-energia.com/luce/casa/offerta-luce-prezzo-fisso-24-mesi.html",
+   "pdf": [],
+   "esito": "pagina_non_raggiungibile",
+   "estratto": "",
+   "estratti": [],
+   "errori": [
+    "pagina: HTTP 403"
+   ],
+   "venditore": "E.ON Energia S.p.A.",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2101
+  },
+  {
+   "codice": "004313ESFML01XXE26QF2FIXDSP15361",
+   "nome": "EE FISSO DOMESTICO NOVEMBRE",
+   "piva": "00821860947",
+   "url": "https://www.italiangas.it/offerte-luce-e-gas/",
+   "pdf": [
+    {
+     "url": "https://www.italiangas.it/wp-content/uploads/2026/11/Nota-informativa-per-il-cliente-finale__2026.pdf",
+     "titolo": "Condizioni Generali di contratto",
+     "caratteri": 81747
+    },
+    {
+     "url": "https://www.italiangas.it/casa/condizionatori/",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    "i Area clienti Inviaci una segnalazione Chiamaci 800.166.122 Numero verde, solo da fisso 0875 872049 Da fisso e mobile Contatti Scrivici Italiangas Point Lavora con noi Home Offerte luce e gas Offerte luce e gas Scopri la migliore offerta luce e gas prezzo fisso dedicata alla tua casa o alla tua azienda Ti sei mai domandato perch&eacute; le bollette luce e gas continuano a crescere nonostante tu abbia gi&agrave; cambiato fornitore pi&ugrave; volte? La realt&agrave; &egrave; che la maggior parte delle offerte luce e gas del mercato nasconde costi aggiuntivi, clausole penalizzanti e aumenti improvvisi che trasformano ogni promozione apparentemente conveniente in una trappola economica. Adesso ",
+    "to perch&eacute; le bollette luce e gas continuano a crescere nonostante tu abbia gi&agrave; cambiato fornitore pi&ugrave; volte? La realt&agrave; &egrave; che la maggior parte delle offerte luce e gas del mercato nasconde costi aggiuntivi, clausole penalizzanti e aumenti improvvisi che trasformano ogni promozione apparentemente conveniente in una trappola economica. Adesso puoi dire addio a questo problema. Scopri le offerte luce e gas Italiangas per la tua casa Luce Prezzo Variabile Offerta prezzo variabile luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta prezzo fisso luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta luce seconda casa Scopri l&rsquo;offerta Luce Prezzo V",
+    "i promozione apparentemente conveniente in una trappola economica. Adesso puoi dire addio a questo problema. Scopri le offerte luce e gas Italiangas per la tua casa Luce Prezzo Variabile Offerta prezzo variabile luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta prezzo fisso luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta luce seconda casa Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta BOX casa Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta prezzo variabile luce condominio Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta luce Plus casa Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo variabile gas casa Scopri l&rsquo;offerta Gas Prezzo Fisso Offer",
+    "rsquo;offerta Luce Prezzo Variabile Offerta prezzo variabile luce condominio Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta luce Plus casa Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo variabile gas casa Scopri l&rsquo;offerta Gas Prezzo Fisso Offerta prezzo fisso gas casa Scopri l&rsquo;offerta Gas Prezzo Fisso Offerta gas seconda casa Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo variabile gas condominio Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta Gas Plus Scopri l&rsquo;offerta Scopri le offerte luce e gas business di Italiangas Luce Prezzo Variabile Offerta prezzo variabile luce business Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo va",
+    "enienti della giornata. Immagina di tornare a casa e trovare l&rsquo;ambiente perfettamente climatizzato, sapendo che il sistema ha scelto autonomamente il momento pi&ugrave; economico per raggiungere la temperatura ideale. Con le offerte luce e gas prezzo fisso dedicate alle famiglie, puoi finalmente pianificare il budget domestico senza ansie: costi bloccati, trasparenza e la certezza di aver scelto la soluzione pi&ugrave; conveniente del mercato italiano. La tua offerta diventa un investimento intelligente che migliora la qualit&agrave; della vita riducendo sensibilmente le spese energetiche . Scopri le offerte Casa Italiangas per la tua attivit&agrave; Offerta luce gas: soluzioni energet",
+    "be le forniture e servizi coordinati . Italiangas offre soluzioni complete che massimizzano il risparmio attraverso l&rsquo; ottimizzazione intelligente di tutti i consumi energetici della tua casa o azienda. Cosa include un&rsquo;offerta luce e gas prezzo fisso? Un&rsquo; offerta luce e gas prezzo fisso garantisce tariffe bloccate per l&rsquo;intera durata contrattuale, proteggendoti dalle oscillazioni del mercato energetico . Le nostre soluzioni includono prezzi trasparenti senza costi nascosti , tecnologie di ottimizzazione automatica e assistenza dedicata per massimizzare sempre la convenienza della tua fornitura. Come scegliere la miglior offerta luce e gas per le mie esigenze? Per iden",
+    "Diritto di Ripensamento : diritto di recesso che il Cliente Consumatore o Condominio può esercitare, ai sensi del Codice dlCnsmnmdtrmndsgtdfntnlprgrf“Drttdrpnsmnt” ; il Cliente ha diritto a cambiare idea sulla sottoscrizione effettuata, senza alcuna penalità e senza specificarne il motivo, anche con riferimento ad una sola somministrazione, liberandosi dal contratto concluso. Distributore Elettrico : soggetto esercente, in regime di concessione, l’ttvtddstrbznmsrdll’nrglttrcllcrtècnnsslPdFdl Cliente. Distributore Gas sggtt srcnt n rgm d cncssn l’ttvt d distribuzione e misura del Gas, alla cui rete è connesso il PdF del Cliente. Distributori : soggett i esercent i ndstntmntl’ttvtdDstrbtrElttr",
+    "o un condominio, qualora formuli la Proposta di Contratto per Switch o Cambio Prodotto o Attivazione fuori dai locali commerciali o attraverso tecniche di comunicazione a distanza, il Cliente potrà esercitar e il diritto di ripensamento senza alcuna penalità e senza specificarne il motivo, anche con riferimento a una sola somministrazione, entro i quattordici giorni successivi alla data di perfezionamento del Contratto, come di seguito specificato. Il Cliente può esercitare il diritto di ripensamento comunicandolo a Itg cnldcntttdcll’rt14ppr compilando il Modulo ripensamento disponibile sul sito e allegato al presente Contratto, ferma restando, in caso di compilazione online, la conferma da "
+   ],
+   "errori": [],
+   "venditore": "ITALIAN GAS S.R.L.",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2159
+  },
+  {
+   "codice": "000368ESFML04XX4965662X261111XVE",
+   "nome": "Alperia Smile Easy",
+   "piva": "01745520211",
+   "url": "https://www.alperia.eu/offerta/alperia-smile-easy",
+   "pdf": [
+    {
+     "url": "https://www.alperia.eu/wp-content/uploads/2026/11/scheda-sintetica-it-OFF00000101726-2.pdf",
+     "titolo": "Scheda sintetica Alperia Smile Easy",
+     "caratteri": 13805
+    },
+    {
+     "url": "https://www.alperia.eu/wp-content/uploads/2026/11/condizioni-tecnico-economiche-it-OFF00000101726-2.pdf",
+     "titolo": "Condizioni Tecnico Economiche Alperia Smile Easy",
+     "caratteri": 6873
+    },
+    {
+     "url": "https://www.alperia.eu/cdn-cgi/l/email-protection",
+     "nota": "errore HTTP 404"
+    },
+    {
+     "url": "https://www.alperia.eu/wp-content/uploads/2026/11/condizioni-generali-fornitura-it-OFF00000101726-1.pdf",
+     "titolo": "Condizioni Generali Fornitura",
+     "caratteri": 67441
+    },
+    {
+     "url": "https://www.alperia.eu/casa/internet/condizioni-generali-contratto/",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "nessuna",
+   "estratto": "oneridirecessoanticipatonessuno.operatorecommercialecodiceidentificativoonominativofirmaedatadocumentiallegatiallascheda",
+   "estratti": [
+    "n viaggio Ricarica a casa Calore Teleriscaldamento Pompe di calore per la tua casa Energy Point Assistenza Contatti Modulistica e informazioni Domande frequenti Chi siamo DE IT Area clienti Solo Online Luce Fisso Alperia Smile Easy L&#8217;offerta a prezzo fisso per tutelarti dalle oscillazioni del mercato. I vantaggi di questa offerta Sottoscrivibile solo online Energia rinnovabile certificata con Garanzie d&#8217;origine Il prezzo monorario è 0,1584 €/kWh (Composto da un prezzo pari a 0,14400 €/kWh e perdite di rete pari a 0,01440 €/kWh), invariato per 36 mesi Quota fissa 109 €/POD/anno Dettagli offerta Luce Prezzo energia 0,1584 €/kWh Quota fissa 109 €/POD/anno Codice offerta: 000368ESFML",
+    "84 €/kWh Quota fissa 109 €/POD/anno Codice offerta: 000368ESFML04XX4965662X261111XVE L&#8217;offerta è attivabile solo online su alperia.eu Calcola il preventivo Attiva l&#039;offerta Per supporto chiama il numero verde 800-110-055 L&#8217;offerta a prezzo fisso per tutelarti dalle oscillazioni del mercato. Perché Alperia Energia verde Energia 100% da fonti rinnovabili, certificata tramite Garanzie di Origine (GO) Servizio clienti dedicato Puoi contare sempre su di noi anche dopo la sottoscrizione del contratto! Prezzi chiari, nessuna sorpresa Offerte semplici e trasparenti, senza costi nascosti. Cambiare è semplice Attivazione veloce Ti occorre soltanto la tua carta d&#8217;identità, il cod",
+    "a dal 11-11-2026 al 10-12-2026 Venditore Alperia Smart Services Srl, www.alperia.eu Numero telefonico: 800 110 055 Fax: +39 0471 987 131 Indirizzo di posta: via Dodiciville 8, 39100 Bolzano Canali di contatto consultabili sul sito alperia.eu/contact Durata del contratto Indeterminata Condizione dell'offerta L’offerta è riservata ai Clienti privati con punti di fornitura ad uso domestico di energia elettrica provenienti dal mercato di maggior tutela o da altro fornitore del mercato libero. Metodi e canali di pagamento Il Cliente è tenuto ad autorizzare l’addebito diretto in via continuativa nel proprio conto corrente (tramite SDD). Qualora il pagamento non avvenga tramite SDD, per qualsivogli",
+    "offerte disponibili nel mercato può consultare il Portale Offerte Luce e Gas www. ilportaleofferte.it. Alperia Smart Services Srl, Via Dodiciville 8, 39100 Bolzano www.alperia.eu Alperia Smart Services Srl Mercato Libero Condizioni Economiche Prezzo Prezzo Fisso per 36 mesi La scelta di un’offerta di questo tipo, rispetto a un’offerta a prezzo variabile, può dipendere anche dalla Sua propensione al rischio. Optando per un prezzo fisso, paga un corrispettivo definito in anticipo e non soggetto alle variazioni dei prezzi sui mercati all’ingrosso dell’energia elettrica; tuttavia, a fronte di tale mitigazione del rischio di volatilità dei prezzi, il corrispettivo applicato potrebbe risultare più",
+    "mese secondo le modalità indicate nelle Condizioni generali di fornitura. Per i Clienti di grandi dimensioni (Clienti diversi da quelli di piccole dimensioni) l'esercizio e le modalità di recesso sono regolate dalle Condizioni generali di fornitura. Oneri di recesso anticipato Nessuno. Operatore commerciale Codice identificativo o nominativo Firma e data Documenti allegati alla scheda sintetica - Modulo per l'esercizio del ripensamento - Livelli di qualità commerciale - Ogni ulteriore documento o informazione obbligatori ai sensi della normativa vigente Nota: In caso di proposta contrattuale del cliente domestico o cliente non domestico, se il venditore non invia l'accettazione della propost",
+    "ste e dell’IVA, a partire dalla data di attivazione della fornitura: Vendita di energia elettrica: Corrispettivi definiti dal Venditore Importo in valore unitario Corrispettivo annuo (componente CVS fissa) 109,00 €/anno Corrispettivo per il consumo (prezzo fisso) fino al 36° mese 0,15840 €/kWh Corrispettivo per il consumo (corrispettivo P) dal 37° mese PVar + 0,01100 €/kWh La scelta di un’offerta di questo tipo, rispetto a un’offerta a prezzo variabile, può dipendere anche dalla Sua propensione al rischio. Optando per un prezzo fisso, paga un corrispettivo definito in anticipo e non soggetto alle variazioni dei prezzi sui mercati all’ingrosso dell’energia elettrica; tuttavia, a fronte di tal"
+   ],
+   "errori": [],
+   "venditore": "ALPERIA SMART SERVICES SRL",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2159
+  },
+  {
+   "codice": "000592ESFML03XXDXX1126XMIAFIXWEB",
+   "nome": "MIA LUCE FIX WEB",
+   "piva": "02968430237",
+   "url": "https://www.magisenergia.it/it/casa/luce/mia-luce-fix",
+   "pdf": [
+    {
+     "url": "https://www.magisenergia.it/file/blocks/e_pdf_4_0-16305.pdf",
+     "titolo": "Scheda sintetica",
+     "caratteri": 14445
+    },
+    {
+     "url": "https://www.magisenergia.it/file/blocks/e_pdf_1_0-16305.pdf",
+     "titolo": "Condizioni economiche",
+     "caratteri": 9024
+    },
+    {
+     "url": "https://www.magisenergia.it/it/assistenza/attiva-un-nuovo-contratto/fornitura-gia-attiva/voltura-2",
+     "nota": "non pdf o troppo grande"
+    },
+    {
+     "url": "https://www.magisenergia.it/it/assistenza/attiva-un-nuovo-contratto/fornitura-da-attivare-o-riattivare/prima-attivazione",
+     "nota": "non pdf o troppo grande"
+    },
+    {
+     "url": "https://www.magisenergia.it/it/assistenza/gestisci-il-tuo-contratto/pagamenti-energia/domiciliazione-bancaria-sepa",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "nessuna",
+   "estratto": "oneredirecessoanticipatonessunooperatorecommercialecodiceidentificativoonominativodatadocumentiallegatiallaschedasinteti",
+   "estratti": [
+    "re questa offerta Scegli un prezzo sicuro bloccato per 24 mesi Energia elettrica certificata come prodotta da fonti rinnovabili, tramite sistema delle Garanzie d& 039;Origine. Scopri il nostro impegno per l& 039;ambiente Offerta chiara e trasparente Prezzo fisso, tranquillità MIA. L&#039;offerta DEDICATA AI NUOVI CLIENTI chiara semplice e trasparente. Codice offerta: 000592ESFML03XXDXX1126XMIAFIXWEB Con l'offerta MIA LUCE FIX , blocchi il prezzo per 24 mesi e l’energia è certificata come proveniente da fonti rinnovabili . Magis Energia si impegna all'annullamento di certificati GO (Garanzie Origine) che garantiscono che un quantitativo di energia elettrica pari a quello prelevato dal Cliente",
+    "ESFML03XXDXX1126XMIAFIXWEB OFFERTA VALIDA DAL 20/11/2026 AL 30/11/2026 Venditore Magis Energia S.p.A. - P.IVA 02968430237 Indirizzo di posta: Lungadige Galtarossa, 8 - 37133 Verona (VR) Sito internet: www.magisenergia.it Numero telefonico: 800552866 Durata del contratto Indeterminata Condizioni dell’offerta L’offerta è riservata a Clienti che non sono già sul mercato libero con Magis Energia. Metodi e canali di pagamento Bollettino postale; Bonifico bancario; Carta di credito; Domiciliazione bancaria; Domiciliazione postale; PayPal; recandosi alla posta e chiedendo la modalità di pagamento “senza bollettino postale” fornendo il codice cliente; dall’Area Clienti sul sito web o dall'App Magis ",
+    "kW - contratto per abitazione di residenza 6.000 1633,27 €/anno Per informazioni sulla spesa personalizzata e su altre offerte disponibili nel mercato può consultare il Portale Offerte Luce e Gas www.ilportaleofferte.it. CONDIZIONI ECONOMICHE Prezzo Prezzo fisso 24 mesi. La scelta di un’offerta di questo tipo, rispetto a un’offerta a prezzo variabile, può dipendere anche dalla Sua propensione al rischio. Optando per un prezzo fisso, paga un corrispettivo definito in anticipo e non soggetto alle variazioni dei prezzi sui mercati all’ingrosso dell’energia elettrica; tuttavia, a fronte di tale mitigazione del rischio di volatilità dei prezzi, il corrispettivo applicato potrebbe risultare più ba",
+    "esso dovrà rispettare il termine di preavviso attualmente stabilito da ARERA in 1 mese decorrente dal ricevimento della medesima comunicazione da parte di Magis Energia S.p.A.. Per maggiori informazioni visionare le Condizioni Generali di Fornitura. Onere di recesso anticipato Nessuno OPERATORE COMMERCIALE Codice identificativo o nominativo Data DOCUMENTI ALLEGATI ALLA SCHEDA SINTETICA • Livelli di qualità commerciale • Qualità commerciale • Modulo per l’esercizio del ripensamento Nota: In caso di proposta contrattuale del cliente domestico o cliente non domestico, se il venditore non invia l’accettazione della proposta entro 45 giorni solari dalla sottoscrizione da parte del cliente, la pro",
+    " venditore non invia l’accettazione della proposta entro 45 giorni solari dalla sottoscrizione da parte del cliente, la proposta si considera decaduta. Nota: Il cliente, prima di sottoscrivere la nuova offerta, è invitato a verificare la presenza di oneri di recesso anticipato dal contratto di fornitura attualmente in essere. Magis Energia S.p.A. Società per azioni soggetta ad attività di direzione e coordinamento di Magis S.p.A. Capitale sociale 5.271.481 € interamente versato. Codice fiscale, Partita iva, registro imprese VR 02968430237 - REA 298474 37133 Verona - Lungadige Galtarossa, 8 www.magisenergia.it 000592ESFML03XXDXX1126XMIAFIXWEB CONDIZIONI ECONOMICHE DI FORNITURA ENERGIA ELETTRI",
+    "i Cliente dotato di contatore meccanico, non in grado di rilevare l’energia elettrica consumata per fasce orarie, verrà applicato il valore medio mensile monorario F0 del PUN Index GME, in sostituzione del valore differenziato per fasce) L’offerta a prezzo fisso prevede l’applicazione della Componente di commercializzazione in quota annua e del corrispettivo denominato Componente energia fisso ed invariabile per 24 mesi dalla data di attivazione dell’offerta, dipendente dal consumo, non differenziato per fasce orarie, come indicato in tabella. * Fasce orarie F0: dalle 00.00 alle 24.00 di tutti i giorni dell’anno. Verrà inoltre applicato, a copertura dei costi del servizio di dispacciamento e",
+    "A ai sensi dell’articolo 48 del Testo Integrato delle disposizioni per l’erogazione dei servizi di vendita dell’energia elettrica di ultima istanza – TIV (Allegato A alla Delibera 362/2023/R/eel del 04/08/2023 e ss.mm.ii.). La scelta di un’offerta a prezzo fisso, rispetto a un’offerta a prezzo variabile, può dipendere anche dalla propensione al rischio del Cliente. Optando per un prezzo fisso, il Cliente paga un corrispettivo definito in anticipo e non soggetto alle variazioni dei prezzi sui mercati all’ingrosso dell’energia elettrica; tuttavia, a fronte di tale mitigazione del rischio di volatilità dei prezzi, il corrispettivo applicato potrebbe risultare più basso o più elevato rispetto ai"
+   ],
+   "errori": [],
+   "venditore": "Magis Energia S.p.A.",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2164
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NC0000",
+   "nome": "PUN CONSUMER 6",
+   "piva": "10988541008",
+   "url": "https://www.lenergia.eu/",
+   "pdf": [
+    {
+     "url": "https://supporto.lenergia.eu/informative-contrattuali/",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "pdf_illeggibili",
+   "estratto": "",
+   "estratti": [],
+   "errori": [],
+   "venditore": "LENERGIA SPA",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2860
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NCGREE",
+   "nome": "PUN CONSUMER 6 GREEN",
+   "piva": "10988541008",
+   "url": "https://www.lenergia.eu/",
+   "pdf": [
+    {
+     "url": "https://supporto.lenergia.eu/informative-contrattuali/",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "pdf_illeggibili",
+   "estratto": "",
+   "estratti": [],
+   "errori": [],
+   "venditore": "LENERGIA SPA",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2902
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NC0000",
+   "nome": "PUN CONSUMER 8",
+   "piva": "10988541008",
+   "url": "https://www.lenergia.eu/",
+   "pdf": [
+    {
+     "url": "https://supporto.lenergia.eu/informative-contrattuali/",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "pdf_illeggibili",
+   "estratto": "",
+   "estratti": [],
+   "errori": [],
+   "venditore": "LENERGIA SPA",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2903
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NCGREE",
+   "nome": "PUN CONSUMER 8 GREEN",
+   "piva": "10988541008",
+   "url": "https://www.lenergia.eu/",
+   "pdf": [
+    {
+     "url": "https://supporto.lenergia.eu/informative-contrattuali/",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "pdf_illeggibili",
+   "estratto": "",
+   "estratti": [],
+   "errori": [],
+   "venditore": "LENERGIA SPA",
+   "profili": [
+    "casa Dario"
+   ],
+   "spesaIndicativa": 2945
+  },
+  {
+   "codice": "000453ESFML01XX51726SegnoXVxLSEV",
+   "nome": "Segno-V-Luce Fix CipCip",
+   "piva": "01884540467",
+   "url": "https://www.cipcip.it",
+   "pdf": [
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/condizioni-utilizzo.pdf",
+     "titolo": "Condizioni di Utilizzo",
+     "caratteri": 20476
+    },
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/privacy-policy.pdf",
+     "titolo": "Privacy Policy",
+     "caratteri": 547
+    },
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/responsabile-protezione-dati.pdf",
+     "titolo": "Responsabile Protezione Dati",
+     "caratteri": 17
+    },
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/trasparenza-offerta.pdf",
+     "titolo": "Come selezioniamo le offerte",
+     "caratteri": 4126
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    "dal fornitore ad es e sulle eloit minime di upload e download indiate enoloie pi performanti o alori di eloit superiori determinano un punteio maiore Flessibilità enono presi in esame elementi uali la durata minima ontrattuale la presena di eentuali penali per il reesso e leentuale disponiilit di periodi di proa fferte on inoli ridotti ottenono puntei pi eleati I punteggi attribuiti ai tre criteri vengono successivamente ponderati in funzione delle preferenze espresse: il criterio da te indicato come prioritario incide maggiormente sul calcolo del punteggio finale, seguito dal secondo e dal terzo. La Piattaforma genera così una graduatoria personalizzata delle offerte, ordinate dalla più coe",
+    "i. In caso contrario, non è consentito l’utilizzo del Servizio, né il conferimento del mandato a CipCip. Qualora vengano rese dichiarazioni false in merito all’età o alla capacità di agire, sarai personalmente responsabile delle conseguenze civili e penali derivanti, anche ai sensi del D.P.R. 28 dicembre 2000, n. 445, in materia di dichiarazioni sostitutive di certificazioni. Puoi decidere in qualsiasi momento di cancellare definitivamente il tuo account utilizzando la funzione “Cancella il tuo account” disponibile nella tua area personale. La cancellazione sarà completata entro 30 giorni dalla richiesta, termine necessario per gestire eventuali pratiche in corso sottoscritte prima della ric",
+    "sponibili sul Portale Offerte, non proseguiamo lungo la classifica per sostituirlo: verranno caricate non appena tornano disponibili. Quali offerte prendiamo Per ciascun fornitore selezioniamo due offerte per ciascuna fornitura: • la più economica a prezzo fisso ; • la più economica a prezzo variabile . Consideriamo solo offerte proposte al pubblico senza condizioni vincolanti su prodotti, servizi, modalità d'uso dell'energia o canali di vendita . Il profilo di consumo di riferimento Per individuare l’offerta più economica di ciascun fornitore usiamo un profilo di consumo standard, lo stesso utilizzato da ARERA nelle proprie analisi di mercato, così che le offerte siano confrontabili tra lor"
+   ],
+   "errori": [],
+   "venditore": "Segnoverde S.p.A.",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 955
+  },
+  {
+   "codice": "001231ESFML01XXE103X20112603GNFL",
+   "nome": "FACILE FIX LUCE 24",
+   "piva": "01219980529",
+   "url": "https://www.estra.it/offerte-luce-gas-casa/facile-fix-luce",
+   "pdf": [
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Protocollo_di_autoregolazione_volontaria_Estra.pdf",
+     "titolo": "Scaricalo e leggilo",
+     "caratteri": 24795
+    },
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Diritto-ripensamento-DF-Rev_07-2026-SFC.pdf",
+     "titolo": "Diritto di ripensamento",
+     "caratteri": 1143
+    },
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Modulo-reclami-DF-Rev_07-2026-SFC.pdf",
+     "titolo": "Modulo reclami",
+     "caratteri": 2368
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    "ione Tutto Vedi offerte Azioni rapide Offerta Luce Offerta Gas Voltura SIAMO ESTRA L’energia vicina a te Ogni giorno diamo luce e calore alle case e alle imprese, con soluzioni attente al risparmio e all’ambiente. Scopri di più Facile Fix Luce 24 Un prezzo bloccato per 24 mesi, attivi dove vuoi e gestisci tutto con App. giorni 0 ore 0 minuti 0 secondi 0 ONLINE LUCE GAS facile fix luce 24 Per la tua energia tutta online Stima spesa 69 ,43 €/mese 833,10 €/anno Prezzo fisso e bloccato per 24 mesi: 0,184 €/kWh Componente di commercializzazione: 4,00 €/mese (48 €/anno) Scopri questa offerta PROMOZIONI Attiva Luce e Gas Approfitta subito delle nostre offerte esclusive! Accendi luce e gas ACCEDI AL",
+    "a contratti che prevedono:  lobbligo del rispetto del Codice di Condotta Commerciale, del Codice del Consumo, del Codice Privacy e del Codice Etico di Estra da parte di tutto il personale, anche quello impiegato occasionalmente; lapplicazione di penali nel caso di mancato rispetto del livello di qualità atteso; lintroduzione di meccanismi premianti in caso di superamento del livello di qualità atteso; la risoluzione del contratto in caso di violazioni del Codice di Condotta Commerciale, del Codice di consumo, del Codice Privacy e del Codice Etico di Estra.Al fine di rafforzare il proprio sistema di controlli sulloperato dei partner commerciali, Estra ha predisposto una serie di claus",
+    "odiche tramite dei test in grado di misurare la conoscenza delle offerte proposte, del Codice di Condotta Commerciale e del Codice del Consumo. Il mancato superamento dei test può portare allallontanamento del singolo venditore, allapplicazione di penali e, nei casi più gravi alla risoluzione del contratto. 9 Misure previste 3.Art. 6 - Identificazione degli agenti di vendita e partner commercialiIl personale commerciale, nel caso in cui contatti il Cliente in luoghi diversi dalla sede o dagli uffici commerciali di Estra, è obbligato a indentificarsi, esibendo il proprio tesserino di riconoscimento.In caso di contatto telefonico, loperatore commerciale deve fornire gli elementi identificat"
+   ],
+   "errori": [],
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "profili": [
+    "casa tipo"
+   ],
+   "spesaIndicativa": 962
+  },
+  {
+   "codice": "001715ESVFL01XXLUCECASAWEBVARIAB",
+   "nome": "LUCE CASA WEB VARIABILE",
+   "piva": "03272140231",
+   "url": "https://lupatotinagaseluce.it/luce/offerte-energia-elettrica/condizioni-luce-casa-web-variabile/",
+   "pdf": [
+    {
+     "url": "https://lupatotinagaseluce.it/wp-content/uploads/2026/07/Scheda-sintetica-001715ESVFL01XXLUCECASAWEBVARIAB-luglio-2026.pdf",
+     "titolo": "scheda sintetica dell&#8217;offerta",
+     "caratteri": 26434
+    },
+    {
+     "url": "https://lupatotinagaseluce.it/wp-content/uploads/2026/07/Condizioni-economiche-ee-dom-001715ESVFL01XXLUCECASAWEBVARIAB.pdf",
+     "titolo": "condizioni economiche dell&#8217;offerta",
+     "caratteri": 5328
+    },
+    {
+     "url": "https://lupatotinagaseluce.it/wp-content/uploads/2026/07/Mod.-7.5.4EG-rev.-0-del-01.01.2026_Condizioni-generali-di-fornitura.pdf",
+     "titolo": "condizioni generali dell&#8217;offerta",
+     "caratteri": 99746
+    },
+    {
+     "url": "https://lupatotinagaseluce.it/wp-content/uploads/2026/07/Glossario-ee-001715ESVFL01XXLUCECASAWEBVARIAB.pdf",
+     "titolo": "glossario dell&#8217;offerta",
+     "caratteri": 51682
+    },
+    {
+     "url": "https://lupatotinagaseluce.it/wp-content/uploads/2026/05/MIX-ENERGETICO-2024.pdf",
+     "titolo": "MIX energetico",
+     "caratteri": 1
+    }
+   ],
+   "esito": "nessuna",
+   "estratto": "oneredirecessoanticipatonessunooperatorecommercialecodiceidentificativoonominativofirmaedatadocumentiallegatiallaschedas",
+   "estratti": [
+    " telefonico: 0458753215 Numero verde: 800833315 Indirizzo di posta: Via San Sebastiano 6 – 37057 San Giovanni Lupatoto (VR) Indirizzo di posta elettronica: info@lupatotinagas.it Indirizzo pec: lupatotinagas@legalmail.it Servizio WhatsApp: 3714635111 Durata del contratto Indeterminato Condizioni dell’offerta Clienti ad uso domestico alimentati in bassa tensione che hanno richiesto l’attivazione della fornitura a mezzo web con obbligo di domiciliazione bancaria e recapito della fattura a mezzo mail. Metodi e canali di pagamento Addebito in c/c bancario o postal e Frequenza di fatturazione • Fatturazione Mensile: viene applicata a tutti i clienti domestici in Bassa Tensione e, secondo la vigent",
+    " utile secondo le tempistiche e le modalità previste da ARERA. Saranno addebitati al Cliente in fattura gli importi relativi a prestazioni accessorie, specifiche o amministrative del Distributore come previste da normativa o da listino dello stesso. Onere di recesso anticipato Nessuno OPERATORE COMMERCIALE Codice identificativo o nominativo Firma e data DOCUMENTI ALLEGATI ALLA SCHEDA SINTETICA • Modulo per l’esercizio del diritto di ripensamento • Livelli di qualità commerciale • Mix energetico Nota: In caso di proposta contrattuale del cliente domestico o cliente non domestico, se il venditore non invia l’accettazion e della proposta entro 45 giorni solari dalla sottoscrizione da parte del ",
+    "automatiche Qualora il contratto preveda, nell’arco di 12 mesi, evoluzioni automatiche delle condizioni economiche che comportino un aumento dei corrispettivi unitari determinati dal venditore, lo scadere o la riduzione di sconti, il passaggio da un prezzo fisso ad un prezzo variabile ovvero il passaggio da un prezzo variabile ad un prezzo fisso, il venditore è tenuto a darne comunicazione in forma scritta a ciascuno dei clienti finali interessati in modo che tale comunicazione pervenga ai medesimi clienti con un preav viso non inferiore a 2 mesi rispetto al termine dei suddetti 12 mesi. Fatta salva prova contraria, la comunicazione si presume ricevuta trascorsi 10 giorni dall’invio effettua",
+    " per una maggiore comprensione dell’offerta da parte del cliente finale, a titolo di esempio il portale o la pagina privata del cliente all’interno del sito del venditore. Per le offerte con struttura di prezzo non convenzionale (ovvero né offerta a prezzo fisso, né offerta a prezzo variabile), o con una struttura di prezzo avente maggiore granularità rispetto alle fasce amministrate multiorarie di prezzo, sono indicate eventuali ulteriori informazioni necessarie al cliente finale per la ricostruzione dell’applicazione dell’offerta nel periodo di fatturazione a cui si riferisce la bolletta, ivi compreso un rimando a strumenti appositamente sviluppati, quali, per esempio, applicazioni informa",
+    "ell’offerta commerciale (e abbinato alla fornitura nel RCU). Corrisponde, pertanto, al codice relativo alle più recenti condizioni economiche applicate al cliente finale. tipologia di offerta Indica se l’offerta applicata nella bolletta un’offerta a prezzo fisso, a prezzo variabile oppure altra tipologia, ivi comprese le offerte con struttura di prezzo non convenzionale. altre, eventuali, caratteristiche dell’offerta sotto il profilo economico In questo campo sono indicate le informazioni sulle condizioni economiche dell’offerta non già ricomprese nelle precedenti sezioni (ad esempio, se i prezzi sono differenziati sulla base di più fasce orarie, ovvero scaglioni di consumo, ovvero raggruppa",
+    "zioni economiche È la data ultima in cui sono valide le condizioni economiche attualmente applicate. data di scadenza del contratto, o indicazione che È, ove prevista, l’eventuale data di scadenza del contratto, o alternativamente, è indicato che la durata del contratto è a tempo sia un contratto a tempo indeterminato indeterminato (in conformità con quanto stabilito dal Codice di condotta commerciale). oneri di recesso anticipato In questo campo è indicata la presenza o meno di penali applicabili in caso di recesso anticipato. totale di spesa dovuto per l’offerta nel periodo fatturato, con la distinzione tra la quota fissa e la quota per consumi Questa voce pari all’importo complessivo da p"
+   ],
+   "errori": [],
+   "venditore": "LUPATOTINA GAS E LUCE SRL",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 1206
+  },
+  {
+   "codice": "017247ESVFL09XX00000KINETICA0726",
+   "nome": "KINETICA",
+   "piva": "05050950657",
+   "url": "https://www.polisenergia.it/kinetica",
+   "pdf": [
+    {
+     "url": "https://www.polisenergia.it/web/content/2855?unique=1491b5e0c68d1f72102e8093f6be694a68614bdc&download=true",
+     "titolo": "Scheda sintetica Il riepilogo delle condizioni principali dell’offerta. ↗",
+     "caratteri": 12331
+    },
+    {
+     "url": "https://www.polisenergia.it/web/content/2854?unique=6a4168c092cd1c1cae1b0fbf685e2263af9da725&download=true",
+     "titolo": "Condizioni Tecnico Economiche Prezzi, durata e requisiti dell’offerta Kinetica. ↗",
+     "caratteri": 7921
+    },
+    {
+     "url": "https://www.polisenergia.it/cte-offerte",
+     "nota": "non pdf o troppo grande"
+    },
+    {
+     "url": "https://venuscrm.it/contratto_online/index.php?code_offerta=017247ESVFL09XX00000KINETICA0726&businessToken=aHJV5kxP9l7NVIyZ9xcM3yACeGqXRh4TOEFHM0nLbimWRKJO8MqZaOrckG01LSLpkeWX47w3gJQVjnxfZO4Yqk0BOOqpxZEH3osX&utm_source=landing_kinetica&utm_medium=hero&utm_campaign=kinetica_2026",
+     "nota": "non pdf o troppo grande"
+    },
+    {
+     "url": "https://venuscrm.it/contratto_online/index.php?code_offerta=017247ESVFL09XX00000KINETICA0726&businessToken=aHJV5kxP9l7NVIyZ9xcM3yACeGqXRh4TOEFHM0nLbimWRKJO8MqZaOrckG01LSLpkeWX47w3gJQVjnxfZO4Yqk0BOOqpxZEH3osX&utm_source=landing_kinetica&utm_medium=preventivo&utm_campaign=kinetica_2026",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "penale",
+   "estratto": "oneredirecessoanticipatoleggilerecensionisutrustpilot↗prezzierequisitidell’offertaenergiaperfasciapunf1/f2/f3+0,011€/kwhquotacommerciale72€/annoequivalentia6€/m",
+   "estratti": [
+    "ivo in tutta Italia. Conosci PolisEnergia → Come si forma il prezzo di Kinetica Luce La componente energia segue il prezzo di mercato. Il sovrapprezzo sul PUN e la quota commerciale restano fissi per 24 mesi. ✓ Senza interruzioni della luce ✓ Nessun onere di recesso anticipato Leggi le recensioni su Trustpilot ↗ Prezzi e requisiti dell’offerta Energia per fascia PUN F1/F2/F3 + 0,011 €/kWh Quota commerciale 72 €/anno equivalenti a 6 €/mese Durata condizioni 24 mesi Destinatari Utenze domestiche in bassa tensione Consumo annuo Inferiore a 10.999 kWh Pagamento e bolletta Addebito SDD · Email Richiesta di adesione entro 31 dicembre 2026 Voucher 52 € nelle competenze del 13° mese Dispacciamento, ",
+    "eficio. L’accredito non avviene nei primi 12 mesi né va confuso con la tredicesima bolletta. Posso cambiare fornitore senza interrompere la luce? Sì, il cambio fornitore avviene senza interrompere la luce. La scheda sintetica di Kinetica non prevede oneri di recesso anticipato. Nei documenti trovi le modalità e le tempistiche. Come pago e quando ricevo la bolletta? Con Kinetica paghi con addebito SDD sul conto corrente e ricevi la bolletta via email ogni due mesi. Il simulatore può mostrarti una media mensile, bimestrale o annua, sempre con il periodo indicato. Prenota un appuntamento con PolisEnergia Se il calendario non compare, aprilo in una nuova scheda. Documenti contrattuali I document",
+    "ivo in tutta Italia. Conosci PolisEnergia → Come si forma il prezzo di Kinetica Luce La componente energia segue il prezzo di mercato. Il sovrapprezzo sul PUN e la quota commerciale restano fissi per 24 mesi. ✓ Senza interruzioni della luce ✓ Nessun onere di recesso anticipato Leggi le recensioni su Trustpilot ↗ Prezzi e requisiti dell’offerta Energia per fascia PUN F1/F2/F3 + 0,011 €/kWh Quota commerciale 72 €/anno equivalenti a 6 €/mese Durata condizioni 24 mesi Destinatari Utenze domestiche in bassa tensione Consumo annuo Inferiore a 10.999 kWh Pagamento e bolletta Addebito SDD · Email Richiesta di adesione entro 31 dicembre 2026 Voucher 52 € nelle competenze del 13° mese Dispacciamento, ",
+    "eficio. L’accredito non avviene nei primi 12 mesi né va confuso con la tredicesima bolletta. Posso cambiare fornitore senza interrompere la luce? Sì, il cambio fornitore avviene senza interrompere la luce. La scheda sintetica di Kinetica non prevede oneri di recesso anticipato. Nei documenti trovi le modalità e le tempistiche. Come pago e quando ricevo la bolletta? Con Kinetica paghi con addebito SDD sul conto corrente e ricevi la bolletta via email ogni due mesi. Il simulatore può mostrarti una media mensile, bimestrale o annua, sempre con il periodo indicato. Prenota un appuntamento con PolisEnergia Se il calendario non compare, aprilo in una nuova scheda. Documenti contrattuali I document",
+    " Accetto . --> Gestisci cookie Scheda sintetica Offerta a prezzo indicizzata per la fornitura di Energia Elettrica Nome offerta KINETICA Codice offerta 017247ESVFL09XX00000KINETICA0726 Validità dal 01/07/2026 al 31/12/2026 Venditore POLISENERGIA SRL Durata del contratto Il contratto ha una durata indeterminata. Condizioni Offerta Offerta riservata a Clienti finali titolari di utenze ad uso \"domestico\" con un consumo annuo inferiore a 10999 kWh Metodi e canali di pagamento Il termine di pagamento è indicato in ciascuna bolletta e non potrà mai essere inferiore ai 10 giorni dalla data di emissione. Il pagamento potrà essere effettuato tramite: addebito diretto su conto corrente. Frequenza di f",
+    "te di PolisEnergia in tale ipotesi, il Cliente recede dal contratto secondo le seguenti modalità: a mezzo raccomandata A/R all \u0019indirizzo Via Terre delle Risaie, 4 - 84131 Salerno (SA) o via fax al Numero o via PEC all \u0019indirizzo polisenergia@pec.it Onere di recesso anticipato Nessuno Operatore Commerciale Codice identificativo o nominativo Firma e data Documenti allegati alla scheda sintetica Mix Energetico Modulo per l \u0019esercizio al ripensamento Livelli di qualità commerciale e informativa indennizzi automatici Informativa privacy Informativa bonus sociale Nota: In caso di proposta contrattuale del cliente domestico o cliente non domestico, se il venditore non invia l \u0019accettazione della p"
+   ],
+   "errori": [],
+   "venditore": "POLISENERGIA S.R.L.",
+   "profili": [
+    "casa tipo"
+   ],
+   "spesaIndicativa": 1233
+  },
+  {
+   "codice": "001227ESFML06XX00000002026T66011",
+   "nome": "Energia Sicura 36(MAS) trioraria",
+   "piva": "02125710208",
+   "url": "https://teaenergia.it/tea/homepage",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "testo non estraibile",
+   "estratti": [],
+   "errori": [],
+   "venditore": "TEA ENERGIA S.R.L.",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 35098
+  },
+  {
+   "codice": "001227ESFML06XX00000002026T66012",
+   "nome": "Energia Sicura 36(MAS) monoraria",
+   "piva": "02125710208",
+   "url": "https://teaenergia.it/tea/homepage",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "testo non estraibile",
+   "estratti": [],
+   "errori": [],
+   "venditore": "TEA ENERGIA S.R.L.",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 35258
+  },
+  {
+   "codice": "022119ESFML01XXFXALTRIUSI175SWIN",
+   "nome": "FXALTRIUSI175SWIN",
+   "piva": "07610960721",
+   "url": "https://www.camergasepower.com/",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "",
+   "estratti": [
+    "038; Power Casa Gas &#038; Power Business Solar energy E-mobility Assistenza Paga qui la tua bolletta Area Clienti X Luce e Gas per Casa e Imprese Tariffe semplici, Energia senza sorprese Con Camer Gas &amp; Power attivi la tua fornitura facilmente: Prezzo bloccato per 12 mesi Nessun costo di attivazione Bolletta digitale completa Assistenza reale, anche nei Camer Point LUCE GAS Mensile/Bimestrale PUN indicizzato Offerta Luce Fisso Tariffa monoraria: un unico prezzo valido per tutti i consumi, indipendente da giorno e orario (IVA e imposte escluse). Costo per consumi (energia) 0,175€ /kWh Prezzo fisso per 24 mesi Costo fisso annuo 84,00 €/POD /anno Escluse imposte e tasse Le condizioni econo",
+    "ale, anche nei Camer Point LUCE GAS Mensile/Bimestrale PUN indicizzato Offerta Luce Fisso Tariffa monoraria: un unico prezzo valido per tutti i consumi, indipendente da giorno e orario (IVA e imposte escluse). Costo per consumi (energia) 0,175€ /kWh Prezzo fisso per 24 mesi Costo fisso annuo 84,00 €/POD /anno Escluse imposte e tasse Le condizioni economiche applicate seguono quanto previsto dal contratto e dalla normativa vigente. Attiva Luce Scopri di più Visualizza condizioni economiche Mensile/Bimestrale Prezzo fisso 24 mesi Offerta Gas Fisso Prezzo della materia gas fisso per 24 mesi (IVA e imposte escluse). Contributo al consumo 0,86€ /smc Prezzo fisso per 24 mesi Costo fisso annuo 84,0",
+    "atto e dalla normativa vigente. Attiva Luce Scopri di più Visualizza condizioni economiche Mensile/Bimestrale Prezzo fisso 24 mesi Offerta Gas Fisso Prezzo della materia gas fisso per 24 mesi (IVA e imposte escluse). Contributo al consumo 0,86€ /smc Prezzo fisso per 24 mesi Costo fisso annuo 84,00 €/PDR /anno + 0,025 €/Smc Escluse imposte e tasse Le condizioni economiche applicate seguono quanto previsto dal contratto e dalla normativa vigente. Attiva Gas Scopri di più Visualizza condizioni economiche Luce e Gas per Casa e Imprese Tariffe semplici, Energia senza sorprese Con Camer Gas &amp; Power attivi la tua fornitura facilmente: Prezzo bloccato per 12 mesi Nessun costo di attivazione Boll",
+    "o quanto previsto dal contratto e dalla normativa vigente. Attiva Gas Scopri di più Visualizza condizioni economiche Luce e Gas per Casa e Imprese Tariffe semplici, Energia senza sorprese Con Camer Gas &amp; Power attivi la tua fornitura facilmente: Prezzo bloccato per 12 mesi Nessun costo di attivazione Bolletta digitale completa Assistenza reale, anche nei Camer Point LUCE GAS Mensile/Bimestrale Prezzo fisso 12 mesi Offerta Luce Fisso Costo per consumi (energia) 0,145€ /kWh Prezzo fisso per 12 mesi Costo fisso annuo 138,00 € /anno Escluse imposte e tasse + Altri costi non dipendenti da Camer Attiva Luce Scopri i dettagli dell'offerta Mensile/Bimestrale Prezzo fisso 12 mesi Offerta Gas Prez",
+    " 12 mesi Offerta Luce Fisso Costo per consumi (energia) 0,145€ /kWh Prezzo fisso per 12 mesi Costo fisso annuo 138,00 € /anno Escluse imposte e tasse + Altri costi non dipendenti da Camer Attiva Luce Scopri i dettagli dell'offerta Mensile/Bimestrale Prezzo fisso 12 mesi Offerta Gas Prezzo per consumi (materia prima) PSV + 0,08€ /smc Indice PSV mensile + contributo fisso 12 mesi Costo fisso annuo 138,00 € /anno Escluse imposte e tasse + Altri costi non dipendenti da Camer Attiva Gas Scopri i dettagli dell'offerta Soluzioni trasparenti Camer Gas &amp; Power per la tua fornitura di luce e gas Da 10 anni operiamo nel mercato libero con un approccio concreto, offrendo prezzi competitivi e condizi"
+   ],
+   "errori": [],
+   "venditore": "Camer Gas & Power srlu",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 35437
+  },
+  {
+   "codice": "038221ESFML01XX261116FWAUBSXPXXX",
+   "nome": "Fastweb Luce Business Fix 2.0",
+   "piva": "12878470157",
+   "url": "www.fastweb.it/energia",
+   "pdf": [
+    {
+     "url": "https://www.fastweb.it/downloads/PDF/famiglia/energia/Termini_e_Condizioni_Operazione_Promozionale_Black_Friday_202611.pdf",
+     "titolo": "Scopri i dettagli",
+     "caratteri": 2725
+    },
+    {
+     "url": "https://www.fastweb.it/downloads/PDF/trasparenza/informativa_privacy_call_me_back_extended.pdf?rel=20261123",
+     "titolo": "informativa sulla privacy",
+     "caratteri": 8866
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    " Fastweb Shop Scegli il tuo smartphone: lo paghi a rate ed è subito tuo. WI-FI +ENERGIA + MOBILE sconto fino a -25 € al mese Energia vedi tutto Fastweb Luce Business Flex Prezzo variabile per seguire l’andamento del mercato Fastweb Luce Business Fix Prezzo fisso bloccato per 36 mesi Internet vedi tutto Unlimited Business Fibra ultraveloce , 2 linee telefoniche, chiamate nazionali illimitate verso fissi e mobili, 1 IP pubblico, Business Assist, Assistenza Premium e Polizza assistenza ai locali commerciali Quixa. da 65&nbsp;&euro;&nbsp;/mese WI-FI +ENERGIA + MOBILE sconto fino a -25 € al mese Mobile vedi tutto Fastweb Mobile Business 150 GB e minuti illimitati anche in 5G * , 300 SMS e 32 GB i",
+    "p;&euro;&nbsp;/mese * 5G è disponibile nelle aree coperte dal servizio . WI-FI +ENERGIA + MOBILE sconto fino a -25 € al mese Energia vedi tutto Fastweb Luce Business Flex Prezzo variabile per seguire l’andamento del mercato Fastweb Luce Business Fix Prezzo fisso bloccato per 36 mesi Prodotti e Servizi Richiamami Richiamami Negozi Assistenza Assistenza Casa e Mobile Energia Area Clienti Area Clienti Famiglia e Partita IVA Fisso e Mobile Energia Imprese Business e Mobile Energia Fast Mail Fastweb Energia Anche se il mercato cambia, con Fastweb il prezzo è bloccato per 5 anni per le offerte Luce Flat, Luce Fix e Gas Flat Fino ad un massimo di 17.500 sottoscrizioni per le offerte Luce e fino ad ",
+    "della soglia Conguaglio annuo se consumi meno della tua soglia Configura le tue offerte Luce + gas Sei già cliente Luce? Completa la tua fornitura con l’offerta Gas &nbsp; Cerchi un'offerta a consumo? Se preferisci pagare in base a quanto consumi, a prezzo fisso o variabile ma sempre chiaro e senza vincoli nascosti. Luce a consumo vedi le offerte Luce Flex Prezzo variabile Segue l'andamento del mercato sulla base dell'indice PUN. Corrispettivo di commercializzazione e spread bloccati per 12 mesi. Luce Fix Prezzo fisso Prezzo per la materia energia fisso e bloccato per 5 anni fino al raggiungimento del limite di sottoscrizioni, in modo da essere sempre tutelato in caso di oscillazione del mer"
+   ],
+   "errori": [],
+   "venditore": "Fastweb S.p.A.",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 36079
+  },
+  {
+   "codice": "038221ESFML01XX261116FWAUBSXXXXX",
+   "nome": "Fastweb Luce Business Fix",
+   "piva": "12878470157",
+   "url": "www.fastweb.it/energia",
+   "pdf": [
+    {
+     "url": "https://www.fastweb.it/downloads/PDF/famiglia/energia/Termini_e_Condizioni_Operazione_Promozionale_Black_Friday_202611.pdf",
+     "titolo": "Scopri i dettagli",
+     "caratteri": 2725
+    },
+    {
+     "url": "https://www.fastweb.it/downloads/PDF/trasparenza/informativa_privacy_call_me_back_extended.pdf?rel=20261123",
+     "titolo": "informativa sulla privacy",
+     "caratteri": 8866
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    " Fastweb Shop Scegli il tuo smartphone: lo paghi a rate ed è subito tuo. WI-FI +ENERGIA + MOBILE sconto fino a -25 € al mese Energia vedi tutto Fastweb Luce Business Flex Prezzo variabile per seguire l’andamento del mercato Fastweb Luce Business Fix Prezzo fisso bloccato per 36 mesi Internet vedi tutto Unlimited Business Fibra ultraveloce , 2 linee telefoniche, chiamate nazionali illimitate verso fissi e mobili, 1 IP pubblico, Business Assist, Assistenza Premium e Polizza assistenza ai locali commerciali Quixa. da 65&nbsp;&euro;&nbsp;/mese WI-FI +ENERGIA + MOBILE sconto fino a -25 € al mese Mobile vedi tutto Fastweb Mobile Business 150 GB e minuti illimitati anche in 5G * , 300 SMS e 32 GB i",
+    "p;&euro;&nbsp;/mese * 5G è disponibile nelle aree coperte dal servizio . WI-FI +ENERGIA + MOBILE sconto fino a -25 € al mese Energia vedi tutto Fastweb Luce Business Flex Prezzo variabile per seguire l’andamento del mercato Fastweb Luce Business Fix Prezzo fisso bloccato per 36 mesi Prodotti e Servizi Richiamami Richiamami Negozi Assistenza Assistenza Casa e Mobile Energia Area Clienti Area Clienti Famiglia e Partita IVA Fisso e Mobile Energia Imprese Business e Mobile Energia Fast Mail Fastweb Energia Anche se il mercato cambia, con Fastweb il prezzo è bloccato per 5 anni per le offerte Luce Flat, Luce Fix e Gas Flat Fino ad un massimo di 17.500 sottoscrizioni per le offerte Luce e fino ad ",
+    "della soglia Conguaglio annuo se consumi meno della tua soglia Configura le tue offerte Luce + gas Sei già cliente Luce? Completa la tua fornitura con l’offerta Gas &nbsp; Cerchi un'offerta a consumo? Se preferisci pagare in base a quanto consumi, a prezzo fisso o variabile ma sempre chiaro e senza vincoli nascosti. Luce a consumo vedi le offerte Luce Flex Prezzo variabile Segue l'andamento del mercato sulla base dell'indice PUN. Corrispettivo di commercializzazione e spread bloccati per 12 mesi. Luce Fix Prezzo fisso Prezzo per la materia energia fisso e bloccato per 5 anni fino al raggiungimento del limite di sottoscrizioni, in modo da essere sempre tutelato in caso di oscillazione del mer"
+   ],
+   "errori": [],
+   "venditore": "Fastweb S.p.A.",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 36079
+  },
+  {
+   "codice": "017257ESFML01XX000000ENBFNMC2609",
+   "nome": "Enerviva SenzaPensieri Impresa Luce fino al 31.12.2028",
+   "piva": "03318060542",
+   "url": "www.enerviva.it",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "",
+   "estratti": [],
+   "errori": [],
+   "venditore": "ENERVIVA S.R.L.",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 37149
+  },
+  {
+   "codice": "000606ESFFL01XXEFIX24LUCEI002611",
+   "nome": "FIX24 LUCE IMPRESA",
+   "piva": "01985180189",
+   "url": "https://asmenergia.com/offerte-impresa/#luce-impresa",
+   "pdf": [
+    {
+     "url": "https://asmenergia.com/wp-content/uploads/2026/11/Scheda-sintetica-CHIARA-GREEN-IMPRESA-D.pdf",
+     "titolo": "&gt; Scheda sintetica",
+     "caratteri": 9730
+    },
+    {
+     "url": "https://asmenergia.com/wp-content/uploads/2025/06/Scheda-sintetica-CHIARA-GREEN-IMPRESA-DUAL.pdf",
+     "titolo": "&gt; Scheda sintetica",
+     "caratteri": 10111
+    },
+    {
+     "url": "https://asmenergia.com/wp-content/uploads/2026/11/Scheda-sintetica-FIX24-LUCE-IMPRESA-1.pdf",
+     "titolo": "&gt; Scheda sintetica",
+     "caratteri": 8316
+    },
+    {
+     "url": "https://asmenergia.com/wp-content/uploads/2026/02/Scheda-sintetica-CHIARA-GREEN-IMPRESA-D.pdf",
+     "titolo": "&gt; Scheda sintetica",
+     "caratteri": 10182
+    },
+    {
+     "url": "https://asmenergia.com/wp-content/uploads/2026/02/Scheda-sintetica-FIX-LUCE-IMPRESA.pdf",
+     "titolo": "&gt; Scheda sintetica",
+     "caratteri": 8931
+    }
+   ],
+   "esito": "nessuna",
+   "estratto": "oneridirecessoanticipatonessunoattivazionedellafornituralafornituradienergiaavràiniziodalladatadiattivazionedellafornitu",
+   "estratti": [
+    "rinnovabili. ASM Energia si impegna all'annullamento di appositi certificati che garantiscono che un quantitativo di energia elettrica pari a quello prelevato dai Clienti &egrave; stato prodotto da impianti alimentati da fonti rinnovabili Promozione Prezzo bloccato per 24 mesi per metterti al riparo da eventuali rincari domiciliazione Se domicili la tua bolletta presso qualsiasi Istituto bancario o postale, ti verr&agrave; rimborsato l&rsquo;intero importo del deposito cauzionale versato alla stipula del contratto di fornitura. &gt; Condizioni economiche &nbsp; &gt; Condizioni generali &nbsp; &gt; Scheda sintetica Codice Offerta: 000606ESFFL01XXEFIX24LUCEI002611 Attiva Online CHIARA GREEN IM",
+    " ti verr&agrave; rimborsato l&rsquo;intero importo del deposito cauzionale versato alla stipula del contratto di fornitura. Attiva Online FIX24 GAS IMPRESA Prezzo GAS: 0,795 &euro;/Smc Corrispettivo fisso di vendita 166,80 &euro;/PDR/anno Promozione Prezzo bloccato per 24 mesi per metterti al riparo da eventuali rincari domiciliazione Se domicili la tua bolletta presso qualsiasi Istituto bancario o postale, ti verr&agrave; rimborsato l&rsquo;intero importo del deposito cauzionale versato alla stipula del contratto di fornitura. &gt; Condizioni economiche &nbsp; &gt; Condizioni generali &gt; Scheda sintetica Codice Offerta: 000606GSFML01XXGFIX24GASI0002610 Condizioni economiche Condizioni gen",
+    "endita 166,80 &euro;/PDR/anno Dinamicit&agrave; Chiara Gas Impresa ti garantisce un prezzo indicizzato mensilmente e in linea con il mercato Semplicit&agrave; Un unico contributo fisso e invariabile di 13,90 &euro; al mese per fornitura per tutta la durata del contratto domiciliazione Se domicili la tua bolletta presso qualsiasi Istituto bancario o postale, ti verr&agrave; rimborsato l&rsquo;intero importo del deposito cauzionale versato alla stipula del contratto di fornitura. &gt; Condizioni economiche &gt; Condizioni generali &gt; Scheda sintetica Codice Offerta: 000606GSVML01XXGCHIARAIMPRESA264 Condizioni economiche Condizioni generali Scheda sintetica Pagamento tramite IBAN Se domicili ",
+    "sa Dual 000606ESVFL01XXECHIARAIMPD002604 Validità offerta: 11 / 1 1 /202 6 – 1 0 / 1 2 /202 6 Venditore Asm Energia S.p.A. asmenergia@asmenergia.com Indirizzo: Viale Petrarca 68, 27029 Vigevano (PV) Contatti: • 800 183 622 PEC: asmenergia@pec.a2a.it Durata del Contratto Indeterminata Condizioni dell’offerta Offerta riservata a Clienti titolari di utenze in bassa tensione a uso non domestico. Metodi e canali di pagamento • MAV • Bonifico Bancario • Addebito su conto corrente • Carta di credito tramite area riservata del cliente Il pagamento delle bollette deve avvenire entro la data di scadenza riportata sulle bollette stesse che non potrà essere inferiore a venti giorni dalla loro data di em",
+    "€/POD/anno . Il riconoscimento dello sconto sul contributo fisso è condizionato al mantenimento della fornitura attiva per tutto il periodo contrattuale e alla regolarità dei pagamenti. Al venire meno delle suddette condizioni, ad esempio in caso di recesso anticipato , gli sconti promozionali fruiti saranno addebitati nelle fatture di successiva emissione, o in quella finale di chiusura del contratto. Prodotti e/o sconti aggiuntivi Nessun prodotto e/o sconto aggiuntivo Durata condizioni e rinnovo Le presenti condizioni economiche saranno applicate per 24 mesi a partire dalla data di inizio della somministrazione. Qualora l'attivazione della fornitura non coincidesse con il primo giorno del ",
+    "onto aggiuntivo Durata condizioni e rinnovo Le presenti condizioni economiche saranno applicate per 24 mesi a partire dalla data di inizio della somministrazione. Qualora l'attivazione della fornitura non coincidesse con il primo giorno del mese, la durata del contratto sarà estesa fino al termine del mese solare in cui è prevista la scadenza. Almeno 3 mesi prima della scadenza del periodo di validità delle condizioni economiche, il cliente riceverà una comunicazione in forma scritta in cui sarà illustrata la nuova proposta commerciale nonché il relativo periodo di validità. In mancanza di tale comunicazione , le presenti condizioni economiche s’intenderanno prorogate fino a nuova comunicazi",
+    "tificata (PEC) con preavviso di almeno 1 mese. Nel caso di recesso dal contratto per cambio fornitore non sarà necessaria alcuna comunicazione. Il passaggio al nuovo fornitore avverrà con le modalità e nei termini indicati dalla regolazione vigente. Oneri di recesso anticipato Nessuno Attivazione della fornitura La fornitura di energia avrà inizio dalla data di attivazione della fornitura comunicata da Asm Energia. Nel caso in cui la data effettiva di avvio della fornitura risultasse diversa rispetto a quella comunicata dal Fornitore e/o non rispettasse la tempistica sopra indicata, il Cliente verrà informato, mediante comunicazione scritta, circa l’eventua le diversa data di avvio o di manc",
+    "venditore non invia l’accettazione della proposta entro 45 giorni solari dalla sottoscrizione da parte del cliente, la proposta si considera decaduta. NOTA : Il cliente, prima di sottoscrivere la nuova offerta, è invitato a verificare la presenza di oneri di recesso anticipato dal contratto di fornitura attualmente in essere . Sede legale ed operativa: Via le Petrarca, 68 – 27029 Vigevano (PV) Capitale Sociale euro 2.510.870,00 i.v. Codice fiscale , p artita IVA e numero iscrizione Registro imprese di Pavia 01985180189 REA di Pavia n. 236504 Società soggetta all’attività di direzione e coordinamento di A2A S.p.A. Tel.: 800 183 622 Email: asmenergia @ asmenergia.com PEC: comunicazioni@pec.asm"
+   ],
+   "errori": [],
+   "venditore": "ASM ENERGIA S.p.A.",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 37430
+  },
+  {
+   "codice": "035471ESFML01XXLUCETRASPAREAUFIX",
+   "nome": "LUCE TRASPARENTE FIX ALTRI USI",
+   "piva": "11319110968",
+   "url": "https://energeticalucegas.it/informazioni-generali/",
+   "pdf": [
+    {
+     "url": "https://energeticalucegas.it/wp-content/uploads/2026/11/Richiesta_Variazioni_Contrattuali_EE_10-2025_new.pdf",
+     "titolo": "Scarica il modulo",
+     "caratteri": 2816
+    },
+    {
+     "url": "https://energeticalucegas.it/wp-content/uploads/2026/11/Richiesta_Fornitura_Energia_Elettrica_01-2025_new.pdf",
+     "titolo": "Scarica il modulo",
+     "caratteri": 15983
+    },
+    {
+     "url": "https://energeticalucegas.it/wp-content/uploads/2026/11/AddebitoContoCorrenteBancario_171220_new.pdf",
+     "titolo": "Scarica il modulo",
+     "caratteri": 1789
+    },
+    {
+     "url": "https://energeticalucegas.it/wp-content/uploads/2026/11/DirittoRipensamento_10-2024_new.pdf",
+     "titolo": "Scarica il modulo",
+     "caratteri": 1989
+    },
+    {
+     "url": "https://energeticalucegas.it/wp-content/uploads/2026/11/Richiesta_DisattivazioneFornitura_10-2024_new.pdf",
+     "titolo": "Scarica il modulo",
+     "caratteri": 1259
+    }
+   ],
+   "esito": "penale",
+   "estratto": "oneridirecessoanticipato,penalipermancatorispettodeiterminidirecesso);art.15(variazioniunilateralidellecondizionicontrattuali,evoluzioniautomaticheerinnovidelle",
+   "estratti": [
+    "al distributore competente per il servizio di trasmissione e distribuzione e della connessione del sito di pr eedeéveddesee in oggetto. Dichiara, inoltre, di essere consapevole che chiunque rilascia dichiarazioni mendaci è punito ai sensi del codice penale e de eeeeeeeessedeuêuéuruuè|}}}u Luogo Data Firma e titolare del punto di prelievo POD oggetto della presente Richiesta di Fornitura, consapevole delle responsabilità e delle eeeduèêdeuéuruè|}}}eseeeded sotto la propria resp dedesdeeee e dichiara di voler attivare la fornitura di Energia Elettrica/ Gas per uso: eedeeedee suède Decreto - legge |}zeee}|}zddeeeeeeedsed ella presente Richiesta di Fornitura: deedeeedeedée catario",
+    "smettendo edssyseeeseu Energetica srl invierà la suddetta comunicazione entro e non oltre il giorno 10 (dieci) del mese precedente la data di Switch. Per i clienti con almeno un PdF eedeeeeeesedeeeeeeeedee eseddeeeededdee eventualmente sottoposto a penale se non rispettato. In tale ipotesi, Energetica srl si impegna a richiedere lo switch nel rispetto del termine di preavviso indicato dal Cliente. In caso di mancata dichiarazion e da parte del Cliente circa il suddetto termine di preavviso, Energetica srl , successivamente alla conclusione del Contratto, provvederà ad inviare la comunicazione di switch al SII entro e non oltre i l giorno 10 del mese precedente la data di switch. A tale scop",
+    "Economiche della Somministrazione); art. 11 (Riferimenti Normativi, Modifiche e Cessione); art. 12 (Clausola Risolu tiva Espressa); art. 13 (Diritti e Tributi. Dichiarazioni ed obbligo di aggiornamento dei dati forniti); art. 14 (Diritto di Recesso, Oneri di recesso anticipato, Penali per Mancato Rispetto dei Termini di Recesso); art. 15 (Variazioni unilaterali delle co ndizioni contrattuali, Evoluzioni automatiche e Rinnovi delle condizioni economiche); art. 16 (Forza Maggiore, Sospensione ed Interruzione della Somministrazione per Cause non Imputabili al Fornitore); art. 17 (Rilascio dei permessi e delle concessioni per il Gas; condizione risolutiva); art. 18 (Informazioni, Disposizioni e "
+   ],
+   "errori": [],
+   "venditore": "ENERGETICA SRL",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 37490
+  },
+  {
+   "codice": "030205ESVFL11XX0AJOFIX36XAZX1126",
+   "nome": "AJO FISSO 36 AZIENDA",
+   "piva": "03839870924",
+   "url": "https://ajoenergia.it/offerta-business/ajo-fisso-36-azienda/",
+   "pdf": [],
+   "esito": "pagina_non_raggiungibile",
+   "estratto": "",
+   "estratti": [],
+   "errori": [
+    "pagina: HTTP 404"
+   ],
+   "venditore": "Ajò Energia Srl",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 38227
+  },
+  {
+   "codice": "021889ESFML12XXYYYFIXOVBUSF02026",
+   "nome": "FIX OV Business",
+   "piva": "12952081003",
+   "url": "https://www.ovenergy.it/",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "testo non estraibile",
+   "estratti": [],
+   "errori": [],
+   "venditore": "OV GROUP ENERGY SPA",
+   "profili": [
+    "azienda Chiarenza"
+   ],
+   "spesaIndicativa": 38328
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFS16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA E MOBILE",
+   "piva": "00821860947",
+   "url": "https://www.italiangas.it/offerte-luce-e-gas/",
+   "pdf": [
+    {
+     "url": "https://www.italiangas.it/wp-content/uploads/2026/11/Nota-informativa-per-il-cliente-finale__2026.pdf",
+     "titolo": "Condizioni Generali di contratto",
+     "caratteri": 81747
+    },
+    {
+     "url": "https://www.italiangas.it/casa/condizionatori/",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    "i Area clienti Inviaci una segnalazione Chiamaci 800.166.122 Numero verde, solo da fisso 0875 872049 Da fisso e mobile Contatti Scrivici Italiangas Point Lavora con noi Home Offerte luce e gas Offerte luce e gas Scopri la migliore offerta luce e gas prezzo fisso dedicata alla tua casa o alla tua azienda Ti sei mai domandato perch&eacute; le bollette luce e gas continuano a crescere nonostante tu abbia gi&agrave; cambiato fornitore pi&ugrave; volte? La realt&agrave; &egrave; che la maggior parte delle offerte luce e gas del mercato nasconde costi aggiuntivi, clausole penalizzanti e aumenti improvvisi che trasformano ogni promozione apparentemente conveniente in una trappola economica. Adesso ",
+    "to perch&eacute; le bollette luce e gas continuano a crescere nonostante tu abbia gi&agrave; cambiato fornitore pi&ugrave; volte? La realt&agrave; &egrave; che la maggior parte delle offerte luce e gas del mercato nasconde costi aggiuntivi, clausole penalizzanti e aumenti improvvisi che trasformano ogni promozione apparentemente conveniente in una trappola economica. Adesso puoi dire addio a questo problema. Scopri le offerte luce e gas Italiangas per la tua casa Luce Prezzo Variabile Offerta prezzo variabile luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta prezzo fisso luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta luce seconda casa Scopri l&rsquo;offerta Luce Prezzo V",
+    "i promozione apparentemente conveniente in una trappola economica. Adesso puoi dire addio a questo problema. Scopri le offerte luce e gas Italiangas per la tua casa Luce Prezzo Variabile Offerta prezzo variabile luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta prezzo fisso luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta luce seconda casa Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta BOX casa Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta prezzo variabile luce condominio Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta luce Plus casa Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo variabile gas casa Scopri l&rsquo;offerta Gas Prezzo Fisso Offer",
+    "rsquo;offerta Luce Prezzo Variabile Offerta prezzo variabile luce condominio Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta luce Plus casa Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo variabile gas casa Scopri l&rsquo;offerta Gas Prezzo Fisso Offerta prezzo fisso gas casa Scopri l&rsquo;offerta Gas Prezzo Fisso Offerta gas seconda casa Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo variabile gas condominio Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta Gas Plus Scopri l&rsquo;offerta Scopri le offerte luce e gas business di Italiangas Luce Prezzo Variabile Offerta prezzo variabile luce business Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo va",
+    "enienti della giornata. Immagina di tornare a casa e trovare l&rsquo;ambiente perfettamente climatizzato, sapendo che il sistema ha scelto autonomamente il momento pi&ugrave; economico per raggiungere la temperatura ideale. Con le offerte luce e gas prezzo fisso dedicate alle famiglie, puoi finalmente pianificare il budget domestico senza ansie: costi bloccati, trasparenza e la certezza di aver scelto la soluzione pi&ugrave; conveniente del mercato italiano. La tua offerta diventa un investimento intelligente che migliora la qualit&agrave; della vita riducendo sensibilmente le spese energetiche . Scopri le offerte Casa Italiangas per la tua attivit&agrave; Offerta luce gas: soluzioni energet",
+    "be le forniture e servizi coordinati . Italiangas offre soluzioni complete che massimizzano il risparmio attraverso l&rsquo; ottimizzazione intelligente di tutti i consumi energetici della tua casa o azienda. Cosa include un&rsquo;offerta luce e gas prezzo fisso? Un&rsquo; offerta luce e gas prezzo fisso garantisce tariffe bloccate per l&rsquo;intera durata contrattuale, proteggendoti dalle oscillazioni del mercato energetico . Le nostre soluzioni includono prezzi trasparenti senza costi nascosti , tecnologie di ottimizzazione automatica e assistenza dedicata per massimizzare sempre la convenienza della tua fornitura. Come scegliere la miglior offerta luce e gas per le mie esigenze? Per iden",
+    "Diritto di Ripensamento : diritto di recesso che il Cliente Consumatore o Condominio può esercitare, ai sensi del Codice dlCnsmnmdtrmndsgtdfntnlprgrf“Drttdrpnsmnt” ; il Cliente ha diritto a cambiare idea sulla sottoscrizione effettuata, senza alcuna penalità e senza specificarne il motivo, anche con riferimento ad una sola somministrazione, liberandosi dal contratto concluso. Distributore Elettrico : soggetto esercente, in regime di concessione, l’ttvtddstrbznmsrdll’nrglttrcllcrtècnnsslPdFdl Cliente. Distributore Gas sggtt srcnt n rgm d cncssn l’ttvt d distribuzione e misura del Gas, alla cui rete è connesso il PdF del Cliente. Distributori : soggett i esercent i ndstntmntl’ttvtdDstrbtrElttr",
+    "o un condominio, qualora formuli la Proposta di Contratto per Switch o Cambio Prodotto o Attivazione fuori dai locali commerciali o attraverso tecniche di comunicazione a distanza, il Cliente potrà esercitar e il diritto di ripensamento senza alcuna penalità e senza specificarne il motivo, anche con riferimento a una sola somministrazione, entro i quattordici giorni successivi alla data di perfezionamento del Contratto, come di seguito specificato. Il Cliente può esercitare il diritto di ripensamento comunicandolo a Itg cnldcntttdcll’rt14ppr compilando il Modulo ripensamento disponibile sul sito e allegato al presente Contratto, ferma restando, in caso di compilazione online, la conferma da "
+   ],
+   "errori": [],
+   "venditore": "ITALIAN GAS S.R.L.",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 53989
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFT16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA",
+   "piva": "00821860947",
+   "url": "https://www.italiangas.it/offerte-luce-e-gas/",
+   "pdf": [
+    {
+     "url": "https://www.italiangas.it/wp-content/uploads/2026/11/Nota-informativa-per-il-cliente-finale__2026.pdf",
+     "titolo": "Condizioni Generali di contratto",
+     "caratteri": 81747
+    },
+    {
+     "url": "https://www.italiangas.it/casa/condizionatori/",
+     "nota": "non pdf o troppo grande"
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    "i Area clienti Inviaci una segnalazione Chiamaci 800.166.122 Numero verde, solo da fisso 0875 872049 Da fisso e mobile Contatti Scrivici Italiangas Point Lavora con noi Home Offerte luce e gas Offerte luce e gas Scopri la migliore offerta luce e gas prezzo fisso dedicata alla tua casa o alla tua azienda Ti sei mai domandato perch&eacute; le bollette luce e gas continuano a crescere nonostante tu abbia gi&agrave; cambiato fornitore pi&ugrave; volte? La realt&agrave; &egrave; che la maggior parte delle offerte luce e gas del mercato nasconde costi aggiuntivi, clausole penalizzanti e aumenti improvvisi che trasformano ogni promozione apparentemente conveniente in una trappola economica. Adesso ",
+    "to perch&eacute; le bollette luce e gas continuano a crescere nonostante tu abbia gi&agrave; cambiato fornitore pi&ugrave; volte? La realt&agrave; &egrave; che la maggior parte delle offerte luce e gas del mercato nasconde costi aggiuntivi, clausole penalizzanti e aumenti improvvisi che trasformano ogni promozione apparentemente conveniente in una trappola economica. Adesso puoi dire addio a questo problema. Scopri le offerte luce e gas Italiangas per la tua casa Luce Prezzo Variabile Offerta prezzo variabile luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta prezzo fisso luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta luce seconda casa Scopri l&rsquo;offerta Luce Prezzo V",
+    "i promozione apparentemente conveniente in una trappola economica. Adesso puoi dire addio a questo problema. Scopri le offerte luce e gas Italiangas per la tua casa Luce Prezzo Variabile Offerta prezzo variabile luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta prezzo fisso luce casa Scopri l&rsquo;offerta Luce Prezzo Fisso Offerta luce seconda casa Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta BOX casa Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta prezzo variabile luce condominio Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta luce Plus casa Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo variabile gas casa Scopri l&rsquo;offerta Gas Prezzo Fisso Offer",
+    "rsquo;offerta Luce Prezzo Variabile Offerta prezzo variabile luce condominio Scopri l&rsquo;offerta Luce Prezzo Variabile Offerta luce Plus casa Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo variabile gas casa Scopri l&rsquo;offerta Gas Prezzo Fisso Offerta prezzo fisso gas casa Scopri l&rsquo;offerta Gas Prezzo Fisso Offerta gas seconda casa Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo variabile gas condominio Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta Gas Plus Scopri l&rsquo;offerta Scopri le offerte luce e gas business di Italiangas Luce Prezzo Variabile Offerta prezzo variabile luce business Scopri l&rsquo;offerta Gas Prezzo Variabile Offerta prezzo va",
+    "enienti della giornata. Immagina di tornare a casa e trovare l&rsquo;ambiente perfettamente climatizzato, sapendo che il sistema ha scelto autonomamente il momento pi&ugrave; economico per raggiungere la temperatura ideale. Con le offerte luce e gas prezzo fisso dedicate alle famiglie, puoi finalmente pianificare il budget domestico senza ansie: costi bloccati, trasparenza e la certezza di aver scelto la soluzione pi&ugrave; conveniente del mercato italiano. La tua offerta diventa un investimento intelligente che migliora la qualit&agrave; della vita riducendo sensibilmente le spese energetiche . Scopri le offerte Casa Italiangas per la tua attivit&agrave; Offerta luce gas: soluzioni energet",
+    "be le forniture e servizi coordinati . Italiangas offre soluzioni complete che massimizzano il risparmio attraverso l&rsquo; ottimizzazione intelligente di tutti i consumi energetici della tua casa o azienda. Cosa include un&rsquo;offerta luce e gas prezzo fisso? Un&rsquo; offerta luce e gas prezzo fisso garantisce tariffe bloccate per l&rsquo;intera durata contrattuale, proteggendoti dalle oscillazioni del mercato energetico . Le nostre soluzioni includono prezzi trasparenti senza costi nascosti , tecnologie di ottimizzazione automatica e assistenza dedicata per massimizzare sempre la convenienza della tua fornitura. Come scegliere la miglior offerta luce e gas per le mie esigenze? Per iden",
+    "Diritto di Ripensamento : diritto di recesso che il Cliente Consumatore o Condominio può esercitare, ai sensi del Codice dlCnsmnmdtrmndsgtdfntnlprgrf“Drttdrpnsmnt” ; il Cliente ha diritto a cambiare idea sulla sottoscrizione effettuata, senza alcuna penalità e senza specificarne il motivo, anche con riferimento ad una sola somministrazione, liberandosi dal contratto concluso. Distributore Elettrico : soggetto esercente, in regime di concessione, l’ttvtddstrbznmsrdll’nrglttrcllcrtècnnsslPdFdl Cliente. Distributore Gas sggtt srcnt n rgm d cncssn l’ttvt d distribuzione e misura del Gas, alla cui rete è connesso il PdF del Cliente. Distributori : soggett i esercent i ndstntmntl’ttvtdDstrbtrElttr",
+    "o un condominio, qualora formuli la Proposta di Contratto per Switch o Cambio Prodotto o Attivazione fuori dai locali commerciali o attraverso tecniche di comunicazione a distanza, il Cliente potrà esercitar e il diritto di ripensamento senza alcuna penalità e senza specificarne il motivo, anche con riferimento a una sola somministrazione, entro i quattordici giorni successivi alla data di perfezionamento del Contratto, come di seguito specificato. Il Cliente può esercitare il diritto di ripensamento comunicandolo a Itg cnldcntttdcll’rt14ppr compilando il Modulo ripensamento disponibile sul sito e allegato al presente Contratto, ferma restando, in caso di compilazione online, la conferma da "
+   ],
+   "errori": [],
+   "venditore": "ITALIAN GAS S.R.L.",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 53989
+  }
+ ]
+}
