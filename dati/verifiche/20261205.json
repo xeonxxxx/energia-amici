@@ -1,6 +1,6 @@
 {
  "data": "20261205",
- "generato": "2026-12-05T06:15:31.460Z",
+ "generato": "2026-12-05T12:15:46.190Z",
  "candidate": [
   {
    "codice": "000753ESFML11XXP0114PB3860261119",
@@ -664,26 +664,5 @@
   "12878470157",
   "17046371005"
  ],
- "risultati": [
-  {
-   "codice": "000362ESFML01XXZL16X2D24V100A000",
-   "nome": "E.ON LuceClick Per 24",
-   "piva": "03429130234",
-   "url": "https://www.eon-energia.com/luce/casa/offerta-luce-prezzo-fisso-24-mesi.html",
-   "pdf": [],
-   "esito": "pagina_non_raggiungibile",
-   "estratto": "",
-   "estratti": [],
-   "errori": [
-    "pagina: HTTP 403"
-   ],
-   "venditore": "E.ON Energia S.p.A.",
-   "profili": [
-    "casa Dario",
-    "casa tipo",
-    "casa grande"
-   ],
-   "spesaIndicativa": 2118
-  }
- ]
+ "risultati": []
 }
