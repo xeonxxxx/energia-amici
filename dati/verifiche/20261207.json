@@ -1,0 +1,668 @@
+{
+ "data": "20261207",
+ "generato": "2026-12-07T06:15:29.540Z",
+ "candidate": [
+  {
+   "codice": "000753ESFML11XXP0114PB3860261119",
+   "nome": "ALL DAY WEB LUCE",
+   "venditore": "SINERGAS S.P.A. ",
+   "piva": "01877220366",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL59XXLFIXA24VCLI041226",
+   "nome": "Fixa Time 24 Click Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFML59XXLFIXA24VCLI041226",
+   "nome": "Fixa Time 24 Click Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000362ESFML01XXZL16X2D24V100A000",
+   "nome": "E.ON LuceClick Per 24",
+   "venditore": "E.ON Energia S.p.A.",
+   "piva": "03429130234",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000368ESFML04XX4965662X261111XVE",
+   "nome": "Alperia Smile Easy",
+   "venditore": "ALPERIA SMART SERVICES SRL",
+   "piva": "01745520211",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000453ESFML01XX51726SegnoXVxLSEV",
+   "nome": "Segno-V-Luce Fix CipCip",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL59XXLFIXA24VFIB041226",
+   "nome": "Fixa Time 24 Fibra Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL59XXLFIXA24VBAS041226",
+   "nome": "Fixa Time 24 Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFML59XXLFIXA24VFIB041226",
+   "nome": "Fixa Time 24 Fibra Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFML59XXLFIXA24VBAS041226",
+   "nome": "Fixa Time 24 Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NC0000",
+   "nome": "PUN CONSUMER 6",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NCGREE",
+   "nome": "PUN CONSUMER 6 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NC0000",
+   "nome": "PUN CONSUMER 8",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NCGREE",
+   "nome": "PUN CONSUMER 8 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE103X01122603GNFL",
+   "nome": "FACILE FIX LUCE 24",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE110X01122603GNWC",
+   "nome": "WEB CASA FIX 24 LUCE",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CECITFA2612DPO",
+   "nome": "CASA P.O. LUCE FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "000208ESFML20XX000IEDOIUFL261221",
+   "nome": "IREN PREZZO FISSO ULTRA LUCE",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "001715ESVFL01XXLUCECASAWEBVARIAB",
+   "nome": "LUCE CASA WEB VARIABILE",
+   "venditore": "LUPATOTINA GAS E LUCE SRL",
+   "piva": "03272140231",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "017247ESVFL09XX00000KINETICA0726",
+   "nome": "KINETICA",
+   "venditore": "POLISENERGIA S.R.L.",
+   "piva": "05050950657",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CEBITFA2612DGT",
+   "nome": "IMPRESA WEB LUCE FISSA",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "036917ESFFL01XXSGLFIXAUEE122624M",
+   "nome": "SGL ALTRI USI FIX EE_12.2026 24m - 5000kWh",
+   "venditore": "Gazel srl",
+   "piva": "12496540019",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "036917ESFFL01XXGAZFIXAUEE122624M",
+   "nome": "GAZEL ALTRI USI FIX EE_12.2026 24m - 5000kWh",
+   "venditore": "Gazel srl",
+   "piva": "12496540019",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "001227ESFML07XX00000002026T66013",
+   "nome": "Energia Sicura 36(MAS) trioraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "001227ESFML07XX00000002026T66014",
+   "nome": "Energia Sicura 36(MAS) monoraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "022119ESFML01XXFXALTRIUSI175SWIN",
+   "nome": "FXALTRIUSI175SWIN",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CEBITFA2612DPO",
+   "nome": "IMPRESA P.O. LUCE FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "017257ESFML01XX000000ENBFNMC2609",
+   "nome": "Enerviva SenzaPensieri Impresa Luce fino al 31.12.2028",
+   "venditore": "ENERVIVA S.R.L.",
+   "piva": "03318060542",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "000606ESFFL01XXEFIX24LUCEI002611",
+   "nome": "FIX24 LUCE IMPRESA",
+   "venditore": "ASM ENERGIA S.p.A.",
+   "piva": "01985180189",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "035471ESFML01XXLUCETRASPAREAUFIX",
+   "nome": "LUCE TRASPARENTE FIX ALTRI USI",
+   "venditore": "ENERGETICA SRL",
+   "piva": "11319110968",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFT16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFS16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA E MOBILE",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "020151ESVFL08XX000EXBUSXPUNXCONF",
+   "nome": "Luce Reti Imprese",
+   "venditore": "ETRURIALUCEGAS SPA",
+   "piva": "01772620496",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "042641ESVOL05XXAU000009ANE202610",
+   "nome": "ABY NETWORK ENERGIA 202610",
+   "venditore": "ABY POWER SRL",
+   "piva": "01482080452",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "002521ESFFL05XX00BTA4BTA500EUPAU",
+   "nome": "Supersicura_+_EE_AU_Multioraria",
+   "venditore": "ENEGAN SOCIETA' PER AZIONI",
+   "piva": "06017420487",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN12MB00000000",
+   "nome": "DELTA BUSINESS BASIC Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN08MBGREEN000",
+   "nome": "DELTA BUSINESS TOP GREEN Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "000453GSFML01XX51750SegnoXVxGSEV",
+   "nome": "Segno-V-Gas Fix CipCip",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000208GSFML39XX000IGDOIULF261221",
+   "nome": "IREN PREZZO FISSO ULTRA GAS",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXR3GD2612XXXXXXXXX",
+   "nome": "ARMONIA GAS 36",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CECITFA2612DPO",
+   "nome": "CASA P.O. GAS FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "022326GSFML01XX00SECFIXAGASC0101",
+   "nome": "GAS ANNO SICURO - FIXAGASC0101",
+   "venditore": "Sentra Energia S.p.A.",
+   "piva": "12657501008",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "025434GSFML01XXGX105742010001226",
+   "nome": "NOVANOW WEB - GAS FLAT",
+   "venditore": "NOVA AEG S.P.A.",
+   "piva": "02616630022",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXEQGD2612XXXXXXXXX",
+   "nome": "EQUA GAS",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "001231GSFML01XXF67XX01122603GNFG",
+   "nome": "FACILE FIX GAS 24",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "gas casa Lombardia"
+   ]
+  },
+  {
+   "codice": "007970GSVML01XX00000000GASDECAV2",
+   "nome": "DECA",
+   "venditore": "ERRECI s.r.l.",
+   "piva": "02989180126",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026846GSVML46XX359FLEXIWEBGASXOL",
+   "nome": "FlexiWeb ZERO GAS Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "001714GSVML19XXVECH0001900000000",
+   "nome": "Energia VedoChiaro",
+   "venditore": "ENGIE Italia spa",
+   "piva": "06289781004",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000208GSFML38XX000IGDOIXLF261221",
+   "nome": "IREN PREZZO FISSO EXTRA SMALL LUMINEA GAS",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "026160GSFML59XX0GFIXA24CLI041226",
+   "nome": "Fixa Time 24 Click Gas",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026846GSFML46XX359FIXWEBLEGGOL24",
+   "nome": "FixWeb LEGGERA GAS 24 Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000742GSVML01XXECOXTE20261231D01",
+   "nome": "Per Te Gas",
+   "venditore": "Energia Corrente S.r.l. Unipersonale",
+   "piva": "03672520404",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXE3GB2612XXXXXXXXX",
+   "nome": "FIX GAS BUSINESS 36",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXE2GB2612XXXXXXXXX",
+   "nome": "FIX GAS BUSINESS 24",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXGASFIXALUSI074WEB",
+   "nome": "GASFIXALUSI074WEB",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXPFIXGASVDOM074WEB",
+   "nome": "PFIXGASVDOM074WEB",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXGASFIXALTRIUSI074",
+   "nome": "GASFIXALTRIUSI074",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CEBITFA2612DGT",
+   "nome": "IMPRESA WEB GAS FISSA",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "038221GSFML01XX261116FWCNSAUXXXX",
+   "nome": "Fastweb Gas Fix Business",
+   "venditore": "Fastweb S.p.A.",
+   "piva": "12878470157",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "000606GSFML01XXGFIX24GASI0002610",
+   "nome": "FIX24 GAS IMPRESA",
+   "venditore": "ASM ENERGIA S.p.A.",
+   "piva": "01985180189",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML03XXDOMBLBROKBUS00001",
+   "nome": "GAS BUSINESS ZERO 0 - 800 Smc/ANNO",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML05XXFGMANAGEMENTBUS01",
+   "nome": "GAS IMPRESA MIA - ZERO (0 - 800 Smc/ANNO)",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML05XXDOMGIULDOMINO0009",
+   "nome": "GAS IMPRESA MIA - ZERO (0 - 800 Smc/ANNO)",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  }
+ ],
+ "venditori": [
+  "01877220366",
+  "12300020158",
+  "03429130234",
+  "01745520211",
+  "01884540467",
+  "10988541008",
+  "01219980529",
+  "07824790963",
+  "01178580997",
+  "03272140231",
+  "05050950657",
+  "12496540019",
+  "02125710208",
+  "07610960721",
+  "03318060542",
+  "01985180189",
+  "11319110968",
+  "00821860947",
+  "01772620496",
+  "01482080452",
+  "06017420487",
+  "01262680190",
+  "12657501008",
+  "02616630022",
+  "02989180126",
+  "09985750968",
+  "06289781004",
+  "03672520404",
+  "12878470157",
+  "17046371005"
+ ],
+ "risultati": []
+}
