@@ -1,0 +1,835 @@
+{
+ "data": "20261210",
+ "generato": "2026-12-10T06:15:32.417Z",
+ "candidate": [
+  {
+   "codice": "000753ESFML11XXP0114PB3860261119",
+   "nome": "ALL DAY WEB LUCE",
+   "venditore": "SINERGAS S.P.A. ",
+   "piva": "01877220366",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL59XXLFIXA24VCLI041226",
+   "nome": "Fixa Time 24 Click Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFML59XXLFIXA24VCLI041226",
+   "nome": "Fixa Time 24 Click Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000362ESFML01XXZL16X2D24V100A000",
+   "nome": "E.ON LuceClick Per 24",
+   "venditore": "E.ON Energia S.p.A.",
+   "piva": "03429130234",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000368ESFML04XX4965662X261111XVE",
+   "nome": "Alperia Smile Easy",
+   "venditore": "ALPERIA SMART SERVICES SRL",
+   "piva": "01745520211",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL59XXLFIXA24VFIB041226",
+   "nome": "Fixa Time 24 Fibra Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFFL59XXLFIXA24VBAS041226",
+   "nome": "Fixa Time 24 Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFML59XXLFIXA24VBAS041226",
+   "nome": "Fixa Time 24 Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFML59XXLFIXA24VFIB041226",
+   "nome": "Fixa Time 24 Fibra Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE103X10122603GNFL",
+   "nome": "FACILE FIX LUCE 24",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NC0000",
+   "nome": "PUN CONSUMER 6",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NCGREE",
+   "nome": "PUN CONSUMER 6 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NC0000",
+   "nome": "PUN CONSUMER 8",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NCGREE",
+   "nome": "PUN CONSUMER 8 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE103X01122603GNFL",
+   "nome": "FACILE FIX LUCE 24",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE110X10122603GNWC",
+   "nome": "WEB CASA FIX 24 LUCE",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE110X01122603GNWC",
+   "nome": "WEB CASA FIX 24 LUCE",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CECITFA2612DPO",
+   "nome": "CASA P.O. LUCE FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "001715ESVFL01XXLUCECASAWEBVARIAB",
+   "nome": "LUCE CASA WEB VARIABILE",
+   "venditore": "LUPATOTINA GAS E LUCE SRL",
+   "piva": "03272140231",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "017247ESVFL09XX00000KINETICA0726",
+   "nome": "KINETICA",
+   "venditore": "POLISENERGIA S.R.L.",
+   "piva": "05050950657",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "000208ESFML20XX000IEDOIUFL261221",
+   "nome": "IREN PREZZO FISSO ULTRA LUCE",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CEBITFA2612DGT",
+   "nome": "IMPRESA WEB LUCE FISSA",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "036917ESFFL01XXSGLFIXAUEE122624M",
+   "nome": "SGL ALTRI USI FIX EE_12.2026 24m - 5000kWh",
+   "venditore": "Gazel srl",
+   "piva": "12496540019",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "036917ESFFL01XXGAZFIXAUEE122624M",
+   "nome": "GAZEL ALTRI USI FIX EE_12.2026 24m - 5000kWh",
+   "venditore": "Gazel srl",
+   "piva": "12496540019",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "001227ESFML07XX00000002026T66013",
+   "nome": "Energia Sicura 36(MAS) trioraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "001227ESFML07XX00000002026T66014",
+   "nome": "Energia Sicura 36(MAS) monoraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "022119ESFML01XXFXALTRIUSI175SWIN",
+   "nome": "FXALTRIUSI175SWIN",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CEBITFA2612DPO",
+   "nome": "IMPRESA P.O. LUCE FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "017257ESFML01XX000000ENBFNMC2609",
+   "nome": "Enerviva SenzaPensieri Impresa Luce fino al 31.12.2028",
+   "venditore": "ENERVIVA S.R.L.",
+   "piva": "03318060542",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "000606ESFFL01XXEFIX24LUCEI002611",
+   "nome": "FIX24 LUCE IMPRESA",
+   "venditore": "ASM ENERGIA S.p.A.",
+   "piva": "01985180189",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "035471ESFML01XXLUCETRASPAREAUFIX",
+   "nome": "LUCE TRASPARENTE FIX ALTRI USI",
+   "venditore": "ENERGETICA SRL",
+   "piva": "11319110968",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFT16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFS16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA E MOBILE",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "020151ESVFL08XX000EXBUSXPUNXCONF",
+   "nome": "Luce Reti Imprese",
+   "venditore": "ETRURIALUCEGAS SPA",
+   "piva": "01772620496",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "042641ESVOL05XXAU000009ANE202610",
+   "nome": "ABY NETWORK ENERGIA 202610",
+   "venditore": "ABY POWER SRL",
+   "piva": "01482080452",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "002521ESFFL05XX00BTA4BTA500EUPAU",
+   "nome": "Supersicura_+_EE_AU_Multioraria",
+   "venditore": "ENEGAN SOCIETA' PER AZIONI",
+   "piva": "06017420487",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN12MB00000000",
+   "nome": "DELTA BUSINESS BASIC Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN08MBGREEN000",
+   "nome": "DELTA BUSINESS TOP GREEN Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "000208GSFML39XX000IGDOIULF261221",
+   "nome": "IREN PREZZO FISSO ULTRA GAS",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "001231GSFML01XXF67XX10122603GNFG",
+   "nome": "FACILE FIX GAS 24",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "gas casa Lombardia"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXR3GD2612XXXXXXXXX",
+   "nome": "ARMONIA GAS 36",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CECITFA2612DPO",
+   "nome": "CASA P.O. GAS FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "001231GSFML01XXF73XX10122603GNWC",
+   "nome": "WEB CASA FIX 24 GAS",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "gas casa Lombardia"
+   ]
+  },
+  {
+   "codice": "022326GSFML01XX00SECFIXAGASC0101",
+   "nome": "GAS ANNO SICURO - FIXAGASC0101",
+   "venditore": "Sentra Energia S.p.A.",
+   "piva": "12657501008",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "025434GSFML01XXGX105742010001226",
+   "nome": "NOVANOW WEB - GAS FLAT",
+   "venditore": "NOVA AEG S.P.A.",
+   "piva": "02616630022",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXEQGD2612XXXXXXXXX",
+   "nome": "EQUA GAS",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "007970GSVML01XX00000000GASDECAV2",
+   "nome": "DECA",
+   "venditore": "ERRECI s.r.l.",
+   "piva": "02989180126",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026846GSVML46XX359FLEXIWEBGASXOL",
+   "nome": "FlexiWeb ZERO GAS Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "001714GSVML19XXVECH0001900000000",
+   "nome": "Energia VedoChiaro",
+   "venditore": "ENGIE Italia spa",
+   "piva": "06289781004",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000208GSFML38XX000IGDOIXLF261221",
+   "nome": "IREN PREZZO FISSO EXTRA SMALL LUMINEA GAS",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026846GSFML46XX359FIXWEBLEGGOL24",
+   "nome": "FixWeb LEGGERA GAS 24 Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026160GSFML59XX0GFIXA24CLI041226",
+   "nome": "Fixa Time 24 Click Gas",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000742GSVML01XXECOXTE20261231D01",
+   "nome": "Per Te Gas",
+   "venditore": "Energia Corrente S.r.l. Unipersonale",
+   "piva": "03672520404",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXE3GB2612XXXXXXXXX",
+   "nome": "FIX GAS BUSINESS 36",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXE2GB2612XXXXXXXXX",
+   "nome": "FIX GAS BUSINESS 24",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXPFIXGASVDOM074WEB",
+   "nome": "PFIXGASVDOM074WEB",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXGASFIXALUSI074WEB",
+   "nome": "GASFIXALUSI074WEB",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXGASFIXALTRIUSI074",
+   "nome": "GASFIXALTRIUSI074",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CEBITFA2612DGT",
+   "nome": "IMPRESA WEB GAS FISSA",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "038221GSFML01XX261116FWCNSAUXXXX",
+   "nome": "Fastweb Gas Fix Business",
+   "venditore": "Fastweb S.p.A.",
+   "piva": "12878470157",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "000606GSFML01XXGFIX24GASI0002610",
+   "nome": "FIX24 GAS IMPRESA",
+   "venditore": "ASM ENERGIA S.p.A.",
+   "piva": "01985180189",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML03XXDOMBLBROKBUS00001",
+   "nome": "GAS BUSINESS ZERO 0 - 800 Smc/ANNO",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML05XXDOMGIULDOMINO0009",
+   "nome": "GAS IMPRESA MIA - ZERO (0 - 800 Smc/ANNO)",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML05XXFGMANAGEMENTBUS01",
+   "nome": "GAS IMPRESA MIA - ZERO (0 - 800 Smc/ANNO)",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  }
+ ],
+ "venditori": [
+  "01877220366",
+  "12300020158",
+  "03429130234",
+  "01745520211",
+  "01219980529",
+  "10988541008",
+  "07824790963",
+  "03272140231",
+  "05050950657",
+  "01178580997",
+  "12496540019",
+  "02125710208",
+  "07610960721",
+  "03318060542",
+  "01985180189",
+  "11319110968",
+  "00821860947",
+  "01772620496",
+  "01482080452",
+  "06017420487",
+  "01262680190",
+  "12657501008",
+  "02616630022",
+  "02989180126",
+  "09985750968",
+  "06289781004",
+  "03672520404",
+  "12878470157",
+  "17046371005"
+ ],
+ "risultati": [
+  {
+   "codice": "001231ESFML01XXE103X10122603GNFL",
+   "nome": "FACILE FIX LUCE 24",
+   "piva": "01219980529",
+   "url": "https://www.estra.it/offerte-luce-gas-casa/facile-fix-luce",
+   "pdf": [
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Protocollo_di_autoregolazione_volontaria_Estra.pdf",
+     "titolo": "Scaricalo e leggilo",
+     "caratteri": 24795
+    },
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Diritto-ripensamento-DF-Rev_07-2026-SFC.pdf",
+     "titolo": "Diritto di ripensamento",
+     "caratteri": 1143
+    },
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Modulo-reclami-DF-Rev_07-2026-SFC.pdf",
+     "titolo": "Modulo reclami",
+     "caratteri": 2368
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    "ione Tutto Vedi offerte Azioni rapide Offerta Luce Offerta Gas Voltura SIAMO ESTRA L’energia vicina a te Ogni giorno diamo luce e calore alle case e alle imprese, con soluzioni attente al risparmio e all’ambiente. Scopri di più Facile Fix Luce 24 Un prezzo bloccato per 24 mesi, attivi dove vuoi e gestisci tutto con App. giorni 0 ore 0 minuti 0 secondi 0 ONLINE LUCE GAS facile fix luce 24 Per la tua energia tutta online Stima spesa 64 ,87 €/mese 778,46 €/anno Prezzo fisso e bloccato per 24 mesi 0,171 €/kWh Componente di commercializzazione 4,00 €/mese (48 €/anno) Scopri questa offerta buon vento Il tuo parco eolico personale ZEFIRO LIBECCIO MAESTRALE Stima produzione 1025 kWh/anno 0,4 kW di q",
+    "ezzo fisso e bloccato per 24 mesi 0,171 €/kWh Componente di commercializzazione 4,00 €/mese (48 €/anno) Scopri questa offerta buon vento Il tuo parco eolico personale ZEFIRO LIBECCIO MAESTRALE Stima produzione 1025 kWh/anno 0,4 kW di quota riservata Prezzo fisso da produzione eolica 0,11500 €/kWh Prezzo indicizzato per il surplus di consumo PUN Index GME + 0,030 €/kWh Componente di commercializzazione 10,00 €/mese (120 €/anno) Prezzo bloccato per 4 anni e un bonus produzione per l'energia che non consumi. Scopri questa offerta PROMOZIONI Attiva Luce e Gas Approfitta subito delle nostre offerte esclusive! Accendi luce e gas ACCEDI ALL’AREA RISERVATA Gestisci le tue utenze Dall’attivazione all",
+    "a contratti che prevedono:  lobbligo del rispetto del Codice di Condotta Commerciale, del Codice del Consumo, del Codice Privacy e del Codice Etico di Estra da parte di tutto il personale, anche quello impiegato occasionalmente; lapplicazione di penali nel caso di mancato rispetto del livello di qualità atteso; lintroduzione di meccanismi premianti in caso di superamento del livello di qualità atteso; la risoluzione del contratto in caso di violazioni del Codice di Condotta Commerciale, del Codice di consumo, del Codice Privacy e del Codice Etico di Estra.Al fine di rafforzare il proprio sistema di controlli sulloperato dei partner commerciali, Estra ha predisposto una serie di claus",
+    "odiche tramite dei test in grado di misurare la conoscenza delle offerte proposte, del Codice di Condotta Commerciale e del Codice del Consumo. Il mancato superamento dei test può portare allallontanamento del singolo venditore, allapplicazione di penali e, nei casi più gravi alla risoluzione del contratto. 9 Misure previste 3.Art. 6 - Identificazione degli agenti di vendita e partner commercialiIl personale commerciale, nel caso in cui contatti il Cliente in luoghi diversi dalla sede o dagli uffici commerciali di Estra, è obbligato a indentificarsi, esibendo il proprio tesserino di riconoscimento.In caso di contatto telefonico, loperatore commerciale deve fornire gli elementi identificat"
+   ],
+   "errori": [],
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2187
+  },
+  {
+   "codice": "001231ESFML01XXE110X10122603GNWC",
+   "nome": "WEB CASA FIX 24 LUCE",
+   "piva": "01219980529",
+   "url": "https://aliaestra.it/luce-e-gas/offerte-luce/web-casa-fix-24-luce",
+   "pdf": [
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Diritto-ripensamento-DF-Rev_07-2026-SFC.pdf",
+     "titolo": "Diritto di ripensamento",
+     "caratteri": 1143
+    },
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Protocollo_di_autoregolazione_volontaria_Estra.pdf",
+     "titolo": "Protocollo autoregolazione",
+     "caratteri": 24795
+    },
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Modulo-reclami-DF-Rev_07-2026-SFC.pdf",
+     "titolo": "Modulo reclami",
+     "caratteri": 2368
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    " Web Casa Fix 24 Luce: prezzo bloccato 24 mesi e sconto in bolletta | AliaEstra &lt;link rel=\"stylesheet\" href=\"styles.51899d8bfbb933c8.css\"&gt; Luce Gas web casa fix 24 luce Luce e Gas: prezzo fisso e bloccato per 24 mesi e al 12° mese Super Bonus in bolletta. Sconto in bolletta Solo online Prezzo fisso per 24 mesi giorni 0 ore 0 minuti 0 secondi 0 Codice offerta Luce: 001231ESFML01XXE110X10122603GNWC Dettaglio prezzi Stima spesa Esempio per un utente domestico reside",
+    "per 24 mesi giorni 0 ore 0 minuti 0 secondi 0 Codice offerta Luce: 001231ESFML01XXE110X10122603GNWC Dettaglio prezzi Stima spesa Esempio per un utente domestico residente con potenza 3 kW e consumo annuale pari a 2700 kWh 64 ,59 €/mese 775,13 €/anno Prezzo fisso e bloccato per 24 mesi 0,171 €/kWh Componente di commercializzazione 8,00 €/mese (96 €/anno) I nostri bonus per te Bonus Ti Premia al 12° mese Sconto una tantum al 12° mese -50 € Attiva ora Richiamami Condizioni economiche e particolari giorni 0 ore 0 minuti 0 secondi 0 Codice offerta Luce: 001231ESFML01XXE110X10122603GNWC Web Casa Fix 24 Luce Ecco perché conviene Con Web Casa Fix 24 Luce accedi a un pacchetto di vantaggi unico:&nbsp",
+    "mami Condizioni economiche e particolari giorni 0 ore 0 minuti 0 secondi 0 Codice offerta Luce: 001231ESFML01XXE110X10122603GNWC Web Casa Fix 24 Luce Ecco perché conviene Con Web Casa Fix 24 Luce accedi a un pacchetto di vantaggi unico:&nbsp; &nbsp; Prezzo bloccato per 24 mesi, sei al riparo dalle oscillazioni del mercato Bonus Ti Premia al 12° mese : uno sconto di 50€ direttamente in bolletta Zero pensieri : la comodità dell'addebito diretto su conto corrente e della bolletta digitale &nbsp; Attivarla è semplicissimo: fai tutto online in pochissimi minuti, comodamente da casa o da smartphone. Prezzo fisso Prezzo fisso per 24 mesi e sei al riparo dal rischio di aumenti. Addebito diretto Nien",
+    " : uno sconto di 50€ direttamente in bolletta Zero pensieri : la comodità dell'addebito diretto su conto corrente e della bolletta digitale &nbsp; Attivarla è semplicissimo: fai tutto online in pochissimi minuti, comodamente da casa o da smartphone. Prezzo fisso Prezzo fisso per 24 mesi e sei al riparo dal rischio di aumenti. Addebito diretto Niente più scadenze da ricordare, grazie all’addebito diretto. Bolletta Smart Ricevi la bolletta via e-mail e hai tutto a portata di click. Bonus Ti Premia Al 12° mese, sconto di -50€ direttamente in bolletta. L'offerta giusta, la libertà di gestirla come vuoi DIGITALE E IMMEDIATA Bolletta Smart Ricevi la bolletta direttamente nella tua casella e-mail i",
+    "gas e la luce, senza il minimo impatto sulle tue utenze il contatore rimane lo stesso e sull’impianto non vengono fatti lavori di alcun genere.&nbsp; &nbsp; Allo stesso tempo (e a differenza del momento in cui cambi operatore telefonico) non ci sono penali. CONDIZIONI DELL'OFFERTA Documenti contrattuali Scarica i file precontrattuali per informarti sulle condizioni dell’offerta: Condizioni economiche e particolari di fornitura Condizioni generali di fornitura Mix energetico luce Modulo comunicazione dati catastali Scheda sintetica Oltre il prezzo, con noi hai sempre qualcosa in più Orientarsi nel mondo dell'energia non è semplice, soprattutto quando si vuole confrontare i prezzi e capire qua",
+    "ia, passa a Estra Passa a Estra Attiva ora Attiva ora Attiva anche la luce, la tua convenienza raddoppia! Avere un unico fornitore per la tua energia, conviene! web casa fix 24 gas Fai una scelta che ti premia STIMA SPESA 65 ,52 €/mese 786,24 €/anno Prezzo fisso e bloccato per 24 mesi 0,680 €/Smc Componente di commercializzazione 8,00 €/mese (96 €/anno) 50€ di sconto in bolletta al 12° mese Prezzo bloccato per 24 mesi Addebito diretto e Bolletta Smart Attiva ora Leggi i nostri ultimi articoli Curiosità e informazioni utili sull'ambiente e il futuro sostenibile Leggi ora Scarica App AliaEstra Tutti i nostri servizi a portata di mano Energia Offerte Luce Offerte Gas Assicurazioni Fotovoltaico ",
+    "a contratti che prevedono:  lobbligo del rispetto del Codice di Condotta Commerciale, del Codice del Consumo, del Codice Privacy e del Codice Etico di Estra da parte di tutto il personale, anche quello impiegato occasionalmente; lapplicazione di penali nel caso di mancato rispetto del livello di qualità atteso; lintroduzione di meccanismi premianti in caso di superamento del livello di qualità atteso; la risoluzione del contratto in caso di violazioni del Codice di Condotta Commerciale, del Codice di consumo, del Codice Privacy e del Codice Etico di Estra.Al fine di rafforzare il proprio sistema di controlli sulloperato dei partner commerciali, Estra ha predisposto una serie di claus",
+    "odiche tramite dei test in grado di misurare la conoscenza delle offerte proposte, del Codice di Condotta Commerciale e del Codice del Consumo. Il mancato superamento dei test può portare allallontanamento del singolo venditore, allapplicazione di penali e, nei casi più gravi alla risoluzione del contratto. 9 Misure previste 3.Art. 6 - Identificazione degli agenti di vendita e partner commercialiIl personale commerciale, nel caso in cui contatti il Cliente in luoghi diversi dalla sede o dagli uffici commerciali di Estra, è obbligato a indentificarsi, esibendo il proprio tesserino di riconoscimento.In caso di contatto telefonico, loperatore commerciale deve fornire gli elementi identificat"
+   ],
+   "errori": [],
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 948
+  },
+  {
+   "codice": "001231GSFML01XXF67XX10122603GNFG",
+   "nome": "FACILE FIX GAS 24",
+   "piva": "01219980529",
+   "url": "https://www.estra.it/offerte-luce-gas-casa/facile-fix-gas",
+   "pdf": [
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Protocollo_di_autoregolazione_volontaria_Estra.pdf",
+     "titolo": "Scaricalo e leggilo",
+     "caratteri": 24795
+    },
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Diritto-ripensamento-DF-Rev_07-2026-SFC.pdf",
+     "titolo": "Diritto di ripensamento",
+     "caratteri": 1143
+    },
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Modulo-reclami-DF-Rev_07-2026-SFC.pdf",
+     "titolo": "Modulo reclami",
+     "caratteri": 2368
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    "ione Tutto Vedi offerte Azioni rapide Offerta Luce Offerta Gas Voltura SIAMO ESTRA L’energia vicina a te Ogni giorno diamo luce e calore alle case e alle imprese, con soluzioni attente al risparmio e all’ambiente. Scopri di più Facile Fix Luce 24 Un prezzo bloccato per 24 mesi, attivi dove vuoi e gestisci tutto con App. giorni 0 ore 0 minuti 0 secondi 0 ONLINE LUCE GAS facile fix luce 24 Per la tua energia tutta online Stima spesa 64 ,87 €/mese 778,46 €/anno Prezzo fisso e bloccato per 24 mesi 0,171 €/kWh Componente di commercializzazione 4,00 €/mese (48 €/anno) Scopri questa offerta buon vento Il tuo parco eolico personale ZEFIRO LIBECCIO MAESTRALE Stima produzione 1025 kWh/anno 0,4 kW di q",
+    "ezzo fisso e bloccato per 24 mesi 0,171 €/kWh Componente di commercializzazione 4,00 €/mese (48 €/anno) Scopri questa offerta buon vento Il tuo parco eolico personale ZEFIRO LIBECCIO MAESTRALE Stima produzione 1025 kWh/anno 0,4 kW di quota riservata Prezzo fisso da produzione eolica 0,11500 €/kWh Prezzo indicizzato per il surplus di consumo PUN Index GME + 0,030 €/kWh Componente di commercializzazione 10,00 €/mese (120 €/anno) Prezzo bloccato per 4 anni e un bonus produzione per l'energia che non consumi. Scopri questa offerta PROMOZIONI Attiva Luce e Gas Approfitta subito delle nostre offerte esclusive! Accendi luce e gas ACCEDI ALL’AREA RISERVATA Gestisci le tue utenze Dall’attivazione all",
+    "a contratti che prevedono:  lobbligo del rispetto del Codice di Condotta Commerciale, del Codice del Consumo, del Codice Privacy e del Codice Etico di Estra da parte di tutto il personale, anche quello impiegato occasionalmente; lapplicazione di penali nel caso di mancato rispetto del livello di qualità atteso; lintroduzione di meccanismi premianti in caso di superamento del livello di qualità atteso; la risoluzione del contratto in caso di violazioni del Codice di Condotta Commerciale, del Codice di consumo, del Codice Privacy e del Codice Etico di Estra.Al fine di rafforzare il proprio sistema di controlli sulloperato dei partner commerciali, Estra ha predisposto una serie di claus",
+    "odiche tramite dei test in grado di misurare la conoscenza delle offerte proposte, del Codice di Condotta Commerciale e del Codice del Consumo. Il mancato superamento dei test può portare allallontanamento del singolo venditore, allapplicazione di penali e, nei casi più gravi alla risoluzione del contratto. 9 Misure previste 3.Art. 6 - Identificazione degli agenti di vendita e partner commercialiIl personale commerciale, nel caso in cui contatti il Cliente in luoghi diversi dalla sede o dagli uffici commerciali di Estra, è obbligato a indentificarsi, esibendo il proprio tesserino di riconoscimento.In caso di contatto telefonico, loperatore commerciale deve fornire gli elementi identificat"
+   ],
+   "errori": [],
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "profili": [
+    "gas casa Lombardia"
+   ],
+   "spesaIndicativa": 1284
+  },
+  {
+   "codice": "001231GSFML01XXF73XX10122603GNWC",
+   "nome": "WEB CASA FIX 24 GAS",
+   "piva": "01219980529",
+   "url": "https://aliaestra.it/luce-e-gas/offerte-gas/web-casa-fix-24-gas",
+   "pdf": [
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Diritto-ripensamento-DF-Rev_07-2026-SFC.pdf",
+     "titolo": "Diritto di ripensamento",
+     "caratteri": 1143
+    },
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Protocollo_di_autoregolazione_volontaria_Estra.pdf",
+     "titolo": "Protocollo autoregolazione",
+     "caratteri": 24795
+    },
+    {
+     "url": "https://edge.sitecorecloud.io/aliaservizi9e51-aliaestra8305-prodnewd254-b685/media/01-Footer-Files/Modulo-reclami-DF-Rev_07-2026-SFC.pdf",
+     "titolo": "Modulo reclami",
+     "caratteri": 2368
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    " Web Casa Fix 24 Gas: prezzo bloccato 24 mesi e sconto in bolletta | AliaEstra &lt;link rel=\"stylesheet\" href=\"styles.51899d8bfbb933c8.css\"&gt; Luce Gas web casa fix 24 gas Luce e Gas: prezzo fisso e bloccato per 24 mesi e al 12° mese Super Bonus in bolletta. Sconto in bolletta Solo online Prezzo fisso per 24 mesi giorni 0 ore 0 minuti 0 secondi 0 Codice offerta Gas: 001231GSFML01XXF73XX10122603GNWC Dettaglio prezzi Stima spesa Esempio per utente domestico con consumo",
+    "in bolletta Solo online Prezzo fisso per 24 mesi giorni 0 ore 0 minuti 0 secondi 0 Codice offerta Gas: 001231GSFML01XXF73XX10122603GNWC Dettaglio prezzi Stima spesa Esempio per utente domestico con consumo di 700 Smc/anno 65 ,52 €/mese 786,24 €/anno Prezzo fisso e bloccato per 24 mesi 0,680 €/Smc Componente di commercializzazione 8,00 €/mese (96 €/anno) I nostri bonus per te Bonus Ti Premia al 12° mese Sconto una tantum al 12° mese -50 € Attiva ora Richiamami Condizioni economiche e particolari giorni 0 ore 0 minuti 0 secondi 0 Codice offerta Gas: 001231GSFML01XXF73XX10122603GNWC Web Casa Fix 24 Gas Ecco perché conviene Con Web Casa Fix 24 Gas accedi a un pacchetto di vantaggi unico:&nbsp; &",
+    "hiamami Condizioni economiche e particolari giorni 0 ore 0 minuti 0 secondi 0 Codice offerta Gas: 001231GSFML01XXF73XX10122603GNWC Web Casa Fix 24 Gas Ecco perché conviene Con Web Casa Fix 24 Gas accedi a un pacchetto di vantaggi unico:&nbsp; &nbsp; Prezzo bloccato per 24 mesi, sei al riparo dalle oscillazioni del mercato Bonus Ti Premia al 12° mese : uno sconto di 50€ direttamente in bolletta Zero pensieri : la comodità dell'addebito diretto su conto corrente e della bolletta digitale &nbsp; Attivarla è semplicissimo: fai tutto online in pochissimi minuti, comodamente da casa o da smartphone. Prezzo fisso Prezzo fisso per 24 mesi e sei al riparo dal rischio di aumenti. Addebito diretto Nien",
+    " : uno sconto di 50€ direttamente in bolletta Zero pensieri : la comodità dell'addebito diretto su conto corrente e della bolletta digitale &nbsp; Attivarla è semplicissimo: fai tutto online in pochissimi minuti, comodamente da casa o da smartphone. Prezzo fisso Prezzo fisso per 24 mesi e sei al riparo dal rischio di aumenti. Addebito diretto Niente più scadenze da ricordare, grazie all’addebito diretto. Bolletta Smart Ricevi la bolletta via e-mail e hai tutto a portata di click. Bonus Ti Premia Al 12° mese, sconto di -50€ direttamente in bolletta. L'offerta giusta, la libertà di gestirla come vuoi DIGITALE E IMMEDIATA Bolletta Smart Ricevi la bolletta direttamente nella tua casella e-mail i",
+    "gas e la luce, senza il minimo impatto sulle tue utenze il contatore rimane lo stesso e sull’impianto non vengono fatti lavori di alcun genere.&nbsp; &nbsp; Allo stesso tempo (e a differenza del momento in cui cambi operatore telefonico) non ci sono penali. CONDIZIONI DELL'OFFERTA Documenti contrattuali Scarica i file precontrattuali per informarti sulle condizioni dell’offerta: Condizioni economiche e particolari di fornitura Condizioni generali di fornitura Modulo comunicazione dati catastali Scheda sintetica Oltre il prezzo, con noi hai sempre qualcosa in più Orientarsi nel mondo dell'energia non è semplice, soprattutto quando si vuole confrontare i prezzi e capire quale fornitore sceglie",
+    "a, passa a Estra Passa a Estra Attiva ora Attiva ora Attiva anche la luce, la tua convenienza raddoppia! Avere un unico fornitore per la tua energia, conviene! web casa fix 24 luce Fai una scelta che ti premia STIMA SPESA 64 ,59 €/mese 775,13 €/anno Prezzo fisso e bloccato per 24 mesi 0,171 €/kWh Componente di commercializzazione 8,00 €/mese (96 €/anno) 50€ di sconto in bolletta al 12° mese Prezzo bloccato per 24 mesi Addebito diretto e Bolletta Smart Attiva ora Leggi i nostri ultimi articoli Curiosità e informazioni utili sull'ambiente e il futuro sostenibile Leggi ora Scarica App AliaEstra Tutti i nostri servizi a portata di mano Energia Offerte Luce Offerte Gas Assicurazioni Fotovoltaico ",
+    "a contratti che prevedono:  lobbligo del rispetto del Codice di Condotta Commerciale, del Codice del Consumo, del Codice Privacy e del Codice Etico di Estra da parte di tutto il personale, anche quello impiegato occasionalmente; lapplicazione di penali nel caso di mancato rispetto del livello di qualità atteso; lintroduzione di meccanismi premianti in caso di superamento del livello di qualità atteso; la risoluzione del contratto in caso di violazioni del Codice di Condotta Commerciale, del Codice di consumo, del Codice Privacy e del Codice Etico di Estra.Al fine di rafforzare il proprio sistema di controlli sulloperato dei partner commerciali, Estra ha predisposto una serie di claus",
+    "odiche tramite dei test in grado di misurare la conoscenza delle offerte proposte, del Codice di Condotta Commerciale e del Codice del Consumo. Il mancato superamento dei test può portare allallontanamento del singolo venditore, allapplicazione di penali e, nei casi più gravi alla risoluzione del contratto. 9 Misure previste 3.Art. 6 - Identificazione degli agenti di vendita e partner commercialiIl personale commerciale, nel caso in cui contatti il Cliente in luoghi diversi dalla sede o dagli uffici commerciali di Estra, è obbligato a indentificarsi, esibendo il proprio tesserino di riconoscimento.In caso di contatto telefonico, loperatore commerciale deve fornire gli elementi identificat"
+   ],
+   "errori": [],
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "profili": [
+    "gas casa Lombardia"
+   ],
+   "spesaIndicativa": 1308
+  }
+ ]
+}
