@@ -1,0 +1,961 @@
+{
+ "data": "20261211",
+ "generato": "2026-12-11T06:16:54.351Z",
+ "candidate": [
+  {
+   "codice": "000753ESFML11XXP0114PB3860261119",
+   "nome": "ALL DAY WEB LUCE",
+   "venditore": "SINERGAS S.P.A. ",
+   "piva": "01877220366",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000453ESFFL01XX52513SegnoXVXLSEV",
+   "nome": "Segno-V-Luce Fix CipCip",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL59XXLFIXA24VCLI041226",
+   "nome": "Fixa Time 24 Click Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFML59XXLFIXA24VCLI041226",
+   "nome": "Fixa Time 24 Click Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL59XXLFIXA24VBAS041226",
+   "nome": "Fixa Time 24 Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL59XXLFIXA24VFIB041226",
+   "nome": "Fixa Time 24 Fibra Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFML59XXLFIXA24VFIB041226",
+   "nome": "Fixa Time 24 Fibra Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFML59XXLFIXA24VBAS041226",
+   "nome": "Fixa Time 24 Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE103X10122603GNFL",
+   "nome": "FACILE FIX LUCE 24",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "002367ESFFL01XXLRELAXFISSO24TREF",
+   "nome": "Offerta CCR Energia “Luce RELAX Fix24”",
+   "venditore": "CCR ENERGIA SRL",
+   "piva": "02803430780",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NC0000",
+   "nome": "PUN CONSUMER 6",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NCGREE",
+   "nome": "PUN CONSUMER 6 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NC0000",
+   "nome": "PUN CONSUMER 8",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NCGREE",
+   "nome": "PUN CONSUMER 8 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE110X10122603GNWC",
+   "nome": "WEB CASA FIX 24 LUCE",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CECITFA2612DPO",
+   "nome": "CASA P.O. LUCE FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "000208ESFML20XX000IEDOIUFL261221",
+   "nome": "IREN PREZZO FISSO ULTRA LUCE",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "025434ESFML01XXEX105738010001226",
+   "nome": "NOVANOW WEB - ENERGIA FLAT - MONORARIA",
+   "venditore": "NOVA AEG S.P.A.",
+   "piva": "02616630022",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "025434ESFFL01XXEX105739010001226",
+   "nome": "NOVANOW WEB - ENERGIA FLAT - BIORARIA",
+   "venditore": "NOVA AEG S.P.A.",
+   "piva": "02616630022",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "001715ESVFL01XXLUCECASAWEBVARIAB",
+   "nome": "LUCE CASA WEB VARIABILE",
+   "venditore": "LUPATOTINA GAS E LUCE SRL",
+   "piva": "03272140231",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "017247ESVFL09XX00000KINETICA0726",
+   "nome": "KINETICA",
+   "venditore": "POLISENERGIA S.R.L.",
+   "piva": "05050950657",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "019725ESFFL01XXMAFFEXP0000000057",
+   "nome": "MAFFEXP",
+   "venditore": "Blu Gas Metano srl",
+   "piva": "07542541219",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "019725ESFFL01XXFIXLUCENEW0000045",
+   "nome": "FIX LUCE NEW",
+   "venditore": "Blu Gas Metano srl",
+   "piva": "07542541219",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "036917ESFFL01XXSGLFIXAUEE122624M",
+   "nome": "SGL ALTRI USI FIX EE_12.2026 24m - 5000kWh",
+   "venditore": "Gazel srl",
+   "piva": "12496540019",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "036917ESFFL01XXGAZFIXAUEE122624M",
+   "nome": "GAZEL ALTRI USI FIX EE_12.2026 24m - 5000kWh",
+   "venditore": "Gazel srl",
+   "piva": "12496540019",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "001227ESFML07XX00000002026T66013",
+   "nome": "Energia Sicura 36(MAS) trioraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "001227ESFML07XX00000002026T66014",
+   "nome": "Energia Sicura 36(MAS) monoraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "022119ESFML01XXFXALTRIUSI175SWIN",
+   "nome": "FXALTRIUSI175SWIN",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "017257ESFML01XX000000ENBFNMC2609",
+   "nome": "Enerviva SenzaPensieri Impresa Luce fino al 31.12.2028",
+   "venditore": "ENERVIVA S.R.L.",
+   "piva": "03318060542",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "035471ESFML01XXLUCETRASPAREAUFIX",
+   "nome": "LUCE TRASPARENTE FIX ALTRI USI",
+   "venditore": "ENERGETICA SRL",
+   "piva": "11319110968",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "024446ESFML01XXLGEBUSEEFIXL26X12",
+   "nome": "LGE BUS EE FIX Smart_12.2026 24m - Max 5 Mwh/anno",
+   "venditore": "LIFEGATE ENERGY SRL - Società Benefit",
+   "piva": "03598070138",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFT16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFS16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA E MOBILE",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "020151ESVFL08XX000EXBUSXPUNXCONF",
+   "nome": "Luce Reti Imprese",
+   "venditore": "ETRURIALUCEGAS SPA",
+   "piva": "01772620496",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "042641ESVOL05XXAU000009ANE202610",
+   "nome": "ABY NETWORK ENERGIA 202610",
+   "venditore": "ABY POWER SRL",
+   "piva": "01482080452",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "002521ESFFL05XX00BTA4BTA500EUPAU",
+   "nome": "Supersicura_+_EE_AU_Multioraria",
+   "venditore": "ENEGAN SOCIETA' PER AZIONI",
+   "piva": "06017420487",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN12MB00000000",
+   "nome": "DELTA BUSINESS BASIC Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN08MBGREEN000",
+   "nome": "DELTA BUSINESS TOP GREEN Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "000453GSFML01XX52552SegnoXVXGSEV",
+   "nome": "Segno-V-Gas Fix CipCip",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000208GSFML39XX000IGDOIULF261221",
+   "nome": "IREN PREZZO FISSO ULTRA GAS",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "001231GSFML01XXF67XX10122603GNFG",
+   "nome": "FACILE FIX GAS 24",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "gas casa Lombardia"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXR3GD2612XXXXXXXXX",
+   "nome": "ARMONIA GAS 36",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000139GSFML01XXW79131WR000000000",
+   "nome": "DOLOMITI FISSO GAS 36 WEB",
+   "venditore": "DOLOMITI ENERGIA MERCATO S.P.A.",
+   "piva": "01812630224",
+   "profili": [
+    "gas casa Lombardia"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CECITFA2612DPO",
+   "nome": "CASA P.O. GAS FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "001231GSFML01XXF73XX10122603GNWC",
+   "nome": "WEB CASA FIX 24 GAS",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "gas casa Lombardia"
+   ]
+  },
+  {
+   "codice": "022326GSFML01XX00SECFIXAGASC0101",
+   "nome": "GAS ANNO SICURO - FIXAGASC0101",
+   "venditore": "Sentra Energia S.p.A.",
+   "piva": "12657501008",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "007970GSVML01XX00000000GASDECAV2",
+   "nome": "DECA",
+   "venditore": "ERRECI s.r.l.",
+   "piva": "02989180126",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026846GSVML46XX359FLEXIWEBGASXOL",
+   "nome": "FlexiWeb ZERO GAS Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "001714GSVML19XXVECH0001900000000",
+   "nome": "Energia VedoChiaro",
+   "venditore": "ENGIE Italia spa",
+   "piva": "06289781004",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "025434GSFML01XXGX105742010001226",
+   "nome": "NOVANOW WEB - GAS FLAT",
+   "venditore": "NOVA AEG S.P.A.",
+   "piva": "02616630022",
+   "profili": [
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000208GSFML38XX000IGDOIXLF261221",
+   "nome": "IREN PREZZO FISSO EXTRA SMALL LUMINEA GAS",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXEQGD2612XXXXXXXXX",
+   "nome": "EQUA GAS",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026160GSFML59XX0GFIXA24CLI041226",
+   "nome": "Fixa Time 24 Click Gas",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026846GSFML46XX359FIXWEBLEGGOL24",
+   "nome": "FixWeb LEGGERA GAS 24 Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000742GSVML01XXECOXTE20261231D01",
+   "nome": "Per Te Gas",
+   "venditore": "Energia Corrente S.r.l. Unipersonale",
+   "piva": "03672520404",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "019725GSFML01XXFIXGASNEW00000057",
+   "nome": "FIX GAS NEW",
+   "venditore": "Blu Gas Metano srl",
+   "piva": "07542541219",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXE3GB2612XXXXXXXXX",
+   "nome": "FIX GAS BUSINESS 36",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXE2GB2612XXXXXXXXX",
+   "nome": "FIX GAS BUSINESS 24",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXGASFIXALUSI074WEB",
+   "nome": "GASFIXALUSI074WEB",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXPFIXGASVDOM074WEB",
+   "nome": "PFIXGASVDOM074WEB",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXGASFIXALTRIUSI074",
+   "nome": "GASFIXALTRIUSI074",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CEBITFA2612DGT",
+   "nome": "IMPRESA WEB GAS FISSA",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "038221GSFML01XX261116FWCNSAUXXXX",
+   "nome": "Fastweb Gas Fix Business",
+   "venditore": "Fastweb S.p.A.",
+   "piva": "12878470157",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML03XXDOMBLBROKBUS00001",
+   "nome": "GAS BUSINESS ZERO 0 - 800 Smc/ANNO",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML05XXDOMGIULDOMINO0009",
+   "nome": "GAS IMPRESA MIA - ZERO (0 - 800 Smc/ANNO)",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML03XXDOMBARTBUSIN00001",
+   "nome": "GAS BUSINESS ZERO 0 - 800 Smc/ANNO",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  }
+ ],
+ "venditori": [
+  "01877220366",
+  "01884540467",
+  "12300020158",
+  "01219980529",
+  "02803430780",
+  "10988541008",
+  "07824790963",
+  "01178580997",
+  "02616630022",
+  "03272140231",
+  "05050950657",
+  "07542541219",
+  "12496540019",
+  "02125710208",
+  "07610960721",
+  "03318060542",
+  "11319110968",
+  "03598070138",
+  "00821860947",
+  "01772620496",
+  "01482080452",
+  "06017420487",
+  "01262680190",
+  "01812630224",
+  "12657501008",
+  "02989180126",
+  "09985750968",
+  "06289781004",
+  "03672520404",
+  "12878470157",
+  "17046371005"
+ ],
+ "risultati": [
+  {
+   "codice": "000453ESFFL01XX52513SegnoXVXLSEV",
+   "nome": "Segno-V-Luce Fix CipCip",
+   "piva": "01884540467",
+   "url": "https://www.cipcip.it",
+   "pdf": [
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/condizioni-utilizzo.pdf",
+     "titolo": "Condizioni di Utilizzo",
+     "caratteri": 20476
+    },
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/privacy-policy.pdf",
+     "titolo": "Privacy Policy",
+     "caratteri": 547
+    },
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/responsabile-protezione-dati.pdf",
+     "titolo": "Responsabile Protezione Dati",
+     "caratteri": 17
+    },
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/trasparenza-offerta.pdf",
+     "titolo": "Come selezioniamo le offerte",
+     "caratteri": 4126
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    "dal fornitore ad es e sulle eloit minime di upload e download indiate enoloie pi performanti o alori di eloit superiori determinano un punteio maiore Flessibilità enono presi in esame elementi uali la durata minima ontrattuale la presena di eentuali penali per il reesso e leentuale disponiilit di periodi di proa fferte on inoli ridotti ottenono puntei pi eleati I punteggi attribuiti ai tre criteri vengono successivamente ponderati in funzione delle preferenze espresse: il criterio da te indicato come prioritario incide maggiormente sul calcolo del punteggio finale, seguito dal secondo e dal terzo. La Piattaforma genera così una graduatoria personalizzata delle offerte, ordinate dalla più coe",
+    "i. In caso contrario, non è consentito l’utilizzo del Servizio, né il conferimento del mandato a CipCip. Qualora vengano rese dichiarazioni false in merito all’età o alla capacità di agire, sarai personalmente responsabile delle conseguenze civili e penali derivanti, anche ai sensi del D.P.R. 28 dicembre 2000, n. 445, in materia di dichiarazioni sostitutive di certificazioni. Puoi decidere in qualsiasi momento di cancellare definitivamente il tuo account utilizzando la funzione “Cancella il tuo account” disponibile nella tua area personale. La cancellazione sarà completata entro 30 giorni dalla richiesta, termine necessario per gestire eventuali pratiche in corso sottoscritte prima della ric",
+    "sponibili sul Portale Offerte, non proseguiamo lungo la classifica per sostituirlo: verranno caricate non appena tornano disponibili. Quali offerte prendiamo Per ciascun fornitore selezioniamo due offerte per ciascuna fornitura: • la più economica a prezzo fisso ; • la più economica a prezzo variabile . Consideriamo solo offerte proposte al pubblico senza condizioni vincolanti su prodotti, servizi, modalità d'uso dell'energia o canali di vendita . Il profilo di consumo di riferimento Per individuare l’offerta più economica di ciascun fornitore usiamo un profilo di consumo standard, lo stesso utilizzato da ARERA nelle proprie analisi di mercato, così che le offerte siano confrontabili tra lor"
+   ],
+   "errori": [],
+   "venditore": "Segnoverde S.p.A.",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2079
+  },
+  {
+   "codice": "002367ESFFL01XXLRELAXFISSO24TREF",
+   "nome": "Offerta CCR Energia “Luce RELAX Fix24”",
+   "piva": "02803430780",
+   "url": "https://www.ccrenergia.it/",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "",
+   "estratti": [],
+   "errori": [],
+   "venditore": "CCR ENERGIA SRL",
+   "profili": [
+    "casa Dario"
+   ],
+   "spesaIndicativa": 2206
+  },
+  {
+   "codice": "025434ESFFL01XXEX105739010001226",
+   "nome": "NOVANOW WEB - ENERGIA FLAT - BIORARIA",
+   "piva": "02616630022",
+   "url": "https://novanow.it/offerte/luce-flat-bioraria/",
+   "pdf": [
+    {
+     "url": "https://novanow.it/wp-content/uploads/sites/4/2026/11/NOVANOW_EE-FLAT-WEB_Condizioni-economiche_schede-sintetica-e-di-confrontabilita-1.pdf",
+     "nota": "errore Invalid code point 1114112"
+    },
+    {
+     "url": "https://bsp.novaaeg.it/onboarding/luce/casa/NOVANOW_EE_FLAT_BIO",
+     "nota": "non pdf o troppo grande"
+    },
+    {
+     "url": "https://novanow.it/wp-content/uploads/sites/4/2026/11/MOD-12.2026_CONTRATTO_DUAL_FUEL_RETAIL-R22_NO-COPERTINA-edit.pdf",
+     "titolo": "",
+     "caratteri": 152124
+    },
+    {
+     "url": "https://www.novaaeg.it/wp-content/uploads/sites/3/2026/06/NOVAAEG_2025.pdf",
+     "titolo": "Bilancio di esercizio 2025",
+     "caratteri": 128660
+    },
+    {
+     "url": "https://enercasacoop.it/wp-content/uploads/2026/10/dichiarazione-accessibilita-enerimpresacoop.pdf",
+     "titolo": "Dichiarazione di accessibilità",
+     "caratteri": 4321
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    "evolazioni Agevolazione fiscali Alluvione Maggio 2023 Bonus Clienti vulnerabili Eventi metereologici eccezionali – 18 gennaio 2026 Terremoto 2016 – 2017 Contatti OFFERTA Luce Flat WEB Perché scegliere l’offerta Luce Flat Bioraria Web? Perché vuoi un prezzo fisso per la tua fornitura ma consumi più energia in alcune fasce orarie. Offerta sottoscrivibile entro il 17/12/2026. Prezzi componente materia prima bloccati fino al 30/04/2030. Corrispettivo annuo pari a 48 €/POD/anno (IVA e imposte escluse), equivalenti a 4 €/POD/mese (IVA e imposte escluse). Codice offerta: 025434ESFFL01XXEX105739010001226 PREZZO LUCE BIORARIA GIORNO €/kWh 0,19759 NOTTE €/kWh 0,18651 PREVEDIBILE Il prezzo della materi",
+    "mento. 4. PERIODO DI CONSERVAZIONE DEI DATI PERSONALI Finalità di cui al punto 3 lettera a) e b) Il Titolare del trattamento intende conservare sia i dati personali del cliente e, ove presente, quelli del suo delegato, per un arco di tempo pari alla durata del contratto. Successivamente alla conclusione del rapporto, inoltre la Società dovrà conservare i dati personali del Cliente e, ove presente, quelli del suo delegato, per l’espletamento di tutti gli obbli ghi di Legge e per le finalità amministrative derivanti da questi obblighi. In questo caso, il Titolare del trattamento conserverà questi dati per un periodo massimo di 10 anni, al fine di poter far fronte alle suddette eventuali necess",
+    "cazione scritta e con modalità tali da permettere ricezione. Tale preavviso decorre dalla data di ricevimento della comunicazione di recesso da parte del Cliente finale. Nel caso di contratti di fornitura di energia elettrica a tempo determinato e a prezzo fisso, il Fornitore non potrà esercitare il diritto di recesso prima della scadenza. In relazione ai contratti di fornitura di energia elettrica a tempo indeterminato che prevedono condizioni economiche a prezzo fisso efficaci per un periodo determinato del rapporto contrattuale, il divieto di recesso , di cui al periodo precedente, opera durante la vigenza delle condizioni economiche medesime. 11.1 1 . Il Fornitore si riserva la facoltà d",
+    " 3 mesi rispetto alla decorrenza delle variazioni, comunicazione di variazioni unilaterali, se durante la validità del contratto, per giustificato motivo, risultasse necessario . T uttavia, p er contratti di energia elettrica a tempo determinato e a prezzo fisso, il Fornitore non potrà modificare unilateralmente in modo sfavorevole le condizioni economiche e di durata . I noltre, p er i contratti di energia elettrica a tempo indeterminato che prevedono condizioni economiche a prezzo fisso efficaci per un periodo determinato del rapporto contrattuale, tale divieto opera durante la vigenza delle condizioni economiche (iv) inoltre , al Cliente, con un preavviso non inferiore a un mese, variazio",
+    "eterminati dal Fornitore . (v) inoltrare al Cliente comunicazione di evoluzione automatica delle condizioni economiche, se vi fosse un aumento dei corrispettivi unitari determinati dal Fornitore , lo scadere o la riduzione di sconti, il passaggio da prezzo fisso a variabile o viceversa . La comunicazione dovrà avvenire con preavviso non inferiore a 2 mesi rispetto al termine dei suddetti 12 mesi. In tutti i casi di cui sopra al Cliente sarà riconosciuto il diritto di recesso . Inoltre, in tutti i casi di cui sopra, i l Fornitore sarà tenuto a inviare al cliente finale, rinnovo proposto , qualora il venditore disponga di recapiti idonei a tale scopo forniti dal cliente finale . 12. Oneri fisc",
+    "umi storici o delle previsioni di consumo fornite dal cliente e valorizzato ad un prezzo stimato da l Fornitore in relazione alle condizioni di mercato al momento della richiesta della garanzia stessa. . Detta garanzia resterà in vigore per tutta la durata del Contratto, tenuto conto di eventuali rinnovi, integrazioni e/o modificazioni, e per i 3 (tre) mesi successivi alla data di cessazione del Contratto medesimo. 13.2. 5o richiesta del Fornitore, nonché la rinuncia espressa ai benefici, diritti od eccezioni derivanti dagli artt. 1944, 1945, 1955 e 1957 c.c.. 13.3. Qualora il Fornitore richieda una delle garanzie , al momento della sottoscrizione del Contratto ed in ogni caso non oltre 15 (",
+    "r la fornitura di energia elettrica e/o gas naturale in base al Contratto, comprese le spese e gli interessi di mora, nonché il rimborso di tutti i costi sostenuti per la disattivazione e/o la chiusura definitiva del rapporto contrattuale, eventuali penali contrattualmente previste, e sempre fatto salvo il diritto del Fornitore al risarcimento del maggior danno subito. 24. Livelli di qualità, reclami e richieste di informazioni. Risoluzione extra - giudiziale delle controversie. 24.1. Il Fornitore si impegna al rispetto dei livelli specifici e generali di qualità come fissati ,o nei propri provvedimenti (TIQV) e a corrispondere gli indennizzi automatici previsti, così come riportato , )5 sui",
+    "ali di Fornitura e , Condizioni Tecniche ed Economiche; f) Modalità per ottenere ulteriori informazioni sui corrispettivi applicati: le suddette informazioni sono specificate 14 delle Condizioni Generali di Fornitura e nella Scheda Sintetica ; g) La durata del Contratto e delle condizioni economiche, nonché le relative modalità di rinnovo sono specificate negli artt. 7 e 11 delle Condizioni Generali di Fornitura , , Condizioni Tecniche ed Economiche , nonché nella Scheda Sintetica ; h) Le modalità e le tempistiche Jo dal Contratto da parte dei clienti finali : le suddette informazioni sono specificate negli artt. 5 e 11 delle Condizioni Generali di Fornitura e, per il diritto di ripensamento"
+   ],
+   "errori": [],
+   "venditore": "NOVA AEG S.P.A.",
+   "profili": [
+    "casa tipo"
+   ],
+   "spesaIndicativa": 975
+  },
+  {
+   "codice": "019725ESFFL01XXMAFFEXP0000000057",
+   "nome": "MAFFEXP",
+   "piva": "07542541219",
+   "url": "https://www.blugasepower.it",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "testo non estraibile",
+   "estratti": [],
+   "errori": [],
+   "venditore": "Blu Gas Metano srl",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 6691
+  },
+  {
+   "codice": "019725ESFFL01XXFIXLUCENEW0000045",
+   "nome": "FIX LUCE NEW",
+   "piva": "07542541219",
+   "url": "https://www.blugasepower.it",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "testo non estraibile",
+   "estratti": [],
+   "errori": [],
+   "venditore": "Blu Gas Metano srl",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 29151
+  },
+  {
+   "codice": "024446ESFML01XXLGEBUSEEFIXL26X12",
+   "nome": "LGE BUS EE FIX Smart_12.2026 24m - Max 5 Mwh/anno",
+   "piva": "03598070138",
+   "url": "024446ESFML01XXLGEBUSEEFIXL26X12",
+   "pdf": [],
+   "esito": "pagina_non_raggiungibile",
+   "estratto": "",
+   "estratti": [],
+   "errori": [
+    "pagina: fetch failed"
+   ],
+   "venditore": "LIFEGATE ENERGY SRL - Società Benefit",
+   "profili": [
+    "azienda Chiarenza"
+   ],
+   "spesaIndicativa": 38207
+  },
+  {
+   "codice": "000453GSFML01XX52552SegnoXVXGSEV",
+   "nome": "Segno-V-Gas Fix CipCip",
+   "piva": "01884540467",
+   "url": "https://www.cipcip.it",
+   "pdf": [
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/condizioni-utilizzo.pdf",
+     "titolo": "Condizioni di Utilizzo",
+     "caratteri": 20476
+    },
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/privacy-policy.pdf",
+     "titolo": "Privacy Policy",
+     "caratteri": 547
+    },
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/responsabile-protezione-dati.pdf",
+     "titolo": "Responsabile Protezione Dati",
+     "caratteri": 17
+    },
+    {
+     "url": "https://comparatore.cipcip.it/assets/documents/trasparenza-offerta.pdf",
+     "titolo": "Come selezioniamo le offerte",
+     "caratteri": 4126
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    "dal fornitore ad es e sulle eloit minime di upload e download indiate enoloie pi performanti o alori di eloit superiori determinano un punteio maiore Flessibilità enono presi in esame elementi uali la durata minima ontrattuale la presena di eentuali penali per il reesso e leentuale disponiilit di periodi di proa fferte on inoli ridotti ottenono puntei pi eleati I punteggi attribuiti ai tre criteri vengono successivamente ponderati in funzione delle preferenze espresse: il criterio da te indicato come prioritario incide maggiormente sul calcolo del punteggio finale, seguito dal secondo e dal terzo. La Piattaforma genera così una graduatoria personalizzata delle offerte, ordinate dalla più coe",
+    "i. In caso contrario, non è consentito l’utilizzo del Servizio, né il conferimento del mandato a CipCip. Qualora vengano rese dichiarazioni false in merito all’età o alla capacità di agire, sarai personalmente responsabile delle conseguenze civili e penali derivanti, anche ai sensi del D.P.R. 28 dicembre 2000, n. 445, in materia di dichiarazioni sostitutive di certificazioni. Puoi decidere in qualsiasi momento di cancellare definitivamente il tuo account utilizzando la funzione “Cancella il tuo account” disponibile nella tua area personale. La cancellazione sarà completata entro 30 giorni dalla richiesta, termine necessario per gestire eventuali pratiche in corso sottoscritte prima della ric",
+    "sponibili sul Portale Offerte, non proseguiamo lungo la classifica per sostituirlo: verranno caricate non appena tornano disponibili. Quali offerte prendiamo Per ciascun fornitore selezioniamo due offerte per ciascuna fornitura: • la più economica a prezzo fisso ; • la più economica a prezzo variabile . Consideriamo solo offerte proposte al pubblico senza condizioni vincolanti su prodotti, servizi, modalità d'uso dell'energia o canali di vendita . Il profilo di consumo di riferimento Per individuare l’offerta più economica di ciascun fornitore usiamo un profilo di consumo standard, lo stesso utilizzato da ARERA nelle proprie analisi di mercato, così che le offerte siano confrontabili tra lor"
+   ],
+   "errori": [],
+   "venditore": "Segnoverde S.p.A.",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ],
+   "spesaIndicativa": 1165
+  },
+  {
+   "codice": "000139GSFML01XXW79131WR000000000",
+   "nome": "DOLOMITI FISSO GAS 36 WEB",
+   "piva": "01812630224",
+   "url": "https://www.dolomitienergia.it/offerte-casa/gas/dolomiti-fisso-gas-36.html",
+   "pdf": [
+    {
+     "url": "https://www.dolomitienergia.it/dam/dolomiti-energia/Release_2026-12-11/79131_SCHEDASINT.pdf.coredownload.pdf",
+     "titolo": "Scheda sintetica dell&#39;offerta - DOLOMITI FISSO GAS 36 WEB",
+     "caratteri": 16789
+    },
+    {
+     "url": "https://www.dolomitienergia.it/dam/dolomiti-energia/Release_2026-12-11/79131_CE.pdf.coredownload.pdf",
+     "titolo": "CTE - Condizioni tecnico economiche - DOLOMITI FISSO GAS 36 WEB",
+     "caratteri": 9224
+    },
+    {
+     "url": "https://www.dolomitienergia.it/assistenza/diritti-e-tutele-del-cliente/tutela-gas.html",
+     "nota": "non pdf o troppo grande"
+    },
+    {
+     "url": "https://www.dolomitienergia.it/dam/dolomiti-energia/rebranding/ce/2026-09/PG-DEN-04-A04-09%20Condizioni%20generali%20di%20fornitura%20GAS_R_.pdf.coredownload.pdf",
+     "nota": "non pdf o troppo grande"
+    },
+    {
+     "url": "https://www.dolomitienergia.it/content/dam/dolomiti-energia/documents/accessibilita/DE_Dichiarazione_accessibilita_2026.pdf",
+     "titolo": "Accessibilità",
+     "caratteri": 6389
+    }
+   ],
+   "esito": "nessuna",
+   "estratto": "oneredirecessoanticipatonessuno.operatorecommercialecodiceidentificativoonominativofirmaedatapag.5/5documentiallegatiall",
+   "estratti": [
+    "azienda Energia Gas Efficienza Internet Servizi Mobilità Azienda Assistenza Guide Area clienti Dolomiti Energia Offerte casa Gas Dolomiti Fisso Gas 36 Dolomiti Fisso Gas 36 Web Quando del mercato del gas non ci capisci un cavolo, scegli un’offerta a prezzo fisso per 3 anni. Attiva offerta Corrispettivo per il consumo gas fisso per 36 mesi dal momento dell&#39;attivazione dell&#39;offerta. Corrispettivo per il consumo gas 0,669 €/Smc Corrispettivo annuo 72 €/PDR/anno Offerta valida fino al 17 dicembre 2026 Codice Offerta: 000139GSFML01XXW79131WR000000000 Maggiori Informazioni Attiva l’offerta Calcola il preventivo Hai bisogno di aiuto? Ti richiamiamo noi Trustpilot Trustpilot DOLOMITI FISSO G",
+    "buto! Ci spiace che la risposta non sia stata utile Proveremo a migliorarla in futuro. Nel frattempo, scopri come puoi contattarci. Posso disdire quando voglio? Sì, una volta attivata la fornitura puoi sempre cambiare offerta o gestore senza nessuna penale. Hai trovato questa risposta utile? Si No Grazie per il tuo contributo! Ci spiace che la risposta non sia stata utile Proveremo a migliorarla in futuro. Nel frattempo, scopri come puoi contattarci. Attiva l&#39;offerta Siamo qui per te Se vuoi conoscere i dettagli di quest’offerta o hai bisogno di consigli, prendi un appuntamento telefonico o avvia la chat per parlare con noi. Prendi appuntamento Avvia la chat Trustpilot Trustpilot Dolomit",
+    "6 Venditore Dolomiti Energia Mercato SpA www.dolomitienergia.it Numero Telefonico: 800.030.030 Indirizzo di posta: via Fersina 23 – 38123 Trento (TN) Indirizzo di posta elettronica: clienti.casa@dolomitienergia.it | Pec: info.cert@dolomitienergia.it Durata del contratto Indeterminata Condizioni dell’offerta Offerta riservata a clienti clienti titolari di PDR uso domestico nuovi clienti di Dolomiti Energia che aderiscono via web. Offerta riservata a clienti finali domestici. Metodi e canali di pagamento Metodo di pagamento: SEPA Direct Debit (S.D.D.) Scadenza di pagamento: Le bollette potranno essere rateizzate nei casi e secondo le modalità previste nelle CCGE Frequenza di fatturazione Scade",
+    " un livello dei coefficienti P e C pari a P=0,03852 GJ/Smc e C=1 Per Informazioni sulla spesa personalizzata e su altre offerte disponibili nel mercato può consultare il Portale Offerte Luce e Gas www.ilportaleofferte.it CONDIZIONI ECONOMICHE Prezzo Prezzo Fisso per 36 mesi Corrispettivi definiti dal venditore* Corrispettivo annuo 72 € /anno Corrispettivo per il consumo 0,6690 €/Smc Altri Corrispettivi* I valori aggiornati della tariffa per l’uso di gas naturale e degli oneri generali di sistema si possono consultare al seguente indirizzo: https://www.arera.it/consumatori/valori-rete-oneri-domestici-gas Imposte Informazioni sulle aliquote delle imposte all’indirizzo https://www.dolomitienerg",
+    " PEC. Resta salvo che il cliente di grandi dimensioni sarà tenuto al pagamento dei volumi di gas naturale non acquistati relativi a 12 (dodici) mesi di fornitura in base alle previsioni di consumo dichiarate dal cliente riconoscendo al fornitore una penale come più sopra quantificata, fermo il diritto del fornitore di ottenere il risarcimento di ogni danno ulteriore. Onere di recesso anticipato Nessuno. OPERATORE COMMERCIALE Codice identificativo o nominativo Firma e data Pag. 5/5 DOCUMENTI ALLEGATI ALLA SCHEDA SINTETICA • Modulo per l’esercizio del ripensamento • Livelli di qualità commerciale • Ogni ulteriore documento o informazione obbligatori ai sensi della normativa vigente. Termine ac",
+    "ta: la proposta si considera decaduta se il venditore non invia l’accettazione della stessa entro 45 giorni solari dalla sottoscrizione da parte del cliente. Il cliente, prima di sottoscrivere la nuova offerta, è invitato a verificare la presenza di oneri di recesso anticipato dal contratto di fornitura attualmente in essere. SCHEDA SINTETICA OFFERTA A PREZZO FISSO PER LA FORNITURA DI GAS NATURALE | CLIENTI DOMESTICI Dolomiti Energia Mercato Spa, via Fersina 23 | 38123 Trento | Cod. Fisc., P.IVA e Reg. impr. 01812630224 www.dolomitienergia.it COD. 000139GSFML01XXW79131WR000000000 COD. 000139GSFML01XXW79131WR000000000 Pag. 1/2 Offerta per la fornitura di gas naturale sul mercato libero sottos"
+   ],
+   "errori": [],
+   "venditore": "DOLOMITI ENERGIA MERCATO S.P.A.",
+   "profili": [
+    "gas casa Lombardia"
+   ],
+   "spesaIndicativa": 1298
+  },
+  {
+   "codice": "019725GSFML01XXFIXGASNEW00000057",
+   "nome": "FIX GAS NEW",
+   "piva": "07542541219",
+   "url": "https://www.blugasepower.it",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "",
+   "estratti": [],
+   "errori": [],
+   "venditore": "Blu Gas Metano srl",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ],
+   "spesaIndicativa": 2920
+  }
+ ]
+}
