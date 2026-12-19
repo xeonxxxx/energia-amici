@@ -1,0 +1,907 @@
+{
+ "data": "20261219",
+ "generato": "2026-12-19T06:15:27.145Z",
+ "candidate": [
+  {
+   "codice": "000453ESFFL01XX52513SegnoxVXLSEV",
+   "nome": "Segno-V-Luce Fix CipCip",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "020151ESFFL03XX0000EXDOMXFIXX36M",
+   "nome": "Luce 36 mesi FIX CASA",
+   "venditore": "ETRURIALUCEGAS SPA",
+   "piva": "01772620496",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "000753ESFML12XXP0114PB4053261215",
+   "nome": "ALL DAY WEB LUCE",
+   "venditore": "SINERGAS S.P.A. ",
+   "piva": "01877220366",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000362ESFML01XXZL16Z0D240000A000",
+   "nome": "E.ON LuceClick Per 24",
+   "venditore": "E.ON Energia S.p.A.",
+   "piva": "03429130234",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000390ESFML01XXES015841010000000",
+   "nome": "Next Energy Ventiquattro - Luce",
+   "venditore": "Sorgenia S.p.A.",
+   "piva": "12874490159",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000453ESFML01XX52496SegnoXVXLSEV",
+   "nome": "Segno-V-Luce Fix",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL60XXLFIXA24VBAS161226",
+   "nome": "Fixa 24 Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFFL60XXLFIXA24VFIB161226",
+   "nome": "Fixa 24 Fibra Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFML60XXLFIXA24VFIB161226",
+   "nome": "Fixa 24 Fibra Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFML60XXLFIXA24VBAS161226",
+   "nome": "Fixa 24 Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NC0000",
+   "nome": "PUN CONSUMER 6",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NCGREE",
+   "nome": "PUN CONSUMER 6 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NC0000",
+   "nome": "PUN CONSUMER 8",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NCGREE",
+   "nome": "PUN CONSUMER 8 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE103X10122603GNFL",
+   "nome": "FACILE FIX LUCE 24",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE110X10122603GNWC",
+   "nome": "WEB CASA FIX 24 LUCE",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CECITFA2701DPO",
+   "nome": "CASA P.O. LUCE FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "000208ESFML20XX000IEDOIUFL261221",
+   "nome": "IREN PREZZO FISSO ULTRA LUCE",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "027909ESFML01XXfriendlyErFix1226",
+   "nome": "EnergyFriendly Fix",
+   "venditore": "Energygas Italia S.r.l.",
+   "piva": "02412510972",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "000362ESFML01XXZL16Z0DCB0000A000",
+   "nome": "E.ON Luce Premia",
+   "venditore": "E.ON Energia S.p.A.",
+   "piva": "03429130234",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "001715ESVFL01XXLUCECASAWEBVARIAB",
+   "nome": "LUCE CASA WEB VARIABILE",
+   "venditore": "LUPATOTINA GAS E LUCE SRL",
+   "piva": "03272140231",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "017247ESVFL09XX00000KINETICA0726",
+   "nome": "KINETICA",
+   "venditore": "POLISENERGIA S.R.L.",
+   "piva": "05050950657",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "026846ESFML46XX373FIXWEBLEGEOL24",
+   "nome": "FixWeb LEGGERA LUCE 24 Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000362ESFML01XXL616Z0D000000A000",
+   "nome": "E.ON LuceClickVerde",
+   "venditore": "E.ON Energia S.p.A.",
+   "piva": "03429130234",
+   "profili": [
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CEBITFA2701DPO",
+   "nome": "IMPRESA P.O. LUCE FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "036917ESFFL01XXSGLFIXAUEE122624M",
+   "nome": "SGL ALTRI USI FIX EE_12.2026 24m - 5000kWh",
+   "venditore": "Gazel srl",
+   "piva": "12496540019",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "036917ESFFL01XXGAZFIXAUEE122624M",
+   "nome": "GAZEL ALTRI USI FIX EE_12.2026 24m - 5000kWh",
+   "venditore": "Gazel srl",
+   "piva": "12496540019",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "001227ESFML07XX00000002026T66013",
+   "nome": "Energia Sicura 36(MAS) trioraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "027909ESFML01XXfriendlyEbFix1226",
+   "nome": "EnergyFriendly Altri Usi Fix",
+   "venditore": "Energygas Italia S.r.l.",
+   "piva": "02412510972",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "001227ESFML07XX00000002026T66014",
+   "nome": "Energia Sicura 36(MAS) monoraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "022119ESFML01XXFXALTRIUSI175SWIN",
+   "nome": "FXALTRIUSI175SWIN",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "000606ESFFL01XXEFIX24LUCEI002611",
+   "nome": "FIX24 LUCE IMPRESA",
+   "venditore": "ASM ENERGIA S.p.A.",
+   "piva": "01985180189",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CEBITFA2701DGT",
+   "nome": "IMPRESA WEB LUCE FISSA",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "021889ESFML14XXYYYFIXOVBUSF02026",
+   "nome": "FIX OV Business",
+   "venditore": "OV GROUP ENERGY SPA",
+   "piva": "12952081003",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFT16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFS16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA E MOBILE",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "020151ESVFL08XX000EXBUSXPUNXCONF",
+   "nome": "Luce Reti Imprese",
+   "venditore": "ETRURIALUCEGAS SPA",
+   "piva": "01772620496",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "042641ESVOL05XXAU000009ANE202610",
+   "nome": "ABY NETWORK ENERGIA 202610",
+   "venditore": "ABY POWER SRL",
+   "piva": "01482080452",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "002521ESFFL05XX00BTA4BTA500EUPAU",
+   "nome": "Supersicura_+_EE_AU_Multioraria",
+   "venditore": "ENEGAN SOCIETA' PER AZIONI",
+   "piva": "06017420487",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN12MB00000000",
+   "nome": "DELTA BUSINESS BASIC Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN08MBGREEN000",
+   "nome": "DELTA BUSINESS TOP GREEN Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "000453GSFML01XX52552SegnoxVXGSEV",
+   "nome": "Segno-V-Gas Fix CipCip",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CECITFA2701DPO",
+   "nome": "CASA P.O. GAS FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026846GSFML46XX373FIXWEBLEGGOL24",
+   "nome": "FixWeb LEGGERA GAS 24 Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000390GSFML01XXGS015816010000000",
+   "nome": "Next Energy Ventiquattro - Gas",
+   "venditore": "Sorgenia S.p.A.",
+   "piva": "12874490159",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "025434GSFML01XXGX003688010001226",
+   "nome": "NOVANOW WEB - GAS FLAT",
+   "venditore": "NOVA AEG S.P.A.",
+   "piva": "02616630022",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000453GSFML01XX52553SegnoXVXGSEV",
+   "nome": "Segno-V-Gas Fix",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000208GSFML39XX000IGDOIULF261221",
+   "nome": "IREN PREZZO FISSO ULTRA GAS",
+   "venditore": "Iren Mercato S.p.A.",
+   "piva": "01178580997",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000453GSFML01XX52690CHIARISSITEC",
+   "nome": "CHIARISSIMA FIX PERTE",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "007970GSVML01XX00000000GASDECAV2",
+   "nome": "DECA",
+   "venditore": "ERRECI s.r.l.",
+   "piva": "02989180126",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026846GSVML46XX373FLEXIWEBGASXOL",
+   "nome": "FlexiWeb ZERO GAS Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000652GSVML43XXOVVCALDOGMO041226",
+   "nome": "vivicaldo",
+   "venditore": "VIVIGAS SPA",
+   "piva": "13149000153",
+   "profili": [
+    "gas casa Lombardia"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CECITFA2612DPO",
+   "nome": "CASA P.O. GAS FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "001714GSVML20XXVECH0002000000000",
+   "nome": "Energia VedoChiaro",
+   "venditore": "ENGIE Italia spa",
+   "piva": "06289781004",
+   "profili": [
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000453GSFML01XX52560CHIARISSISEV",
+   "nome": "CHIARISSIMA FIX",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "029456GSFML01XX52152CASAXSICUEPN",
+   "nome": "CASA SICURA",
+   "venditore": "Energia Pulita S.r.l.",
+   "piva": "10802400969",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000742GSVML01XXECOXTE20261231D01",
+   "nome": "Per Te Gas",
+   "venditore": "Energia Corrente S.r.l. Unipersonale",
+   "piva": "03672520404",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXE3GB2612XXXXXXXXX",
+   "nome": "FIX GAS BUSINESS 36",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "001231GSFML01XXF79XX17122603GNFX",
+   "nome": "IMPRESA GAS FIX PREMIUM",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "gas azienda"
+   ]
+  },
+  {
+   "codice": "001231GSFML01XXF78XX17122603GNFX",
+   "nome": "IMPRESA GAS FIX STANDARD",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "gas azienda"
+   ]
+  },
+  {
+   "codice": "000606GSFML01XXGFIX24GASI0002612",
+   "nome": "FIX24 GAS IMPRESA",
+   "venditore": "ASM ENERGIA S.p.A.",
+   "piva": "01985180189",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXE2GB2612XXXXXXXXX",
+   "nome": "FIX GAS BUSINESS 24",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CEBITFA2701DGT",
+   "nome": "IMPRESA WEB GAS FISSA",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXGASFIXALUSI074WEB",
+   "nome": "GASFIXALUSI074WEB",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXPFIXGASVDOM074WEB",
+   "nome": "PFIXGASVDOM074WEB",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML03XXDOMBARTBUSIN00001",
+   "nome": "GAS BUSINESS ZERO 0 - 800 Smc/ANNO",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML03XXDOMBLBROKBUS00001",
+   "nome": "GAS BUSINESS ZERO 0 - 800 Smc/ANNO",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML05XXDOMGIULDOMINO0009",
+   "nome": "GAS IMPRESA MIA - ZERO (0 - 800 Smc/ANNO)",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXGASFIXALTRIUSI074",
+   "nome": "GASFIXALTRIUSI074",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "000155GSFML09XXZZZZ05084Z261212G",
+   "nome": "Over Blindato Gas 36",
+   "venditore": "Illumia s.p.a.",
+   "piva": "02356770988",
+   "profili": [
+    "gas azienda grande"
+   ]
+  }
+ ],
+ "venditori": [
+  "01884540467",
+  "01772620496",
+  "01877220366",
+  "03429130234",
+  "12874490159",
+  "12300020158",
+  "10988541008",
+  "01219980529",
+  "07824790963",
+  "01178580997",
+  "02412510972",
+  "03272140231",
+  "05050950657",
+  "09985750968",
+  "12496540019",
+  "02125710208",
+  "07610960721",
+  "01985180189",
+  "12952081003",
+  "00821860947",
+  "01482080452",
+  "06017420487",
+  "02616630022",
+  "02989180126",
+  "13149000153",
+  "06289781004",
+  "10802400969",
+  "03672520404",
+  "01262680190",
+  "17046371005",
+  "02356770988"
+ ],
+ "risultati": [
+  {
+   "codice": "000390ESFML01XXES015841010000000",
+   "nome": "Next Energy Ventiquattro - Luce",
+   "piva": "12874490159",
+   "url": "https://www.sorgenia.it/offerte-luce-e-gas-casa",
+   "pdf": [
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11245.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 204542
+    },
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11247.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 194436
+    },
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11251.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 194657
+    },
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11254.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 194705
+    },
+    {
+     "url": "https://casa.sorgenia.it/content/dam/Casa/regolamento-codici-sconto/regolamento_sconto_res.pdf?cache=false",
+     "titolo": "leggi regolamento",
+     "caratteri": 5029
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    ". LEGGI DI PIÙ &nbsp; Sorgenia per te Guida e FAQ APP MySorgenia Documenti utili SCOPRI SORGENIA Magazine Chiamaci gratis al 800 979 800 × Home Offerte luce e gas per la casa Offerte luce e gas per la casa Perché scegliere Sorgenia? &nbsp; Offerte a prezzo fisso e a prezzo indicizzato in base alle tue esigenze Risparmio in bolletta con sconto di benvenuto e sconto fedeltà crescente&nbsp; Attivazione semplice e in pochi click&nbsp; SCOPRI LE NOSTRE OFFERTE CALCOLA PREVENTIVO Con le offerte Next Energy Luce e Gas hai energia elettrica da fonti rinnovabili e fino a 60€** di sconto STAI CERCANDO UN’OFFERTA LUCE E GAS?&nbsp; CONFRONTA LE NOSTRE OFFERTE CHIARE E CONVENIENTI. Per quale fornitura vu",
+    "I CERCANDO UN’OFFERTA LUCE E GAS?&nbsp; CONFRONTA LE NOSTRE OFFERTE CHIARE E CONVENIENTI. Per quale fornitura vuoi trovare l’offerta perfetta per te? --> Luce e gas Luce Gas Qual è il tuo consumo di energia? Medio-basso Medio-alto CALCOLA PREVENTIVO Prezzo fisso per 24 mesi NEXT ENERGY 24 Energia a prezzo bloccato per 24 mesi Nessun costo in caso di recesso LUCE Prezzo componente energia 0.159 &euro;/kWh per i primi 24 mesi . Dal 25&deg; mese PUN Index GME+0.030 &euro;/kWh. Altri costi indipendenti da Sorgenia Servizio commerciale 120,00€/POD/anno &nbsp; GAS Prezzo componente gas 0.640 &euro;/Smc per i primi 24 mesi . Dal 25&deg; mese PSV DayAhead+0.150 &euro;/Smc. Altri costi indipendenti d",
+    "d acquista in autonomia l’impianto più adatto a te.&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SCOPRI DI PIÙ &nbsp; Tutte le risposte sulle nostre offerte Qual è la differenza tra offerta a prezzo fisso e a prezzo indicizzato? Con il prezzo fisso blocchi il costo dell'energia per 24 mesi, proteggendoti da eventuali rialzi. Con il prezzo indicizzato, invece, il costo segue l'andamento dei mercati energetici (PUN per la luce e PSV per il gas), dandoti la possibilità di risparmiare quando i prezzi scendono. Ci sono costi nascosti o vincoli di attivazione? No. Attivare un’offerta Sorgenia è semplice e senza spese aggiuntive: non ci sono",
+    "emplice e senza spese aggiuntive: non ci sono costi di attivazione, né cauzioni. In bolletta troverai solo i costi di fornitura previsti, insieme ai normali oneri di sistema, trasporto e imposte stabiliti da ARERA. Con Sorgenia sono previsti costi o penali in caso di recesso? No. Con Sorgenia non sono previsti oneri di recesso né penali in caso di cambio fornitore. Puoi quindi scegliere di passare a un altro fornitore senza sostenere costi legati alla chiusura del contratto. Quanto tempo ci vuole per attivare il cambio fornitore? I tempi per il cambio fornitore sono fissati da ARERA, non dal fornitore: l'attivazione avviene entro due mesi dalla sottoscrizione del contratto, a partire dal pri",
+    "rnitore sono fissati da ARERA, non dal fornitore: l'attivazione avviene entro due mesi dalla sottoscrizione del contratto, a partire dal primo giorno del secondo mese successivo. Se i tempi non vengono rispettati, il fornitore deve corrispondere una penale al cliente. Quali documenti servono per attivare un&#039;offerta luce e gas Sorgenia? Per attivare sono sufficienti: una copia della bolletta luce e gas attuale, un documento d'identità in corso di validità, il codice IBAN (o in alternativa una carta di credito) e un indirizzo email valido per la fatturazione. Quali sono i vantaggi di scegliere Sorgenia come fornitore? Con Sorgenia hai energia elettrica 100% green certificata con Garanzia ",
+    "ioni su come benefciare del bonus sociale elettrico/gas nella pagina dedicata all’interno delle condizioni di contratto. CONDIZIONI ECONOMICHEMERCATO LIBEROCLIENTI DOMESTICINEXT ENERGY VENTIQUATTROLUCE www.sorgenia.it SCHEDA SINTETICA DOMESTICO LUCE PREZZO FISSO NEXT ENERGY VENTIQUATTRO LUCE | CODICE OFFERTAOFFERTA ENERGIA ELETTRICA VALIDA DAL ALVenditoreDurata del contratto IndeterminataCondizioni dellofferta NessunaMetodi e canali di pagamento SDD/Carta di creditoFrequenza di fatturazione MensileGaranzie richieste al cliente NessunaSorgenia Spa, www.sorgenia.itNumero telefonico: 800.294.333Indirizzo di posta: via Alessandro Algardi, 4, MilanoIndirizzo di posta elettronica: customercare@so",
+    "NATA 6 KW \u001f CONTRATTO PER ABITAZIONE DI RESIDENZA6.000 €/annoPer informazioni sulla spesa personalizzata e su altre offerte disponibili nel mercato può consultare il Portale Offerte Luce e Gas www.ilportaleofferte.it. SCHEDA SINTETICA DOMESTICO LUCE PREZZO FISSO CONDIZIONI ECONOMICHEPrezzo materia prima energia Prezzo \u001fsso 24 mesiCORRISPETTIVI DEFINITI DAL VENDITORE PRIMI 24 MESI DI FORNITURA Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: /POD/anno Corrispettivo dipendente dal consumo Prezzo \u001fsso 24 mesi: /kWh A PARTIRE DAL 25° MESE Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: /POD/anno Corrispettivo dipendente dal consumo PUN Index GME",
+    " in funzione delle variazioni del parametro PUN Index GME e del parametro Indice GO, in applicazione della seguente formula:Prezzo Indicizzato Luce = (Prezzo PUN Index GME + Fee) + Perdite di rete + Indice GONessuna SCHEDA SINTETICA DOMESTICO LUCE PREZZO FISSO ALTRE INFORMAZIONIReclami, risoluzione delle controversie e diritti del consumatoreDiritto di ripensamentoAttivazione della fornituraDati di letturaRitardo nei pagamenti Eventuali reclami e richieste di informazione possono essere inoltrate a Sorgenia S.p.A., Casella Postale 14287, 20152 Milano, tramite la pagina https://www.sorgenia.it/pagina-reclami o inviando un fax al numero 02.45.88.23.22 eventualmente utilizzando lapposito mod"
+   ],
+   "errori": [],
+   "venditore": "Sorgenia S.p.A.",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2169
+  },
+  {
+   "codice": "014850ESFML01XX000CECITFA2701DPO",
+   "nome": "CASA P.O. LUCE FISSO",
+   "piva": "07824790963",
+   "url": "https://compagnia-energetica.it/pagina-offerta/?Offerta=014850ESFML01XX000CECITFA2701DPO",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "",
+   "estratti": [
+    "icoli e Guide Glossario Documenti e Moduli Supporto e contatti Assistenza clienti Contatti FAQ Login Clienti 🔍 Chiudi ✕ CASA P.O. LUCE FISSO Scrivici su Whatsapp ATTIVA ORA ONLINE CASA P.O. LUCE FISSO Offerta di energia elettrica per uso domestico. Prezzo fisso per 24 mesi. L’offerta luce pensata con prezzi chiari, condizioni trasparenti e la libertà di attivare tutto online in pochi minuti. L’offerta gas pensata con prezzi chiari, condizioni trasparenti e la libertà di attivare tutto online in pochi minuti. PREZZO Prezzo all’ingrosso PUN con contributo al consumo. Prezzo all’ingrosso PSV con contributo al consumo. INDICIZZAZIONE Indicizzazione mensile basata sui valori ufficiali. COMMERCIA",
+    "E Commercializzazione fissa per tutta la durata dell’offerta. TRASPARENZA Nessun costo nascosto, nessuna interruzione della fornitura in caso di cambio operatore. LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA P.O. LUCE FISSO Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Commercializzazione -1056 €/anno Pari a -88 €/mese € di sconto Sconto al 12° mese Prezzo 0,1793 €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che sono applicate come defin",
+    "sa in rete da impianti alimentati da fonti rinnovabili, attraverso l&#8217;annullamento dei titoli Garanzia d&#8217;Origine (GO) gestiti dal GSE. Energia elettrica da fonti rinnovabili Impatto ambientale ridotto Certificazione GO Condizioni tecniche Durata del contratto Il contratto ha durata indeterminata, salvo diverse specifiche dell’offerta. Recesso Puoi recedere in qualsiasi momento, senza costi, nel rispetto dei tempi e delle modalità previste dalla normativa vigente. Fatturazione La bolletta viene emessa con la frequenza indicata nell&#8217;offerta (mensile o bimestrale) e inviata in formato elettronico. Penali Non sono previste penali in caso di recesso esercitato nei tempi stabiliti",
+    " in qualsiasi momento, senza costi, nel rispetto dei tempi e delle modalità previste dalla normativa vigente. Fatturazione La bolletta viene emessa con la frequenza indicata nell&#8217;offerta (mensile o bimestrale) e inviata in formato elettronico. Penali Non sono previste penali in caso di recesso esercitato nei tempi stabiliti dalla normativa. Documenti dell’offerta Condizioni Generali di Contratto PDF Condizioni Tecnico-Economiche PDF Scheda Sintetica PDF Visita la sezione Documenti e Moduli Prezzo Unico Nazionale Punto di Scambio Virtuale L’andamento del PUN spiegato in modo semplice L’andamento del PSV spiegato in modo semplice L&#8217;andamento del Prezzo Unico Nazionale (PUN) varia d",
+    "bsp;&nbsp; Prezzo medio dell’indice PSV negli ultimi 12 mesi NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA WEB GAS FISSA Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh 0,75 €/Smc Il prezzo è comprensivo delle perdite di rete che sono applicate",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB GAS VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,12 €/Smc F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 156 €/anno Pari a 13 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che s",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA WEB LUCE VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,0132 €/kWh F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che s",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB LUCE VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,0176 €/kWh F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 156 €/anno Pari a 13 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete ch"
+   ],
+   "errori": [],
+   "venditore": "compagnia energetica italiana spa",
+   "profili": [
+    "casa tipo"
+   ],
+   "spesaIndicativa": 948
+  },
+  {
+   "codice": "014850ESFML01XX000CEBITFA2701DPO",
+   "nome": "IMPRESA P.O. LUCE FISSO",
+   "piva": "07824790963",
+   "url": "https://compagnia-energetica.it/pagina-offerta/?Offerta=014850ESFML01XX000CEBITFA2701DPO",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "",
+   "estratti": [
+    "oli e Guide Glossario Documenti e Moduli Supporto e contatti Assistenza clienti Contatti FAQ Login Clienti 🔍 Chiudi ✕ IMPRESA P.O. LUCE FISSO Scrivici su Whatsapp ATTIVA ORA ONLINE IMPRESA P.O. LUCE FISSO Offerta di energia elettrica per altri usi. Prezzo fisso per 24 mesi. L’offerta luce pensata con prezzi chiari, condizioni trasparenti e la libertà di attivare tutto online in pochi minuti. L’offerta gas pensata con prezzi chiari, condizioni trasparenti e la libertà di attivare tutto online in pochi minuti. PREZZO Prezzo all’ingrosso PUN con contributo al consumo. Prezzo all’ingrosso PSV con contributo al consumo. INDICIZZAZIONE Indicizzazione mensile basata sui valori ufficiali. COMMERCIA",
+    "E Commercializzazione fissa per tutta la durata dell’offerta. TRASPARENZA Nessun costo nascosto, nessuna interruzione della fornitura in caso di cambio operatore. LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA P.O. LUCE FISSO Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Commercializzazione -1980 €/anno Pari a -165 €/mese € di sconto Sconto al 12° mese Prezzo 0,1661 €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che sono applicate come d",
+    "sa in rete da impianti alimentati da fonti rinnovabili, attraverso l&#8217;annullamento dei titoli Garanzia d&#8217;Origine (GO) gestiti dal GSE. Energia elettrica da fonti rinnovabili Impatto ambientale ridotto Certificazione GO Condizioni tecniche Durata del contratto Il contratto ha durata indeterminata, salvo diverse specifiche dell’offerta. Recesso Puoi recedere in qualsiasi momento, senza costi, nel rispetto dei tempi e delle modalità previste dalla normativa vigente. Fatturazione La bolletta viene emessa con la frequenza indicata nell&#8217;offerta (mensile o bimestrale) e inviata in formato elettronico. Penali Non sono previste penali in caso di recesso esercitato nei tempi stabiliti",
+    " in qualsiasi momento, senza costi, nel rispetto dei tempi e delle modalità previste dalla normativa vigente. Fatturazione La bolletta viene emessa con la frequenza indicata nell&#8217;offerta (mensile o bimestrale) e inviata in formato elettronico. Penali Non sono previste penali in caso di recesso esercitato nei tempi stabiliti dalla normativa. Documenti dell’offerta Condizioni Generali di Contratto PDF Condizioni Tecnico-Economiche PDF Scheda Sintetica PDF Visita la sezione Documenti e Moduli Prezzo Unico Nazionale Punto di Scambio Virtuale L’andamento del PUN spiegato in modo semplice L’andamento del PSV spiegato in modo semplice L&#8217;andamento del Prezzo Unico Nazionale (PUN) varia d",
+    "bsp;&nbsp; Prezzo medio dell’indice PSV negli ultimi 12 mesi NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA WEB GAS FISSA Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh 0,75 €/Smc Il prezzo è comprensivo delle perdite di rete che sono applicate",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB GAS VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,12 €/Smc F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 156 €/anno Pari a 13 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che s",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA WEB LUCE VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,0132 €/kWh F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che s",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB LUCE VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,0176 €/kWh F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 156 €/anno Pari a 13 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete ch"
+   ],
+   "errori": [],
+   "venditore": "compagnia energetica italiana spa",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 33739
+  },
+  {
+   "codice": "014850ESFML01XX000CEBITFA2701DGT",
+   "nome": "IMPRESA WEB LUCE FISSA",
+   "piva": "07824790963",
+   "url": "https://compagnia-energetica.it/pagina-offerta/?Offerta=014850ESFML01XX000CEBITFA2701DGT",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "",
+   "estratti": [
+    "E Commercializzazione fissa per tutta la durata dell’offerta. TRASPARENZA Nessun costo nascosto, nessuna interruzione della fornitura in caso di cambio operatore. LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB LUCE FISSA Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Commercializzazione 180 €/anno Pari a 15 €/mese € di sconto Sconto al 12° mese Prezzo 0,187 €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che sono applicate come definit",
+    "sa in rete da impianti alimentati da fonti rinnovabili, attraverso l&#8217;annullamento dei titoli Garanzia d&#8217;Origine (GO) gestiti dal GSE. Energia elettrica da fonti rinnovabili Impatto ambientale ridotto Certificazione GO Condizioni tecniche Durata del contratto Il contratto ha durata indeterminata, salvo diverse specifiche dell’offerta. Recesso Puoi recedere in qualsiasi momento, senza costi, nel rispetto dei tempi e delle modalità previste dalla normativa vigente. Fatturazione La bolletta viene emessa con la frequenza indicata nell&#8217;offerta (mensile o bimestrale) e inviata in formato elettronico. Penali Non sono previste penali in caso di recesso esercitato nei tempi stabiliti",
+    " in qualsiasi momento, senza costi, nel rispetto dei tempi e delle modalità previste dalla normativa vigente. Fatturazione La bolletta viene emessa con la frequenza indicata nell&#8217;offerta (mensile o bimestrale) e inviata in formato elettronico. Penali Non sono previste penali in caso di recesso esercitato nei tempi stabiliti dalla normativa. Documenti dell’offerta Condizioni Generali di Contratto PDF Condizioni Tecnico-Economiche PDF Scheda Sintetica PDF Visita la sezione Documenti e Moduli Prezzo Unico Nazionale Punto di Scambio Virtuale L’andamento del PUN spiegato in modo semplice L’andamento del PSV spiegato in modo semplice L&#8217;andamento del Prezzo Unico Nazionale (PUN) varia d",
+    "bsp;&nbsp; Prezzo medio dell’indice PSV negli ultimi 12 mesi NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA WEB GAS FISSA Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh 0,75 €/Smc Il prezzo è comprensivo delle perdite di rete che sono applicate",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB GAS VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,12 €/Smc F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 156 €/anno Pari a 13 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che s",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA WEB LUCE VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,0132 €/kWh F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che s",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB LUCE VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,0176 €/kWh F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 156 €/anno Pari a 13 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete ch"
+   ],
+   "errori": [],
+   "venditore": "compagnia energetica italiana spa",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ],
+   "spesaIndicativa": 37675
+  },
+  {
+   "codice": "014850GSFML01XX000CECITFA2701DPO",
+   "nome": "CASA P.O. GAS FISSO",
+   "piva": "07824790963",
+   "url": "https://compagnia-energetica.it/pagina-offerta/?Offerta=014850GSFML01XX000CECITFA2701DPO",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "",
+   "estratti": [
+    "ticoli e Guide Glossario Documenti e Moduli Supporto e contatti Assistenza clienti Contatti FAQ Login Clienti 🔍 Chiudi ✕ CASA P.O. GAS FISSO Scrivici su Whatsapp ATTIVA ORA ONLINE CASA P.O. GAS FISSO Offerta di gas naturale per i Clienti Domestici. Prezzo fisso per 24 mesi. L’offerta luce pensata con prezzi chiari, condizioni trasparenti e la libertà di attivare tutto online in pochi minuti. L’offerta gas pensata con prezzi chiari, condizioni trasparenti e la libertà di attivare tutto online in pochi minuti. PREZZO Prezzo all’ingrosso PUN con contributo al consumo. Prezzo all’ingrosso PSV con contributo al consumo. INDICIZZAZIONE Indicizzazione mensile basata sui valori ufficiali. COMMERCIA",
+    "E Commercializzazione fissa per tutta la durata dell’offerta. TRASPARENZA Nessun costo nascosto, nessuna interruzione della fornitura in caso di cambio operatore. LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA P.O. GAS FISSO Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Commercializzazione -1320 €/anno Pari a -110 €/mese € di sconto Sconto al 12° mese Prezzo €/kWh 0,629 €/Smc Il prezzo è comprensivo delle perdite di rete che sono applicate come defini",
+    "sa in rete da impianti alimentati da fonti rinnovabili, attraverso l&#8217;annullamento dei titoli Garanzia d&#8217;Origine (GO) gestiti dal GSE. Energia elettrica da fonti rinnovabili Impatto ambientale ridotto Certificazione GO Condizioni tecniche Durata del contratto Il contratto ha durata indeterminata, salvo diverse specifiche dell’offerta. Recesso Puoi recedere in qualsiasi momento, senza costi, nel rispetto dei tempi e delle modalità previste dalla normativa vigente. Fatturazione La bolletta viene emessa con la frequenza indicata nell&#8217;offerta (mensile o bimestrale) e inviata in formato elettronico. Penali Non sono previste penali in caso di recesso esercitato nei tempi stabiliti",
+    " in qualsiasi momento, senza costi, nel rispetto dei tempi e delle modalità previste dalla normativa vigente. Fatturazione La bolletta viene emessa con la frequenza indicata nell&#8217;offerta (mensile o bimestrale) e inviata in formato elettronico. Penali Non sono previste penali in caso di recesso esercitato nei tempi stabiliti dalla normativa. Documenti dell’offerta Condizioni Generali di Contratto PDF Condizioni Tecnico-Economiche PDF Scheda Sintetica PDF Visita la sezione Documenti e Moduli Prezzo Unico Nazionale Punto di Scambio Virtuale L’andamento del PUN spiegato in modo semplice L’andamento del PSV spiegato in modo semplice L&#8217;andamento del Prezzo Unico Nazionale (PUN) varia d",
+    "bsp;&nbsp; Prezzo medio dell’indice PSV negli ultimi 12 mesi NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA WEB GAS FISSA Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh 0,75 €/Smc Il prezzo è comprensivo delle perdite di rete che sono applicate",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB GAS VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,12 €/Smc F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 156 €/anno Pari a 13 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che s",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA WEB LUCE VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,0132 €/kWh F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che s",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB LUCE VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,0176 €/kWh F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 156 €/anno Pari a 13 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete ch"
+   ],
+   "errori": [],
+   "venditore": "compagnia energetica italiana spa",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ],
+   "spesaIndicativa": 1234
+  },
+  {
+   "codice": "014850GSFML01XX000CEBITFA2701DGT",
+   "nome": "IMPRESA WEB GAS FISSA",
+   "piva": "07824790963",
+   "url": "https://compagnia-energetica.it/pagina-offerta/?Offerta=014850GSFML01XX000CEBITFA2701DGT",
+   "pdf": [],
+   "esito": "nessun_pdf",
+   "estratto": "",
+   "estratti": [
+    "E Commercializzazione fissa per tutta la durata dell’offerta. TRASPARENZA Nessun costo nascosto, nessuna interruzione della fornitura in caso di cambio operatore. LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB GAS FISSA Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Commercializzazione 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Prezzo €/kWh 0,7 €/Smc Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, ",
+    "sa in rete da impianti alimentati da fonti rinnovabili, attraverso l&#8217;annullamento dei titoli Garanzia d&#8217;Origine (GO) gestiti dal GSE. Energia elettrica da fonti rinnovabili Impatto ambientale ridotto Certificazione GO Condizioni tecniche Durata del contratto Il contratto ha durata indeterminata, salvo diverse specifiche dell’offerta. Recesso Puoi recedere in qualsiasi momento, senza costi, nel rispetto dei tempi e delle modalità previste dalla normativa vigente. Fatturazione La bolletta viene emessa con la frequenza indicata nell&#8217;offerta (mensile o bimestrale) e inviata in formato elettronico. Penali Non sono previste penali in caso di recesso esercitato nei tempi stabiliti",
+    " in qualsiasi momento, senza costi, nel rispetto dei tempi e delle modalità previste dalla normativa vigente. Fatturazione La bolletta viene emessa con la frequenza indicata nell&#8217;offerta (mensile o bimestrale) e inviata in formato elettronico. Penali Non sono previste penali in caso di recesso esercitato nei tempi stabiliti dalla normativa. Documenti dell’offerta Condizioni Generali di Contratto PDF Condizioni Tecnico-Economiche PDF Scheda Sintetica PDF Visita la sezione Documenti e Moduli Prezzo Unico Nazionale Punto di Scambio Virtuale L’andamento del PUN spiegato in modo semplice L’andamento del PSV spiegato in modo semplice L&#8217;andamento del Prezzo Unico Nazionale (PUN) varia d",
+    "bsp;&nbsp; Prezzo medio dell’indice PSV negli ultimi 12 mesi NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA WEB GAS FISSA Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh 0,75 €/Smc Il prezzo è comprensivo delle perdite di rete che sono applicate",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB GAS VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,12 €/Smc F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 156 €/anno Pari a 13 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che s",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO CASA WEB LUCE VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,0132 €/kWh F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 120 €/anno Pari a 10 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete che s",
+    "ti da Compagnia Energetica Italiana VEDI DETTAGLI ATTIVA ORA NOVITÀ! La nostra migliore offerta per la casa NOVITÀ! La nostra migliore offerta per il tuo business LUCE GAS MULTIORARIA MULTIORARIA MONORARIA MONORARIA PREZZO VARIABILE PREZZO VARIABILE PREZZO FISSO PREZZO FISSO IMPRESA WEB LUCE VARIABILE Energia Verde 100% Inclusa Prezzo all&#8217;ingrosso PUN PSV Contributo al consumo 0,0176 €/kWh F1 €/kWh F2 e F3 €/kWh Il prezzo è comprensivo delle perdite di rete che sono applicate come definite, pubblicate e aggiornate da ARERA. Corrispettivo annuo 156 €/anno Pari a 13 €/mese € di sconto Sconto al 12° mese Corrispettivo al consumo €/kWh €/Smc Il prezzo è comprensivo delle perdite di rete ch"
+   ],
+   "errori": [],
+   "venditore": "compagnia energetica italiana spa",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ],
+   "spesaIndicativa": 3620
+  }
+ ]
+}
