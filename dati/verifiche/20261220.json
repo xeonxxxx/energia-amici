@@ -1,6 +1,6 @@
 {
  "data": "20261220",
- "generato": "2026-12-20T06:15:30.730Z",
+ "generato": "2026-12-20T12:15:33.610Z",
  "candidate": [
   {
    "codice": "000453ESFFL01XX52513SegnoxVXLSEV",
@@ -720,44 +720,5 @@
   "01262680190",
   "17046371005"
  ],
- "risultati": [
-  {
-   "codice": "026691ESFFL02XXGRE169Q10S12XBU2Y",
-   "nome": "EF169.0_10.0_0122_2Y",
-   "piva": "09892970964",
-   "url": "https://www.egreenitalia.it/mercato-libero-test/business-tramite-agenzia/",
-   "pdf": [],
-   "esito": "nessun_pdf",
-   "estratto": "",
-   "estratti": [
-    "CITÀ E SICUREZZA EMERGENZA GAS EMERGENZA ELETTRICITÀ ASSICURAZIONE PERICOLO TRUFFE CONTATTI COOKIE POLICY Mostra/Nascondi menu Ricerca per: Le nostre offerte tramite Agenzia per utenze Business Scopri le offerte Luce e Gas e confronta le soluzioni a prezzo fisso e variabile. Offerte Luce Offerte Gas Zero nostalgia, 100% serenità! CONTATTACI ègreen Srl a Socio Unico Sede Legale e Operativa: Via G. Zuretti, 34 20125 Milano (MI) Servizio Clienti : Tel: +39 02.09957473 +39 351.7180464 Sede locale di Ragusa: Via Napoleone Colajanni&nbsp; 73 - 97100 Ragusa (RG) Tel:&nbsp; 0932 1838960 Punto Informativo Ragusa: Corso Vittorio Veneto 125 97100 , Ragusa (RG) Tel:&nbsp; +39 0932.518848 Le nostre Offer"
-   ],
-   "errori": [],
-   "venditore": "ègreen società a responsabilità limitata",
-   "profili": [
-    "azienda Chiarenza",
-    "piccola attività"
-   ],
-   "spesaIndicativa": 37412
-  },
-  {
-   "codice": "026691GSFML02XXGREX69Q10C09XBU2Y",
-   "nome": "GF69.00_10.0_0092_2Y",
-   "piva": "09892970964",
-   "url": "https://www.egreenitalia.it/mercato-libero-test/business-tramite-agenzia/",
-   "pdf": [],
-   "esito": "nessun_pdf",
-   "estratto": "",
-   "estratti": [
-    "CITÀ E SICUREZZA EMERGENZA GAS EMERGENZA ELETTRICITÀ ASSICURAZIONE PERICOLO TRUFFE CONTATTI COOKIE POLICY Mostra/Nascondi menu Ricerca per: Le nostre offerte tramite Agenzia per utenze Business Scopri le offerte Luce e Gas e confronta le soluzioni a prezzo fisso e variabile. Offerte Luce Offerte Gas Zero nostalgia, 100% serenità! CONTATTACI ègreen Srl a Socio Unico Sede Legale e Operativa: Via G. Zuretti, 34 20125 Milano (MI) Servizio Clienti : Tel: +39 02.09957473 +39 351.7180464 Sede locale di Ragusa: Via Napoleone Colajanni&nbsp; 73 - 97100 Ragusa (RG) Tel:&nbsp; 0932 1838960 Punto Informativo Ragusa: Corso Vittorio Veneto 125 97100 , Ragusa (RG) Tel:&nbsp; +39 0932.518848 Le nostre Offer"
-   ],
-   "errori": [],
-   "venditore": "ègreen società a responsabilità limitata",
-   "profili": [
-    "gas azienda",
-    "gas azienda grande"
-   ],
-   "spesaIndicativa": 3670
-  }
- ]
+ "risultati": []
 }
