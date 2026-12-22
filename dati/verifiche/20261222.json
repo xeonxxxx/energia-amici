@@ -1,0 +1,933 @@
+{
+ "data": "20261222",
+ "generato": "2026-12-22T06:15:38.472Z",
+ "candidate": [
+  {
+   "codice": "000453ESFFL01XX52513SegnoxVXLSEV",
+   "nome": "Segno-V-Luce Fix CipCip",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "020151ESFFL03XX0000EXDOMXFIXX36M",
+   "nome": "Luce 36 mesi FIX CASA",
+   "venditore": "ETRURIALUCEGAS SPA",
+   "piva": "01772620496",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "000390ESFML01XXES015860010000000",
+   "nome": "Next Energy Ventiquattro - Luce",
+   "venditore": "Sorgenia S.p.A.",
+   "piva": "12874490159",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000362ESFML01XXZL16Z2D240000A000",
+   "nome": "E.ON LuceClick Per 24",
+   "venditore": "E.ON Energia S.p.A.",
+   "piva": "03429130234",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000390ESFML01XXES015841010000000",
+   "nome": "Next Energy Ventiquattro - Luce",
+   "venditore": "Sorgenia S.p.A.",
+   "piva": "12874490159",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000453ESFML01XX52496SegnoXVXLSEV",
+   "nome": "Segno-V-Luce Fix",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "026160ESFFL60XXLFIXA24VBAS161226",
+   "nome": "Fixa 24 Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFFL60XXLFIXA24VFIB161226",
+   "nome": "Fixa 24 Fibra Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFML60XXLFIXA24VBAS161226",
+   "nome": "Fixa 24 Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "026160ESFML60XXLFIXA24VFIB161226",
+   "nome": "Fixa 24 Fibra Luce",
+   "venditore": "Eni Plenitude S.p.A. Società Benefit",
+   "piva": "12300020158",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NC0000",
+   "nome": "PUN CONSUMER 6",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER6NCGREE",
+   "nome": "PUN CONSUMER 6 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NC0000",
+   "nome": "PUN CONSUMER 8",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEECONSUMER8NCGREE",
+   "nome": "PUN CONSUMER 8 GREEN",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "casa Dario"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE103X10122603GNFL",
+   "nome": "FACILE FIX LUCE 24",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "001231ESFML01XXE110X10122603GNWC",
+   "nome": "WEB CASA FIX 24 LUCE",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CECITFA2701DPO",
+   "nome": "CASA P.O. LUCE FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "027909ESFML01XXfriendlyErFix1226",
+   "nome": "EnergyFriendly Fix",
+   "venditore": "Energygas Italia S.r.l.",
+   "piva": "02412510972",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "000362ESFML01XXZL16Z2DCB0000A000",
+   "nome": "E.ON Luce Premia",
+   "venditore": "E.ON Energia S.p.A.",
+   "piva": "03429130234",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "000362ESFML01XXL616Z2D000000A000",
+   "nome": "E.ON LuceClickVerde",
+   "venditore": "E.ON Energia S.p.A.",
+   "piva": "03429130234",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "001715ESVFL01XXLUCECASAWEBVARIAB",
+   "nome": "LUCE CASA WEB VARIABILE",
+   "venditore": "LUPATOTINA GAS E LUCE SRL",
+   "piva": "03272140231",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "017247ESVFL09XX00000KINETICA0726",
+   "nome": "KINETICA",
+   "venditore": "POLISENERGIA S.R.L.",
+   "piva": "05050950657",
+   "profili": [
+    "casa tipo"
+   ]
+  },
+  {
+   "codice": "026846ESFML46XX373FIXWEBLEGEOL24",
+   "nome": "FixWeb LEGGERA LUCE 24 Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "casa grande"
+   ]
+  },
+  {
+   "codice": "001227ESFML08XX00000002026T66015",
+   "nome": "Energia Sicura 36(MAS) trioraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "001227ESFML08XX00000002026T66016",
+   "nome": "Energia Sicura 36(MAS) monoraria",
+   "venditore": "TEA ENERGIA S.R.L.",
+   "piva": "02125710208",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "014850ESFML01XX000CEBITFA2701DPO",
+   "nome": "IMPRESA P.O. LUCE FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "036917ESFFL01XXSGLFIXAUEE122624M",
+   "nome": "SGL ALTRI USI FIX EE_12.2026 24m - 5000kWh",
+   "venditore": "Gazel srl",
+   "piva": "12496540019",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "036917ESFFL01XXGAZFIXAUEE122624M",
+   "nome": "GAZEL ALTRI USI FIX EE_12.2026 24m - 5000kWh",
+   "venditore": "Gazel srl",
+   "piva": "12496540019",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "027909ESFML01XXfriendlyEbFix1226",
+   "nome": "EnergyFriendly Altri Usi Fix",
+   "venditore": "Energygas Italia S.r.l.",
+   "piva": "02412510972",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "022119ESFML01XXFXALTRIUSI175SWIN",
+   "nome": "FXALTRIUSI175SWIN",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "022119ESFML01XXCAMBIPIANOAUSI182",
+   "nome": "CAMBIPIANOAUSI182",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "026691ESFFL02XXGRE169Q10S12XBU2Y",
+   "nome": "EF169.0_10.0_0122_2Y",
+   "venditore": "ègreen società a responsabilità limitata",
+   "piva": "09892970964",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "000606ESFFL01XXEFIX24LUCEI002611",
+   "nome": "FIX24 LUCE IMPRESA",
+   "venditore": "ASM ENERGIA S.p.A.",
+   "piva": "01985180189",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFT16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "004313ESVFL01XXE26QF3PUNAFS16241",
+   "nome": "EE VARIABILE ALTRI USI + FIBRA E MOBILE",
+   "venditore": "ITALIAN GAS S.R.L.",
+   "piva": "00821860947",
+   "profili": [
+    "azienda Chiarenza",
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "020151ESVFL08XX000EXBUSXPUNXCONF",
+   "nome": "Luce Reti Imprese",
+   "venditore": "ETRURIALUCEGAS SPA",
+   "piva": "01772620496",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "042641ESVOL05XXAU000009ANE202610",
+   "nome": "ABY NETWORK ENERGIA 202610",
+   "venditore": "ABY POWER SRL",
+   "piva": "01482080452",
+   "profili": [
+    "azienda Chiarenza"
+   ]
+  },
+  {
+   "codice": "002521ESFFL05XX00BTA4BTA500EUPAU",
+   "nome": "Supersicura_+_EE_AU_Multioraria",
+   "venditore": "ENEGAN SOCIETA' PER AZIONI",
+   "piva": "06017420487",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN12MB00000000",
+   "nome": "DELTA BUSINESS BASIC Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "003007ESVFL01XXEEPUN08MBGREEN000",
+   "nome": "DELTA BUSINESS TOP GREEN Multioraria",
+   "venditore": "LENERGIA SPA",
+   "piva": "10988541008",
+   "profili": [
+    "piccola attività"
+   ]
+  },
+  {
+   "codice": "000453GSFML01XX52552SegnoxVXGSEV",
+   "nome": "Segno-V-Gas Fix CipCip",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000390GSFML01XXGS015854010000000",
+   "nome": "Next Energy Ventiquattro - Gas",
+   "venditore": "Sorgenia S.p.A.",
+   "piva": "12874490159",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CECITFA2701DPO",
+   "nome": "CASA P.O. GAS FISSO",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026846GSFML46XX373FIXWEBLEGGOL24",
+   "nome": "FixWeb LEGGERA GAS 24 Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "025434GSFML01XXGX003688010001226",
+   "nome": "NOVANOW WEB - GAS FLAT",
+   "venditore": "NOVA AEG S.P.A.",
+   "piva": "02616630022",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000453GSFML01XX52553SegnoXVXGSEV",
+   "nome": "Segno-V-Gas Fix",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000362GSFML01XXMH06Z2D240000A000",
+   "nome": "E.ON GasClick Per 24",
+   "venditore": "E.ON Energia S.p.A.",
+   "piva": "03429130234",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000453GSFML01XX52690CHIARISSITEC",
+   "nome": "CHIARISSIMA FIX PERTE",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "044942GSVML01XXXXXXXGASDVTUT1226",
+   "nome": "GAS NATURALE TUTELIAMOCI",
+   "venditore": "CORAL ENERGIA S.rl.",
+   "piva": "04632490241",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "007970GSVML01XX00000000GASDECAV2",
+   "nome": "DECA",
+   "venditore": "ERRECI s.r.l.",
+   "piva": "02989180126",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "026846GSVML46XX373FLEXIWEBGASXOL",
+   "nome": "FlexiWeb ZERO GAS Online",
+   "venditore": "MET ENERGIA ITALIA SPA",
+   "piva": "09985750968",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "001714GSVML20XXVECH0002000000000",
+   "nome": "Energia VedoChiaro",
+   "venditore": "ENGIE Italia spa",
+   "piva": "06289781004",
+   "profili": [
+    "gas casa piccola"
+   ]
+  },
+  {
+   "codice": "000453GSFML01XX52560CHIARISSISEV",
+   "nome": "CHIARISSIMA FIX",
+   "venditore": "Segnoverde S.p.A.",
+   "piva": "01884540467",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "029456GSFML01XX52362CASAXSICUMAL",
+   "nome": "CASA SICURA",
+   "venditore": "Energia Pulita S.r.l.",
+   "piva": "10802400969",
+   "profili": [
+    "gas casa grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXE3GB2612XXXXXXXXX",
+   "nome": "FIX GAS BUSINESS 36",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "001231GSFML01XXF79XX17122603GNFX",
+   "nome": "IMPRESA GAS FIX PREMIUM",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "gas azienda"
+   ]
+  },
+  {
+   "codice": "001231GSFML01XXF78XX17122603GNFX",
+   "nome": "IMPRESA GAS FIX STANDARD",
+   "venditore": "ESTRA ENERGIE S.R.L.",
+   "piva": "01219980529",
+   "profili": [
+    "gas azienda"
+   ]
+  },
+  {
+   "codice": "000606GSFML01XXGFIX24GASI0002612",
+   "nome": "FIX24 GAS IMPRESA",
+   "venditore": "ASM ENERGIA S.p.A.",
+   "piva": "01985180189",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "000732GSFML01XXE2GB2612XXXXXXXXX",
+   "nome": "FIX GAS BUSINESS 24",
+   "venditore": "ENERCOM S.r.l.",
+   "piva": "01262680190",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "014850GSFML01XX000CEBITFA2701DGT",
+   "nome": "IMPRESA WEB GAS FISSA",
+   "venditore": "compagnia energetica italiana spa",
+   "piva": "07824790963",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "026691GSFML02XXGREX69Q10C09XBU2Y",
+   "nome": "GF69.00_10.0_0092_2Y",
+   "venditore": "ègreen società a responsabilità limitata",
+   "piva": "09892970964",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXGASFIXALUSI074WEB",
+   "nome": "GASFIXALUSI074WEB",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML03XXDOMBARTBUSIN00001",
+   "nome": "GAS BUSINESS ZERO 0 - 800 Smc/ANNO",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML05XXFGMANAGEMENTBUS01",
+   "nome": "GAS IMPRESA MIA - ZERO (0 - 800 Smc/ANNO)",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "039612GSFML03XXDOMBLBROKBUS00001",
+   "nome": "GAS BUSINESS ZERO 0 - 800 Smc/ANNO",
+   "venditore": "DOMINO ENERGIA S.R.L.",
+   "piva": "17046371005",
+   "profili": [
+    "gas azienda",
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXPFIXGASVDOM074WEB",
+   "nome": "PFIXGASVDOM074WEB",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda grande"
+   ]
+  },
+  {
+   "codice": "022119GSFML01XXGASFIXALTRIUSI074",
+   "nome": "GASFIXALTRIUSI074",
+   "venditore": "Camer Gas & Power srlu",
+   "piva": "07610960721",
+   "profili": [
+    "gas azienda grande"
+   ]
+  }
+ ],
+ "venditori": [
+  "01884540467",
+  "01772620496",
+  "12874490159",
+  "03429130234",
+  "12300020158",
+  "10988541008",
+  "01219980529",
+  "07824790963",
+  "02412510972",
+  "03272140231",
+  "05050950657",
+  "09985750968",
+  "02125710208",
+  "12496540019",
+  "07610960721",
+  "09892970964",
+  "01985180189",
+  "00821860947",
+  "01482080452",
+  "06017420487",
+  "02616630022",
+  "04632490241",
+  "02989180126",
+  "06289781004",
+  "10802400969",
+  "01262680190",
+  "17046371005"
+ ],
+ "risultati": [
+  {
+   "codice": "000390ESFML01XXES015860010000000",
+   "nome": "Next Energy Ventiquattro - Luce",
+   "piva": "12874490159",
+   "url": "https://www.sorgenia.it/offerte-luce-e-gas-casa",
+   "pdf": [
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11245.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 204542
+    },
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11247.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 194436
+    },
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11251.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 194657
+    },
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11254.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 194705
+    },
+    {
+     "url": "https://casa.sorgenia.it/content/dam/Casa/regolamento-codici-sconto/regolamento_sconto_res.pdf?cache=false",
+     "titolo": "leggi regolamento",
+     "caratteri": 5029
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    ". LEGGI DI PIÙ &nbsp; Sorgenia per te Guida e FAQ APP MySorgenia Documenti utili SCOPRI SORGENIA Magazine Chiamaci gratis al 800 979 800 × Home Offerte luce e gas per la casa Offerte luce e gas per la casa Perché scegliere Sorgenia? &nbsp; Offerte a prezzo fisso e a prezzo indicizzato in base alle tue esigenze Risparmio in bolletta con sconto di benvenuto e sconto fedeltà crescente&nbsp; Attivazione semplice e in pochi click&nbsp; SCOPRI LE NOSTRE OFFERTE CALCOLA PREVENTIVO Con le offerte Next Energy Luce e Gas hai energia elettrica da fonti rinnovabili e fino a 60€** di sconto STAI CERCANDO UN’OFFERTA LUCE E GAS?&nbsp; CONFRONTA LE NOSTRE OFFERTE CHIARE E CONVENIENTI. Per quale fornitura vu",
+    "I CERCANDO UN’OFFERTA LUCE E GAS?&nbsp; CONFRONTA LE NOSTRE OFFERTE CHIARE E CONVENIENTI. Per quale fornitura vuoi trovare l’offerta perfetta per te? --> Luce e gas Luce Gas Qual è il tuo consumo di energia? Medio-basso Medio-alto CALCOLA PREVENTIVO Prezzo fisso per 24 mesi NEXT ENERGY 24 Energia a prezzo bloccato per 24 mesi Nessun costo in caso di recesso LUCE Prezzo componente energia 0.159 &euro;/kWh per i primi 24 mesi . Dal 25&deg; mese PUN Index GME+0.030 &euro;/kWh. Altri costi indipendenti da Sorgenia Servizio commerciale 120,00€/POD/anno &nbsp; GAS Prezzo componente gas 0.640 &euro;/Smc per i primi 24 mesi . Dal 25&deg; mese PSV DayAhead+0.150 &euro;/Smc. Altri costi indipendenti d",
+    "d acquista in autonomia l’impianto più adatto a te.&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SCOPRI DI PIÙ &nbsp; Tutte le risposte sulle nostre offerte Qual è la differenza tra offerta a prezzo fisso e a prezzo indicizzato? Con il prezzo fisso blocchi il costo dell'energia per 24 mesi, proteggendoti da eventuali rialzi. Con il prezzo indicizzato, invece, il costo segue l'andamento dei mercati energetici (PUN per la luce e PSV per il gas), dandoti la possibilità di risparmiare quando i prezzi scendono. Ci sono costi nascosti o vincoli di attivazione? No. Attivare un’offerta Sorgenia è semplice e senza spese aggiuntive: non ci sono",
+    "emplice e senza spese aggiuntive: non ci sono costi di attivazione, né cauzioni. In bolletta troverai solo i costi di fornitura previsti, insieme ai normali oneri di sistema, trasporto e imposte stabiliti da ARERA. Con Sorgenia sono previsti costi o penali in caso di recesso? No. Con Sorgenia non sono previsti oneri di recesso né penali in caso di cambio fornitore. Puoi quindi scegliere di passare a un altro fornitore senza sostenere costi legati alla chiusura del contratto. Quanto tempo ci vuole per attivare il cambio fornitore? I tempi per il cambio fornitore sono fissati da ARERA, non dal fornitore: l'attivazione avviene entro due mesi dalla sottoscrizione del contratto, a partire dal pri",
+    "rnitore sono fissati da ARERA, non dal fornitore: l'attivazione avviene entro due mesi dalla sottoscrizione del contratto, a partire dal primo giorno del secondo mese successivo. Se i tempi non vengono rispettati, il fornitore deve corrispondere una penale al cliente. Quali documenti servono per attivare un&#039;offerta luce e gas Sorgenia? Per attivare sono sufficienti: una copia della bolletta luce e gas attuale, un documento d'identità in corso di validità, il codice IBAN (o in alternativa una carta di credito) e un indirizzo email valido per la fatturazione. Quali sono i vantaggi di scegliere Sorgenia come fornitore? Con Sorgenia hai energia elettrica 100% green certificata con Garanzia ",
+    "ioni su come benefciare del bonus sociale elettrico/gas nella pagina dedicata all’interno delle condizioni di contratto. CONDIZIONI ECONOMICHEMERCATO LIBEROCLIENTI DOMESTICINEXT ENERGY VENTIQUATTROLUCE www.sorgenia.it SCHEDA SINTETICA DOMESTICO LUCE PREZZO FISSO NEXT ENERGY VENTIQUATTRO LUCE | CODICE OFFERTAOFFERTA ENERGIA ELETTRICA VALIDA DAL ALVenditoreDurata del contratto IndeterminataCondizioni dellofferta NessunaMetodi e canali di pagamento SDD/Carta di creditoFrequenza di fatturazione MensileGaranzie richieste al cliente NessunaSorgenia Spa, www.sorgenia.itNumero telefonico: 800.294.333Indirizzo di posta: via Alessandro Algardi, 4, MilanoIndirizzo di posta elettronica: customercare@so",
+    "NATA 6 KW \u001f CONTRATTO PER ABITAZIONE DI RESIDENZA6.000 €/annoPer informazioni sulla spesa personalizzata e su altre offerte disponibili nel mercato può consultare il Portale Offerte Luce e Gas www.ilportaleofferte.it. SCHEDA SINTETICA DOMESTICO LUCE PREZZO FISSO CONDIZIONI ECONOMICHEPrezzo materia prima energia Prezzo \u001fsso 24 mesiCORRISPETTIVI DEFINITI DAL VENDITORE PRIMI 24 MESI DI FORNITURA Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: /POD/anno Corrispettivo dipendente dal consumo Prezzo \u001fsso 24 mesi: /kWh A PARTIRE DAL 25° MESE Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: /POD/anno Corrispettivo dipendente dal consumo PUN Index GME",
+    " in funzione delle variazioni del parametro PUN Index GME e del parametro Indice GO, in applicazione della seguente formula:Prezzo Indicizzato Luce = (Prezzo PUN Index GME + Fee) + Perdite di rete + Indice GONessuna SCHEDA SINTETICA DOMESTICO LUCE PREZZO FISSO ALTRE INFORMAZIONIReclami, risoluzione delle controversie e diritti del consumatoreDiritto di ripensamentoAttivazione della fornituraDati di letturaRitardo nei pagamenti Eventuali reclami e richieste di informazione possono essere inoltrate a Sorgenia S.p.A., Casella Postale 14287, 20152 Milano, tramite la pagina https://www.sorgenia.it/pagina-reclami o inviando un fax al numero 02.45.88.23.22 eventualmente utilizzando lapposito mod"
+   ],
+   "errori": [],
+   "venditore": "Sorgenia S.p.A.",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2148
+  },
+  {
+   "codice": "000362ESFML01XXZL16Z2D240000A000",
+   "nome": "E.ON LuceClick Per 24",
+   "piva": "03429130234",
+   "url": "https://www.eon-energia.com/luce/casa/offerta-luce-prezzo-fisso-24-mesi.html",
+   "pdf": [],
+   "esito": "pagina_non_raggiungibile",
+   "estratto": "",
+   "estratti": [],
+   "errori": [
+    "pagina: HTTP 403"
+   ],
+   "venditore": "E.ON Energia S.p.A.",
+   "profili": [
+    "casa Dario",
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 2159
+  },
+  {
+   "codice": "000362ESFML01XXZL16Z2DCB0000A000",
+   "nome": "E.ON Luce Premia",
+   "piva": "03429130234",
+   "url": "https://www.eon-energia.com/luce/casa/offerta-luce-prezzo-fisso-24-mesi.html",
+   "pdf": [],
+   "esito": "pagina_non_raggiungibile",
+   "estratto": "",
+   "estratti": [],
+   "errori": [
+    "pagina: HTTP 403"
+   ],
+   "venditore": "E.ON Energia S.p.A.",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 967
+  },
+  {
+   "codice": "000362ESFML01XXL616Z2D000000A000",
+   "nome": "E.ON LuceClickVerde",
+   "piva": "03429130234",
+   "url": "https://www.eon-energia.com/luce/casa/eon-luce-click-verde.html",
+   "pdf": [],
+   "esito": "pagina_non_raggiungibile",
+   "estratto": "",
+   "estratti": [],
+   "errori": [
+    "pagina: HTTP 403"
+   ],
+   "venditore": "E.ON Energia S.p.A.",
+   "profili": [
+    "casa tipo",
+    "casa grande"
+   ],
+   "spesaIndicativa": 969
+  },
+  {
+   "codice": "000390GSFML01XXGS015854010000000",
+   "nome": "Next Energy Ventiquattro - Gas",
+   "piva": "12874490159",
+   "url": "https://www.sorgenia.it/offerte-luce-e-gas-casa",
+   "pdf": [
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11245.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 204542
+    },
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11247.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 194436
+    },
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11251.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 194657
+    },
+    {
+     "url": "https://casa.sorgenia.it/bin/catalog/cte/11254.pdf",
+     "titolo": "Scarica pdf",
+     "caratteri": 194705
+    },
+    {
+     "url": "https://casa.sorgenia.it/content/dam/Casa/regolamento-codici-sconto/regolamento_sconto_res.pdf?cache=false",
+     "titolo": "leggi regolamento",
+     "caratteri": 5029
+    }
+   ],
+   "esito": "non_trovato",
+   "estratto": "",
+   "estratti": [
+    ". LEGGI DI PIÙ &nbsp; Sorgenia per te Guida e FAQ APP MySorgenia Documenti utili SCOPRI SORGENIA Magazine Chiamaci gratis al 800 979 800 × Home Offerte luce e gas per la casa Offerte luce e gas per la casa Perché scegliere Sorgenia? &nbsp; Offerte a prezzo fisso e a prezzo indicizzato in base alle tue esigenze Risparmio in bolletta con sconto di benvenuto e sconto fedeltà crescente&nbsp; Attivazione semplice e in pochi click&nbsp; SCOPRI LE NOSTRE OFFERTE CALCOLA PREVENTIVO Con le offerte Next Energy Luce e Gas hai energia elettrica da fonti rinnovabili e fino a 60€** di sconto STAI CERCANDO UN’OFFERTA LUCE E GAS?&nbsp; CONFRONTA LE NOSTRE OFFERTE CHIARE E CONVENIENTI. Per quale fornitura vu",
+    "I CERCANDO UN’OFFERTA LUCE E GAS?&nbsp; CONFRONTA LE NOSTRE OFFERTE CHIARE E CONVENIENTI. Per quale fornitura vuoi trovare l’offerta perfetta per te? --> Luce e gas Luce Gas Qual è il tuo consumo di energia? Medio-basso Medio-alto CALCOLA PREVENTIVO Prezzo fisso per 24 mesi NEXT ENERGY 24 Energia a prezzo bloccato per 24 mesi Nessun costo in caso di recesso LUCE Prezzo componente energia 0.159 &euro;/kWh per i primi 24 mesi . Dal 25&deg; mese PUN Index GME+0.030 &euro;/kWh. Altri costi indipendenti da Sorgenia Servizio commerciale 120,00€/POD/anno &nbsp; GAS Prezzo componente gas 0.640 &euro;/Smc per i primi 24 mesi . Dal 25&deg; mese PSV DayAhead+0.150 &euro;/Smc. Altri costi indipendenti d",
+    "d acquista in autonomia l’impianto più adatto a te.&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SCOPRI DI PIÙ &nbsp; Tutte le risposte sulle nostre offerte Qual è la differenza tra offerta a prezzo fisso e a prezzo indicizzato? Con il prezzo fisso blocchi il costo dell'energia per 24 mesi, proteggendoti da eventuali rialzi. Con il prezzo indicizzato, invece, il costo segue l'andamento dei mercati energetici (PUN per la luce e PSV per il gas), dandoti la possibilità di risparmiare quando i prezzi scendono. Ci sono costi nascosti o vincoli di attivazione? No. Attivare un’offerta Sorgenia è semplice e senza spese aggiuntive: non ci sono",
+    "emplice e senza spese aggiuntive: non ci sono costi di attivazione, né cauzioni. In bolletta troverai solo i costi di fornitura previsti, insieme ai normali oneri di sistema, trasporto e imposte stabiliti da ARERA. Con Sorgenia sono previsti costi o penali in caso di recesso? No. Con Sorgenia non sono previsti oneri di recesso né penali in caso di cambio fornitore. Puoi quindi scegliere di passare a un altro fornitore senza sostenere costi legati alla chiusura del contratto. Quanto tempo ci vuole per attivare il cambio fornitore? I tempi per il cambio fornitore sono fissati da ARERA, non dal fornitore: l'attivazione avviene entro due mesi dalla sottoscrizione del contratto, a partire dal pri",
+    "rnitore sono fissati da ARERA, non dal fornitore: l'attivazione avviene entro due mesi dalla sottoscrizione del contratto, a partire dal primo giorno del secondo mese successivo. Se i tempi non vengono rispettati, il fornitore deve corrispondere una penale al cliente. Quali documenti servono per attivare un&#039;offerta luce e gas Sorgenia? Per attivare sono sufficienti: una copia della bolletta luce e gas attuale, un documento d'identità in corso di validità, il codice IBAN (o in alternativa una carta di credito) e un indirizzo email valido per la fatturazione. Quali sono i vantaggi di scegliere Sorgenia come fornitore? Con Sorgenia hai energia elettrica 100% green certificata con Garanzia ",
+    "ioni su come benefciare del bonus sociale elettrico/gas nella pagina dedicata all’interno delle condizioni di contratto. CONDIZIONI ECONOMICHEMERCATO LIBEROCLIENTI DOMESTICINEXT ENERGY VENTIQUATTROLUCE www.sorgenia.it SCHEDA SINTETICA DOMESTICO LUCE PREZZO FISSO NEXT ENERGY VENTIQUATTRO LUCE | CODICE OFFERTAOFFERTA ENERGIA ELETTRICA VALIDA DAL ALVenditoreDurata del contratto IndeterminataCondizioni dellofferta NessunaMetodi e canali di pagamento SDD/Carta di creditoFrequenza di fatturazione MensileGaranzie richieste al cliente NessunaSorgenia Spa, www.sorgenia.itNumero telefonico: 800.294.333Indirizzo di posta: via Alessandro Algardi, 4, MilanoIndirizzo di posta elettronica: customercare@so",
+    "NATA 6 KW \u001f CONTRATTO PER ABITAZIONE DI RESIDENZA6.000 €/annoPer informazioni sulla spesa personalizzata e su altre offerte disponibili nel mercato può consultare il Portale Offerte Luce e Gas www.ilportaleofferte.it. SCHEDA SINTETICA DOMESTICO LUCE PREZZO FISSO CONDIZIONI ECONOMICHEPrezzo materia prima energia Prezzo \u001fsso 24 mesiCORRISPETTIVI DEFINITI DAL VENDITORE PRIMI 24 MESI DI FORNITURA Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: /POD/anno Corrispettivo dipendente dal consumo Prezzo \u001fsso 24 mesi: /kWh A PARTIRE DAL 25° MESE Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: /POD/anno Corrispettivo dipendente dal consumo PUN Index GME",
+    " in funzione delle variazioni del parametro PUN Index GME e del parametro Indice GO, in applicazione della seguente formula:Prezzo Indicizzato Luce = (Prezzo PUN Index GME + Fee) + Perdite di rete + Indice GONessuna SCHEDA SINTETICA DOMESTICO LUCE PREZZO FISSO ALTRE INFORMAZIONIReclami, risoluzione delle controversie e diritti del consumatoreDiritto di ripensamentoAttivazione della fornituraDati di letturaRitardo nei pagamenti Eventuali reclami e richieste di informazione possono essere inoltrate a Sorgenia S.p.A., Casella Postale 14287, 20152 Milano, tramite la pagina https://www.sorgenia.it/pagina-reclami o inviando un fax al numero 02.45.88.23.22 eventualmente utilizzando lapposito mod"
+   ],
+   "errori": [],
+   "venditore": "Sorgenia S.p.A.",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ],
+   "spesaIndicativa": 1219
+  },
+  {
+   "codice": "000362GSFML01XXMH06Z2D240000A000",
+   "nome": "E.ON GasClick Per 24",
+   "piva": "03429130234",
+   "url": "https://www.eon-energia.com/informazioni-utili/delibera-arera-di-prima-attuazione-dl-bollette.html",
+   "pdf": [],
+   "esito": "pagina_non_raggiungibile",
+   "estratto": "",
+   "estratti": [],
+   "errori": [
+    "pagina: HTTP 403"
+   ],
+   "venditore": "E.ON Energia S.p.A.",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola"
+   ],
+   "spesaIndicativa": 1273
+  },
+  {
+   "codice": "044942GSVML01XXXXXXXGASDVTUT1226",
+   "nome": "GAS NATURALE TUTELIAMOCI",
+   "piva": "04632490241",
+   "url": "https://www.argos.company/offerte-argos/",
+   "pdf": [
+    {
+     "url": "https://www.argos.company/wp-content/uploads/2026/07/EEDOMFFAC0726M.pdf",
+     "titolo": "Luce Fix Mono Facile",
+     "caratteri": 36395
+    },
+    {
+     "url": "https://www.argos.company/wp-content/uploads/2026/07/EEDOMVFAC0726T.pdf",
+     "titolo": "Luce Flex Facile",
+     "caratteri": 38697
+    },
+    {
+     "url": "https://www.argos.company/wp-content/uploads/2026/07/GASDOMFFAC0726.pdf",
+     "titolo": "Gas Naturale Fix Facile",
+     "caratteri": 29729
+    },
+    {
+     "url": "https://www.argos.company/wp-content/uploads/2026/07/GASDOMVFAC0726.pdf",
+     "titolo": "Gas Naturale Flex Facile",
+     "caratteri": 28831
+    },
+    {
+     "url": "https://www.argos.company/wp-content/uploads/2026/10/025767ESFML01XXXXXEEDOMFSEG1126M.pdf",
+     "titolo": "Luce Fix Mono Segugio",
+     "caratteri": 20343
+    }
+   ],
+   "esito": "nessuna",
+   "estratto": "oneredirecessoanticipatonessuno.operatorecommercialecodiceidentificativoonominativofirmaedatavedipropostadicontrattodocu",
+   "estratti": [
+    " venditore non invia l’accettazione della proposta entro 45 giorni solari dalla sottoscrizione da parte del cliente, la proposta si considera decaduta. Nota: Il cliente, prima di sottoscrivere la nuova offerta, è invitato a verificare la presenza di oneri di recesso anticipato dal contratto di fornitura attualmente in essere. SCHEDA SINTETICA ARGOS S.r.l. - Socio Unico Sede legale: Via Alessandro Volta, 16 - 20093 Cologno Monzese (MI) - Sede operatva: Via Adige, 5 - 35030 Rubano (PD) P. IVA e R. Impr. 09515990969 - Capitale Sociale € 5.700.000,00 i.v. Pagina 5 di 5 Scheda di confrontabilità per clienti finali domestici energia elettrica LUCE FIX MONO FACILE - Codice: 025767ESFML01XXXXXEEDOMF",
+    "lefonici: 800178997 (da rete fissa) - 049 7896840 (da rete mobile) - Fax- Servizio Clienti: 049 7896852 - Fax-Credito: 049 7896851 Indirizzo per comunicazioni: Via Adige, 5 - 35030 Rubano (PD) Indirizzo e-mail: info@argos.company Indirizzo PEC: null Durata del contratto Il contratto proposto è a tempo indeterminato, fatta salva una diversa durata stabilita nell’allegato Condizioni Tecnico Economiche, fermo restando il diritto di recesso. Condizioni dell'offerta L’offerta è rivolta a Clienti titolari di PDR uso domestico che scelgano quale modalità di pagamento: Addebito su conto corrente (SDD) o PayPal o webApp o Addebito ricorrente su carta di credito. Metodi e canali di pagamento Addebito ",
+    "per un livello dei coefficienti P e C pari a: P=0,03852 GJ/Smc e C=1. Per informazioni sulla spesa personalizzata e su altre offerte disponibili nel mercato può consultare il Portale Offerte Luce e Gas www.ilportaleofferte.it . CONDIZIONI ECONOMICHE Prezzo Fisso per 12 mesi Corrispettivi definiti dal venditore* Corrispettivo annuo 58,00 € /PDR/anno * Corrispettivo per il consumo 0,47 € /Smc* Altri corrispettivi* Per consultare i valori vigenti dei corrispettivi applicati e afferenti alla tariffa per l’uso della rete e agli oneri generali di sistema, scansiona il QR code o visita il sito dell’Autorità al seguente link: https://www.arera.it/consumatori/valori- rete-oneri-domestici-gas Imposte ",
+    "in forma scritta mediante lettera raccomandata A/R con un preavviso di 6 (sei) mesi. In tal caso il termine di preavviso decorrerà dal primo giorno del primo mese successivo alla data di ricezione della comunicazione di recesso da parte del Cliente. Onere di recesso anticipato Nessuno. OPERATORE COMMERCIALE Codice identificativo o nominativo Firma e data Vedi Proposta di Contratto DOCUMENTI ALLEGATI ALLA SCHEDA SINTETICA Modulo per l’esercizio del diritto di ripensamento Livelli di qualità commerciale dei servizi di vendita di energia elettrica e gas naturale Modulo reclamo Modulo reclamo per la fatturazione di importi anomali Condizioni Tecnico Economiche Informativa privacy Ogni ulteriore ",
+    "lefonici: 800178997 (da rete fissa) - 049 7896840 (da rete mobile) - Fax- Servizio Clienti: 049 7896852 - Fax-Credito: 049 7896851 Indirizzo per comunicazioni: Via Adige, 5 - 35030 Rubano (PD) Indirizzo e-mail: info@argos.company Indirizzo PEC: null Durata del contratto Il contratto proposto è a tempo indeterminato, fatta salva una diversa durata stabilita nell’allegato Condizioni Tecnico Economiche, fermo restando il diritto di recesso. Condizioni dell'offerta L’offerta è rivolta a Clienti titolari di PDR uso domestico che scelgano quale modalità di pagamento: Addebito su conto corrente (SDD) o PayPal o webApp o Addebito ricorrente su carta di credito. Metodi e canali di pagamento Addebito ",
+    "in forma scritta mediante lettera raccomandata A/R con un preavviso di 6 (sei) mesi. In tal caso il termine di preavviso decorrerà dal primo giorno del primo mese successivo alla data di ricezione della comunicazione di recesso da parte del Cliente. Onere di recesso anticipato Nessuno. OPERATORE COMMERCIALE Codice identificativo o nominativo Firma e data Vedi Proposta di Contratto DOCUMENTI ALLEGATI ALLA SCHEDA SINTETICA Modulo per l’esercizio del diritto di ripensamento Livelli di qualità commerciale dei servizi di vendita di energia elettrica e gas naturale Modulo reclamo Modulo reclamo per la fatturazione di importi anomali Condizioni Tecnico Economiche Informativa privacy Ogni ulteriore ",
+    " Termine accettazione della proposta in caso di proposta contrattale del cliente domestico, se il venditore non invia l'accettazione della proposta entro giorni solari dalla sottoscrizione da parte del cliente, la proposta si considera decadta. Nota Oneri di recesso anticipato il cliente, prima di sottoscrivere la nova oﬀerta, invitato a veriﬁcare la presenza di oneri di recesso anticipato dal contratto di ornitra attalmente in essere. COMPOSIIONE DEL MI ENERETICO La tabella illstra la composizione del Mi Energetico relativo allltimo anno disponibile, secondo anto previsto dal Decreto del Ministero dellAmbiente e della Sicrezza Energetica (MASE) n. del lglio z. Contratti di ornitra di energi"
+   ],
+   "errori": [],
+   "venditore": "CORAL ENERGIA S.rl.",
+   "profili": [
+    "gas casa Lombardia",
+    "gas casa piccola",
+    "gas casa grande"
+   ],
+   "spesaIndicativa": 1560
+  }
+ ]
+}
