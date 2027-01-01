@@ -1,6 +1,6 @@
 {
  "data": "20270101",
- "generato": "2027-01-01T06:15:33.334Z",
+ "generato": "2027-01-01T12:15:34.750Z",
  "candidate": [
   {
    "codice": "000453ESFFL01XX52513SegnoXVxLSEV",
@@ -717,114 +717,5 @@
   "10802400969",
   "01262680190"
  ],
- "risultati": [
-  {
-   "codice": "039612ESFOL04XXDOMBLBROKBUS00001",
-   "nome": "LUCE BUSINESS ZERO 0 - 5.000 kWh/ANNO",
-   "piva": "17046371005",
-   "url": "https://dominoenergia.it/",
-   "pdf": [],
-   "esito": "nessun_pdf",
-   "estratto": "",
-   "estratti": [],
-   "errori": [],
-   "venditore": "DOMINO ENERGIA S.R.L.",
-   "profili": [
-    "azienda Chiarenza"
-   ],
-   "spesaIndicativa": 55787
-  },
-  {
-   "codice": "039612ESFOL04XXDOMBLBROKBUS00003",
-   "nome": "LUCE IMPRESA ZERO 0 - 5.000 kWh/ANNO",
-   "piva": "17046371005",
-   "url": "https://dominoenergia.it/",
-   "pdf": [],
-   "esito": "nessun_pdf",
-   "estratto": "",
-   "estratti": [],
-   "errori": [],
-   "venditore": "DOMINO ENERGIA S.R.L.",
-   "profili": [
-    "azienda Chiarenza"
-   ],
-   "spesaIndicativa": 55787
-  },
-  {
-   "codice": "001227ESFML18XX38600002026T02605",
-   "nome": "Energia Sicura (MAS)",
-   "piva": "02125710208",
-   "url": "https://www.teaenergia.it/irj/portal/te/lavoro-energia-sicura",
-   "pdf": [],
-   "esito": "pagina_non_raggiungibile",
-   "estratto": "",
-   "estratti": [],
-   "errori": [
-    "pagina: HTTP 404"
-   ],
-   "venditore": "TEA ENERGIA S.R.L.",
-   "profili": [
-    "piccola attività"
-   ],
-   "spesaIndicativa": 3166
-  },
-  {
-   "codice": "003007ESVFL01XXEEPUN10MBGREEN000",
-   "nome": "DELTA BUSINESS MEDIUM GREEN Multioraria",
-   "piva": "10988541008",
-   "url": "www.lenergia.eu",
-   "pdf": [
-    {
-     "url": "https://supporto.lenergia.eu/informative-contrattuali/",
-     "nota": "non pdf o troppo grande"
-    }
-   ],
-   "esito": "pdf_illeggibili",
-   "estratto": "",
-   "estratti": [],
-   "errori": [],
-   "venditore": "LENERGIA SPA",
-   "profili": [
-    "piccola attività"
-   ],
-   "spesaIndicativa": 4600
-  },
-  {
-   "codice": "003007ESVFL01XXEEPUN12MBGREEN000",
-   "nome": "DELTA BUSINESS BASIC GREEN Multioraria",
-   "piva": "10988541008",
-   "url": "www.lenergia.eu",
-   "pdf": [
-    {
-     "url": "https://supporto.lenergia.eu/informative-contrattuali/",
-     "nota": "non pdf o troppo grande"
-    }
-   ],
-   "esito": "pdf_illeggibili",
-   "estratto": "",
-   "estratti": [],
-   "errori": [],
-   "venditore": "LENERGIA SPA",
-   "profili": [
-    "piccola attività"
-   ],
-   "spesaIndicativa": 4633
-  },
-  {
-   "codice": "039612GSFML03XXDOMINOBARTDOM0005",
-   "nome": "GAS NUCLEO - ZERO",
-   "piva": "17046371005",
-   "url": "https://dominoenergia.it/",
-   "pdf": [],
-   "esito": "nessun_pdf",
-   "estratto": "",
-   "estratti": [],
-   "errori": [],
-   "venditore": "DOMINO ENERGIA S.R.L.",
-   "profili": [
-    "gas casa grande"
-   ],
-   "spesaIndicativa": 2991
-  }
- ]
+ "risultati": []
 }
